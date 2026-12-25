@@ -27,6 +27,7 @@ from __future__ import annotations
 
 import argparse
 from concurrent.futures import ProcessPoolExecutor
+from functools import partial
 
 import numpy as np
 import pandas as pd
@@ -80,19 +81,26 @@ def check():
 
 
 # ---------------------------------------------------------------- the three datasets
+# fit(clips, fold) returns a function from new SCG to ECG, so other methods can be tested on the same clips and recordings
+# (scripts/in_context.py). fold: number of the CEBS fold, None on the other datasets.
 
-def run_cebs():
+def fit_lookup(clips, fold):
+    return partial(lookup, clips)
+
+
+def run_cebs(fit=fit_lookup) -> pd.DataFrame:
     rows = []
-    for fold in get_splits()["folds"]:
+    for k, fold in enumerate(get_splits()["folds"]):
         for s in fold["test"]:
             test = test_segments(s)
             for c in (3, 10, 30):
                 clip = load_segments([calib_segment(s, c)], FS)[0]
-                rows.append(scored({"subject": s, "calib_s": c}, test, [lookup([(clip["x"], clip["y"])], t["x"]) for t in test]))
-    pd.DataFrame(rows).to_csv(OUT / "cebs.csv", index=False)
+                draw = fit([(clip["x"], clip["y"])], k)
+                rows.append(scored({"subject": s, "calib_s": c}, test, [draw(t["x"]) for t in test]))
+    return pd.DataFrame(rows)
 
 
-def run_sst():
+def run_sst(fit=fit_lookup) -> pd.DataFrame:
     rows = []
     for s, g in recordings().groupby("subject"):
         rest, fast = g[g.state == "B"].file.tolist(), g[g.state == "A"].file.tolist()
@@ -101,12 +109,13 @@ def run_sst():
         data = {int(r.file): load_rec(r._asdict()) for r in g.itertuples()}
         a, b = [(data[f]["x"][:10 * FS], data[f]["y"][:10 * FS]) for f in (rest[0], fast[0])]
         for name, clips in (("rest_10s", [a]), ("rest_fast", [a, b])):
+            draw = fit(clips, None)
             rows += [scored_sst({"subject": s, "file": f, "state": "B" if f in rest else "A", "method": name}, data[f],
-                                lookup(clips, data[f]["x"])) for f in rest[1:] + fast[1:]]
-    pd.DataFrame(rows).to_csv(OUT / "sst.csv", index=False)
+                                draw(data[f]["x"])) for f in rest[1:] + fast[1:]]
+    return pd.DataFrame(rows)
 
 
-def run_rhc():
+def run_rhc(fit=fit_lookup) -> pd.DataFrame:
     rows, c0 = [], rhc.CAL_START_S * FS
     recs = pd.read_csv(rhc.OUT / "records.csv")
     for row in recs[recs.visit == 1].itertuples():
@@ -115,8 +124,8 @@ def run_rhc():
         for c in (10, 30):
             clip = rhc.cut(d, c0, c0 + c * FS)
             rows.append(rhc.scored({"record": row.record, "patient": row.patient, "calib_s": c}, test,
-                                   lookup([(clip["x"], clip["y"])], test["x"])))
-    pd.DataFrame(rows).to_csv(OUT / "rhc.csv", index=False)
+                                   fit([(clip["x"], clip["y"])], None)(test["x"])))
+    return pd.DataFrame(rows)
 
 
 def person_beats(s: int) -> list[dict]:
@@ -136,10 +145,9 @@ def person_beats(s: int) -> list[dict]:
             for i, g in d.groupby("irregular")]
 
 
-def run_beats():
+def run_beats() -> pd.DataFrame:
     with ProcessPoolExecutor(4) as pool:
-        rows = [r for part in pool.map(person_beats, get_splits()["dev"]) for r in part]
-    pd.DataFrame(rows).to_csv(OUT / "beats.csv", index=False)
+        return pd.DataFrame([r for part in pool.map(person_beats, get_splits()["dev"]) for r in part])
 
 
 # ---------------------------------------------------------------- summary
@@ -221,7 +229,9 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     check()
     for p in args.part:
-        parts[p]()
+        rows = parts[p]()
+        if rows is not None:
+            rows.to_csv(OUT / f"{p}.csv", index=False)
         print(f"{p} done", flush=True)
 
 

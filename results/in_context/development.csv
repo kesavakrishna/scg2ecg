@@ -1,0 +1,16 @@
+version,change,steps,CEBS at rest,new sensor at rest,"after exercise, rest clip","after exercise, both clips"
+first,70% made-up people; 10 training people; judged on CEBS people 6 and 12,2000,0.976,0.789,0.514,0.604
+A,every example a made-up person; vibration speed tied to the heart rate,1200,0.981,0.837,0.584,0.657
+B,"A + recordings of one person differ more (noise, strength, vibration)",1200,0.983,0.806,0.598,0.673
+C,B + up to 3 clips,1200,0.984,0.786,0.563,0.693
+D,C + the vibration changes speed by itself,1200,0.983,0.823,0.623,0.697
+F,D + some new windows taken close to a clip,1200,0.98,0.827,0.626,0.703
+G,D + averaged weights,1200,0.981,0.814,0.576,0.702
+N,"no made-up people, real recordings only",1200,0.975,0.744,0.521,0.631
+H,"D, trained half as long (chosen)",600,0.982,0.831,0.648,0.721
+I,"H, another random start",600,0.979,0.809,0.622,0.715
+J,H + the first swing after each R-peak stays in place,600,0.977,0.835,0.63,0.711
+K,"J, another random start",600,0.974,0.824,0.628,0.725
+H,"H again, with the final script",600,0.982,0.815,0.686,0.733
+,for comparison: fine-tuned U-Net,,0.976,0.794,0.54,0.709
+,for comparison: lookup,,0.983,0.819,0.33,0.599
