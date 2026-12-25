@@ -28,7 +28,7 @@ curl -L -o data/external/senssmarttech/senssmarttech.zip https://physionet.org/c
 ## Reproduce
 
 Run from the repo root, in this order (later steps load earlier steps' models). Times are approximate on a
-laptop RTX 4060 (8 GB) and 16 CPU cores, about 33 hours in total, 12 of them for the GANs.
+laptop RTX 4060 (8 GB) and 16 CPU cores, about 36 hours in total, 12 of them for the GANs.
 
 | step | command | writes | time |
 |---|---|---|---|
@@ -44,6 +44,7 @@ laptop RTX 4060 (8 GB) and 16 CPU cores, about 33 hours in total, 12 of them for
 | external test | `.venv\Scripts\python -m scripts.external` | results/external | ~30 min |
 | cheaper calibration | `.venv\Scripts\python -m scripts.cheap_calibration` | results/cheap_calibration | ~1 h |
 | calibration without a network | `.venv\Scripts\python -m scripts.lookup` | results/lookup | ~15 min (mostly CPU) |
+| a model that reads the clip | `.venv\Scripts\python -m scripts.in_context` | results/in_context | ~3 h |
 | a network written by Claude | `.venv\Scripts\python -m scripts.weight_space --part train test shape summary figure` | results/weight_space | ~25 min |
 | calibrating a part of the model | `.venv\Scripts\python -m scripts.calibration_parts` | results/calibration_parts | ~1.6 h |
 | leave one out | `.venv\Scripts\python -m scripts.loso` | results/loso | ~1.5 h |
@@ -87,6 +88,10 @@ Follow-ups, after the holdout:
   with nothing trained, does as well on CEBS (0.937 against 0.934 with 3 s) and on a new sensor (0.875 against 0.863).
   After exercise (0.52 against 0.65) and on heart-failure patients (0.55 against 0.61) the network wins
   (`docs/18_lookup.md`).
+- **Can a network read the clip instead of being fine-tuned on it?** Mostly yes. Trained once, with simulated faster hearts among its
+  examples ("in-context learning"), it is as good as fine-tuning at rest (0.874 against 0.873 on a new sensor) and better after
+  exercise when the clip is from rest (0.61 against 0.52). Neither the reading nor the simulated hearts give that gain alone. On
+  heart-failure patients it falls short (0.58 against 0.61) (`docs/20_in_context.md`).
 - **Can Claude write the network by hand?** A separate Claude agent chose all 3,169 numbers of a small network by reasoning, with no
   training, from 5 people's recordings. On 11 other people it scores 0.56, against 0.58 for the same network trained
   normally on the same 5 people and 0.57 for the 1.9-million-number U-Net (`docs/19_weight_space.md`).
@@ -110,7 +115,7 @@ Follow-ups, after the holdout:
   distance from its training people are all weak (`docs/17_delay_and_confidence.md`).
 
 Notes per phase in `docs/`: what the original did (01), GANs (04), calibration (05), holdout plan (06),
-clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-19).
+clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-20).
 
 ## Evaluation rules
 

@@ -12,8 +12,9 @@ same recording get the same random delay, playing speed, vibration filter and EC
 slightly different vibration, and another state of the heart (another_state). About 2 minutes per model.
 
 Development: 13 runs of 10 versions, trained on 14 CEBS people and judged on the tune set of scripts/pooled.py: CEBS people 12
-and 13 and the first 4 SensSmartTech people (results/in_context/development.csv). Chosen: version H. Training on real people
-only was clearly worse, a vibration speed tied to the heart rate was worse after exercise, longer training slightly worse.
+and 13 and the first 4 SensSmartTech people (results/in_context/development.csv). Chosen: version H. Training on the real
+recordings only (N: no made-up people, heart states or noise) was clearly worse, a vibration speed tied to the heart rate was
+worse after exercise, longer training slightly worse.
 
 Plan, fixed before the final models were trained, and before anything was run on the other 27 people or on patients:
   models     version H trained on all 16 CEBS development people, seeds 0-2; and one set per CEBS fold.
@@ -26,9 +27,11 @@ Plan, fixed before the final models were trained, and before anything was run on
              does a gain come from reading the clip, or from the training examples?
   also       description only: the lookup, CEBS (3, 10, 30 s), patients with 30 s.
 Nothing is changed after seeing these results.
+Added afterwards, to explain them (description only): everybody with another person's clip, training without the made-up states
+of the heart, what exercise does to the vibration, and three development runs (marked in development.csv).
 
-Writes results/in_context/{cebs,sst,rhc,control_sst,control_rhc}.csv, summary.md and the models (*.pt, not in git).
-Run from the repo root:  .venv\\Scripts\\python -m scripts.in_context [--part train test control summary]
+Writes results/in_context/{cebs,sst,rhc,control_sst,control_rhc,wrong_clip,no_states_sst}.csv, summary.md, example.png and the models (*.pt, not in git).
+Run from the repo root:  .venv\\Scripts\\python -m scripts.in_context [--part train test control wrong_clip no_states summary figure]
 """
 from __future__ import annotations
 
@@ -49,7 +52,7 @@ from scg2ecg.splits import get_splits
 from scg2ecg.windows import stitch_predict
 
 from . import lookup
-from .external import recordings
+from .external import load_rec, recordings
 from .heart_rate import finetune_clips
 from .pooled import SST_TUNE
 from .simple_models import DEV, FS, LEN, SEEDS, segs
@@ -122,8 +125,8 @@ def another_state(x, y, r, rng, block: int = 40):
 class Recordings:
     """Everybody's recordings in one long tensor on the GPU, each as recorded and in two versions with other states."""
 
-    def __init__(self, people, seed):
-        rng, self.people, self.parts, X, Y, n = np.random.default_rng(seed), people, {}, [], [], 0
+    def __init__(self, people, seed, states: bool = True):
+        rng, self.people, self.states, self.parts, X, Y, n = np.random.default_rng(seed), people, states, {}, [], [], 0
         for s in people:
             rec = segs([s], "all")
             both = [(d["x"], d["y"], 0) for d in rec] + [(*another_state(d["x"], d["y"], d["r"], rng)[:2], 1) for d in rec for _ in range(2)]
@@ -137,7 +140,7 @@ class Recordings:
 
     def place(self, s, need, changed, rng) -> int:
         """A random start for this person with room for `need` samples (and 200 on both sides)."""
-        parts = [p for p in self.parts[s] if p[2] == changed and p[1] > need + 400]
+        parts = [p for p in self.parts[s] if p[2] == (changed and self.states) and p[1] > need + 400]
         size = np.array([p[1] for p in parts])
         a, n, _ = parts[rng.choice(len(parts), p=size / size.sum())]
         return a + 200 + int(rng.integers(0, n - need - 400))
@@ -193,12 +196,12 @@ def examples(rec: Recordings, rng, clip_len: int, clips: int, new_people: bool =
 
 # ---------------------------------------------------------------- training
 
-def train(people, seed: int, in_context: bool = True) -> nn.Module:
+def train(people, seed: int, in_context: bool = True, states: bool = True) -> nn.Module:
     """in_context=False: the control, a plain U-Net trained in the same way on the same made-up states of the heart, but on
-    the real people (without the clip it could not know who a made-up person is)."""
+    the real people (without the clip it could not know who a made-up person is). states=False: without these states."""
     torch.backends.cudnn.benchmark = True
     torch.manual_seed(seed)
-    rng, rec, m = np.random.default_rng(seed), Recordings(people, seed), (InContext() if in_context else UNet1d()).to(DEV)
+    rng, rec, m = np.random.default_rng(seed), Recordings(people, seed, states), (InContext() if in_context else UNet1d()).to(DEV)
     opt = torch.optim.AdamW(m.parameters(), lr=LR, weight_decay=1e-4, fused=True)
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, LR, STEPS, pct_start=0.1)
     for _ in range(STEPS):
@@ -222,6 +225,7 @@ def run_train():
     sp = get_splits()
     jobs = {f"final_seed{k}": (sp["dev"], k, True) for k in SEEDS}
     jobs |= {f"control_seed{k}": (sp["dev"], k, False) for k in SEEDS}
+    jobs |= {f"no_states_seed{k}": (sp["dev"], k, True, False) for k in SEEDS}  # added after the plan, see run_no_states
     jobs |= {f"fold{i}_seed{k}": (f["train"], k, True) for k in SEEDS for i, f in enumerate(sp["folds"])}
     for name, job in jobs.items():
         path = OUT / f"{name}.pt"
@@ -240,9 +244,9 @@ def model(name: str) -> nn.Module:
     return m.eval()
 
 
-def read_clip(seed, clips, fold):
-    m = model(f"final_seed{seed}" if fold is None else f"fold{fold}_seed{seed}").set_clip(clips)
-    return lambda x: stitch_predict(m, x, LEN, DEV)
+def read_clip(seed, clips, fold, name="final"):
+    m = model(f"{name}_seed{seed}" if fold is None else f"fold{fold}_seed{seed}").set_clip(clips)
+    return lambda x: stitch_predict(m, x, LEN, DEV, batch=16)  # on the CPU, 64 windows and a 30 s clip take 5 GB
 
 
 def fine_tune(seed, clips, fold):
@@ -255,15 +259,29 @@ def one_test(job) -> pd.DataFrame:
     return getattr(lookup, f"run_{test}")(partial(fit, seed)).assign(seed=seed)
 
 
-def run_test():
+def run_test(tests=("sst", "rhc", "cebs")):
     with ProcessPoolExecutor(3) as pool:
-        for test in ("sst", "rhc", "cebs"):
+        for test in tests:
             pd.concat(pool.map(one_test, [(test, read_clip, k) for k in SEEDS])).to_csv(OUT / f"{test}.csv", index=False)
 
 
 def run_control():
     for test in ("sst", "rhc"):
         pd.concat([one_test((test, fine_tune, k)) for k in SEEDS]).to_csv(OUT / f"control_{test}.csv", index=False)
+
+
+def run_wrong_clip():
+    """Added after the plan, description only: does the model use the clip? The same test, everybody with the clip of the person
+    before them."""
+    clips = []
+    lookup.run_sst(lambda c, _: clips.append(c) or (lambda x: x))  # first round: only collect the clips, two sets per person
+    before = iter(clips[-2:] + clips[:-2])
+    lookup.run_sst(lambda _, fold: read_clip(0, next(before), fold)).to_csv(OUT / "wrong_clip.csv", index=False)
+
+
+def run_no_states():
+    """Added after the plan, description only: the same model, trained without the made-up states of the heart."""
+    pd.concat([one_test(("sst", partial(read_clip, name="no_states"), k)) for k in SEEDS]).to_csv(OUT / "no_states_sst.csv", index=False)
 
 
 def check():
@@ -281,6 +299,28 @@ def check():
 
 
 # ---------------------------------------------------------------- summary
+
+def exercise_effect() -> str:
+    """What exercise does to the vibration: each person's average beat, 10 to 300 ms after the R-peak, at rest against a second
+    rest recording and against the first one after exercise, as it is and played faster or slower for the best match."""
+    lag, w, rows = np.arange(-ms(20), ms(620)), np.arange(ms(10), ms(300)), []
+    for _, g in recordings().groupby("subject"):
+        rest, fast = (g[g.state == k].to_dict("records") for k in "BA")
+        if len(rest) < 2 or len(fast) < 2:
+            continue
+        beats = []
+        for d in map(load_rec, (rest[0], rest[1], fast[0])):
+            r = d["r"][(d["r"] >= -lag[0]) & (d["r"] < len(d["x"]) - lag[-1])]
+            beats.append(d["x"][r[:, None] + lag].mean(0) if len(r) > 9 else None)
+        if any(b is None for b in beats):  # no usable heartbeats in the ECG
+            continue
+        match = lambda b, length: np.corrcoef(np.interp(w / length, lag, beats[0]), b[w - lag[0]])[0, 1]
+        best = max(np.arange(0.5, 1.31, 0.01), key=lambda v: match(beats[2], v))
+        rows.append((match(beats[1], 1), match(beats[2], 1), best, match(beats[2], best)))
+    a = np.median(rows, 0)
+    return (f"Average vibration beat, 10 to 300 ms after the R-peak, median of {len(rows)} people: at rest against another rest recording r {a[0]:.2f}; "
+            f"against the first recording after exercise r {a[1]:.2f}; the same with the rest beat played in {a[2]:.2f} of its time (best match) r {a[3]:.2f}.")
+
 
 def summarize():
     old = {"sst": pd.read_csv(RESULTS / "heart_rate" / "per_recording.csv"),
@@ -302,11 +342,11 @@ def summarize():
     rows, other, verdicts = {}, {}, []
     M = ["beat_se", "beat_ppv", "r_timing_abs_ms", "template_r", "beat_r"]
     for i, (name, key) in enumerate(tests.items()):
-        r = {m: person(pick(d, key)) for m, d in methods.items() if m != "control" or key != ("rhc", 30)}
-        net, con = (lookup.compare(r["in-context"], r[m]) if m in r else None for m in ("fine-tuned U-Net", "control"))
-        rows[name] = {"people": net["people"], **{m: r[m].mean() if m in r else np.nan for m in methods}, "minus U-Net": net["difference"],
-                      "95%": net["95% interval"], "better for": net["lookup better"], "minus control": con and con["difference"],
-                      "95% ": con and con["95% interval"], "better for ": con and con["lookup better"]}
+        r = {m: person(pick(d, key)) for m, d in methods.items()}
+        net, con = (lookup.compare(r["in-context"], r[m]) for m in ("fine-tuned U-Net", "control"))
+        rows[name] = {"people": net["people"], **{m: r[m].mean() for m in methods}, "minus U-Net": net["difference"],
+                      "95%": net["95% interval"], "better for": net["lookup better"], "minus control": con["difference"],
+                      "95% ": con["95% interval"], "better for ": con["lookup better"]}
         for m in ("in-context", "fine-tuned U-Net"):
             other[(name, m)] = {c: person(pick(methods[m], key), c).mean() for c in M}
         if i < 4:
@@ -325,7 +365,11 @@ def summarize():
     by = lambda d, c: d[d.calib_s == c].groupby("subject").r.mean()
     rest = {f"CEBS ({c} s)": {"in-context": by(cebs, c).mean(), "fine-tuned U-Net": by(unet, c).mean(), "lookup": by(look, c).mean(),
                               "better than U-Net for": f"{(by(cebs, c) > by(unet, c)).sum()} of {cebs.subject.nunique()}"} for c in (3, 10, 30)}
-    dev = pd.read_csv(OUT / "development.csv")
+    dev, wrong, none = pd.read_csv(OUT / "development.csv"), {"sst": pd.read_csv(OUT / "wrong_clip.csv")}, {"sst": pd.read_csv(OUT / "no_states_sst.csv")}
+    mix_up = [f"{name} {person(pick(wrong, ('sst', 'rest_10s', state))).mean():.3f}" for name, state in (("at rest", "B"), ("after exercise", "A"))]
+    four = {way: {f"{name}, {kind} simulated hearts": person(pick(d, key)).mean() for name, key in list(tests.items())[:3] for kind, d in (("without", a), ("with", b))}
+            for way, a, b in (("fine-tuned on the clip", old, methods["control"]), ("reads the clip", none, methods["in-context"]))}
+    gap = lookup.compare(*(person(pick(d, ("sst", "rest_10s", "A"))) for d in (methods["in-context"], none)))
     table = lambda d: pd.DataFrame(d).T.infer_objects().round(3).to_markdown()
     lines = ["# A model that reads the calibration clip (generated by scripts/in_context.py)", "",
              f"r per person (mean over 3 seeds, then over recordings), then averaged. Same clips and recordings for every method. The {SST_TUNE} "
@@ -333,16 +377,69 @@ def summarize():
              "## The four planned comparisons, and two more", "", table(rows), "", *verdicts, "",
              f"Rule fixed in advance: 'better' = more than {MARGIN} above the fine-tuned U-Net and higher for at least two thirds of the people; "
              f"'as good' = at most {MARGIN} below. Control: the U-Net trained on the same made-up states of the heart, then fine-tuned.", "",
-             "## After exercise, by heart rate relative to the rest clip (mean over recordings)", "", pd.DataFrame(bands).T.round(3).to_markdown(), "",
-             "## CEBS (each person tested with a model that never saw them; description only)", "", table(rest), "",
+             "## After exercise, by heart rate relative to the rest clip (mean over recordings)", "", pd.DataFrame(bands).T.round(3).to_markdown(), "", exercise_effect(), "",
+             "## Does it use the clip?", "", f"With the 10 s rest clip of another person instead (seed 0): r {', '.join(mix_up)}.", "",
+             "## Which part of the change matters? (the model without simulated hearts was added after the plan)", "", table(four), "",
+             f"After exercise, rest clip, reading the clip: with minus without simulated hearts {gap['difference']:+.3f} (95% {gap['95% interval']}), "
+             f"higher for {gap['lookup better']}.", "", "## CEBS (each person tested with a model that never saw them; description only)", "", table(rest), "",
              "## Other scores", "", table(other), "",
-             "## Development: versions tried on 2 CEBS people and 4 SensSmartTech people", "", dev.round(3).to_markdown(index=False), ""]
+             "## Development: versions tried on 2 CEBS people and 4 SensSmartTech people", "", dev.astype(object).where(dev.notna(), "").to_markdown(index=False), ""]
     (OUT / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 
 
+def figure():
+    """One person after exercise, calibrated only at rest. The person with the median difference between the new model and the
+    fine-tuned U-Net; of their recordings, the one closest to their own mean r."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from .external import load_models
+    from .figures import AQUA, BLUE, INK, INK2, MUTED, ORANGE, SURFACE
+    recs = recordings()
+    r = {}
+    for name, path in (("lookup", lookup.OUT / "sst.csv"), ("fine-tuned U-Net", RESULTS / "heart_rate" / "per_recording.csv"), ("new model", OUT / "sst.csv")):
+        d = pd.read_csv(path)
+        r[name] = d[(d.method == "rest_10s") & (d.state == "A") & (d.subject > sorted(recs.subject.unique())[SST_TUNE - 1])].groupby(["subject", "file"]).r.mean()
+    person = pd.DataFrame({k: v.groupby("subject").mean() for k, v in r.items()})
+    gain = (person["new model"] - person["fine-tuned U-Net"]).sort_values()
+    s = gain.index[len(gain) // 2]
+    file = (r["new model"][s] - person["new model"][s]).abs().idxmin()
+    g = recs[recs.subject == s]
+    rest, after = (load_rec(g[g.file == f].iloc[0].to_dict()) for f in (g[g.state == "B"].file.iloc[0], file))
+    clip = (rest["x"][:10 * FS], rest["y"][:10 * FS])
+    unet = finetune_clips(load_models("unet")[0], [clip], 0)
+    draws = {"lookup": lookup.lookup([clip], after["x"]), "fine-tuned U-Net": stitch_predict(unet, after["x"], LEN, DEV),
+             "new model": read_clip(0, [clip], None)(after["x"])}
+
+    fig, axes = plt.subplots(4, 1, figsize=(11, 8.8), facecolor=SURFACE, height_ratios=[1.3, 1, 1, 1])
+    lag, hr = np.arange(-ms(100), ms(400)), g.set_index("file").hr
+    for d, style, label in ((rest, dict(color=INK2, ls="--", lw=1.5), f"at rest ({hr[g[g.state == 'B'].file.iloc[0]]:.0f} beats a minute)"), (after, dict(color=INK, lw=2), f"after exercise ({hr[file]:.0f} beats a minute)")):
+        beats = [d["x"][k + lag] for k in d["r"] if k + lag[0] >= 0 and k + lag[-1] < len(d["x"])]
+        axes[0].plot(lag * 1000 / FS, np.mean(beats, 0), label=label, **style)
+    axes[0].axvline(0, color=MUTED, lw=1)
+    axes[0].set_title(f"Subject {s}: average chest vibration after each heartbeat (0 = R-peak of the ECG)", fontsize=9, loc="left", color=INK)
+    axes[0].set_xlabel("milliseconds", color=INK2, fontsize=8)
+    t, a = np.arange(5 * FS) / FS, len(after["y"]) // 3
+    for ax, (name, color) in zip(axes[1:], (("lookup", AQUA), ("fine-tuned U-Net", ORANGE), ("new model", BLUE))):
+        ax.plot(t, after["y"][a:a + len(t)], color=INK, lw=1, alpha=0.55, label="real ECG")
+        ax.plot(t, draws[name][a:a + len(t)], color=color, lw=1.6, label=name)
+        ax.set_title(f"{name[0].upper()}{name[1:]}, calibrated on 10 s at rest: r = {person.loc[s, name]:.2f} over this person's recordings after exercise", fontsize=9, loc="left", color=INK)
+    axes[-1].set_xlabel("seconds", color=INK2, fontsize=8)
+    for ax in axes:
+        ax.legend(fontsize=8, loc="lower right", bbox_to_anchor=(1, 0.98), frameon=False, labelcolor=INK2, ncol=2)
+        ax.set_facecolor(SURFACE)
+        ax.set_yticks([])
+        ax.spines[["top", "right", "left"]].set_visible(False)
+        ax.spines["bottom"].set_color(MUTED)
+        ax.tick_params(colors=INK2, labelsize=8)
+    fig.tight_layout()
+    fig.savefig(OUT / "example.png", dpi=130, facecolor=SURFACE)
+    plt.close(fig)
+
+
 def main():
-    parts = {"train": run_train, "test": run_test, "control": run_control, "summary": summarize}
+    parts = {"train": run_train, "test": run_test, "control": run_control, "wrong_clip": run_wrong_clip, "no_states": run_no_states, "summary": summarize, "figure": figure}
     ap = argparse.ArgumentParser()
     ap.add_argument("--part", nargs="+", default=list(parts), choices=list(parts))
     args = ap.parse_args()

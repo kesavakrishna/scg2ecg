@@ -49,6 +49,7 @@ The bold tests are the four planned comparisons. The rule, fixed in advance: the
   lying still, a method with no network gets there too.
 - What the network adds is robustness: it keeps working better when the heart no longer behaves as it did in the clip. The
   likely reason is what it learned from other people, but that was not tested separately.
+- A lookup can also be trained. `docs/20_in_context.md` does that, and closes the gap after exercise.
 - This is the "try the dumbest baseline first" lesson again, this time applied to this project's own best result. The
   baseline used until now, the person's average beat pasted at detected beats (0.82 with 10 s), was too weak.
 

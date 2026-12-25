@@ -24,5 +24,7 @@ after-exercise recordings minus the first one, which one method uses.
   sqrt(rate) and squeezes the rest of the beat. It changes nothing measurable (+0.015, p = 0.09).
   Whatever changes with heart rate in the SCG-to-ECG mapping, it is not just the timing of the waves: the
   chest vibration itself changes with how hard the heart works.
+  Later result: simulated hearts do help a model that has learned to read the clip instead of being fine-tuned on it, 0.61 instead
+  of 0.52 with a rest clip (`docs/20_in_context.md`). There the vibration also gets a speed of its own.
 - **Practical upshot:** calibrate twice, at rest and after a minute of exercise (10 s each). That keeps
   quality up across the heart rates of everyday life. Rates far beyond both clips are untested.
