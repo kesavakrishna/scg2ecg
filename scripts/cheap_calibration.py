@@ -41,11 +41,12 @@ JITTER_MS = 10.0
 METRICS = ["r", "beat_se", "beat_ppv", "r_timing_abs_ms", "template_r", "beat_r", "r_amp_ratio"]
 
 
-def finetune_on(model, x, y, seed, steps=STEPS, lr=1e-4, batch=16):
-    """Fine-tune a copy on random crops of (x, y). Crops are as long as the clip allows (a multiple of 16)."""
+def finetune_on(model, x, y, seed, steps=STEPS, lr=1e-4, batch=16, part=None):
+    """Fine-tune a copy on random crops of (x, y). Crops are as long as the clip allows (a multiple of 16).
+    part: which parameters to update, as a function of their name (default: all of them)."""
     crop = min(LEN, len(x) // 16 * 16)
     m = copy.deepcopy(model).train()
-    opt = torch.optim.AdamW(m.parameters(), lr=lr, weight_decay=0.0)
+    opt = torch.optim.AdamW([p for n, p in m.named_parameters() if part is None or part(n)], lr=lr, weight_decay=0.0)
     rng = np.random.default_rng(seed)
     for _ in range(steps):
         a = rng.integers(0, len(x) - crop + 1, batch)
