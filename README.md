@@ -123,6 +123,7 @@ In CEBS 1.0.0 the rest record of subjects 2-20 is a byte-identical copy of the a
 copied: `b002.atr`-`b020.atr` still mark the beats of the genuine (now missing) rest recordings, so they
 do not line up with the `bNNN.dat` signals. This code uses each signal once, with its matching
 annotations (`scg2ecg/data.py: usable_records`).
+PhysioNet prepared the correct rest files in 2015 but never released them (`docs/01_original.md`).
 
 ## Layout
 

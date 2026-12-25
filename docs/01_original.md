@@ -47,12 +47,18 @@ The generator's loss has three parts; only one of them does anything:
 The generator's last layer is the same instance normalisation, so every 1 s output window has the same
 mean and SD: the model cannot draw a flat line, whatever the input.
 
-## The data problem nobody noticed
+## A data problem in CEBS
 
 For subjects 2-20 the rest record is a byte-identical copy of the after-music record (`b002.dat ==
 p002.dat`, ...; 19 of 20). Only subject 1 has a distinct rest record. So in SPL 2022 the "basal" and
 "post-music" columns are, for 19 of 20 people, two runs on the same data (0.890 vs 0.876: the difference
 is training noise). The bug is still in CEBS 1.0.0 as distributed today; the rebuild uses each signal once.
+
+PhysioNet knew about it. A corrected version 1.1, with the real rest recordings renamed `a001`-`a020`, was prepared in
+August 2015 but never released; it sits in a leftover folder, https://archive.physionet.org/pn6/cebsdb-tmp/. Checked
+on 2026-12-24: for all 20 people, its headers carry the same signal checksums as today's `b` headers, which today's
+`b002`-`b020` signals do not match, and its beat marks are identical to today's `b` marks. These recordings are not
+used anywhere in this rebuild. (An earlier version of this note said nobody had noticed the problem. That was wrong.)
 
 ## What this means for the rebuild
 
