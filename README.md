@@ -40,6 +40,15 @@ laptop RTX 4060 (8 GB) and 16 CPU cores, about one GPU day in total, mostly the 
 | external test | `.venv\Scripts\python -m scripts.external` | results/external | ~30 min |
 | cheaper calibration | `.venv\Scripts\python -m scripts.cheap_calibration` | results/cheap_calibration | ~1 h |
 | leave one out | `.venv\Scripts\python -m scripts.loso` | results/loso | ~1.5 h |
+| check for irregular rhythms | `.venv\Scripts\python -m scripts.gate2` | results/gate2 | ~2 min |
+| timing guess from SCG | `.venv\Scripts\python -m scripts.delay_features` | results/delay_features | < 1 min |
+| per-beat confidence | `.venv\Scripts\python -m scripts.confidence` | results/confidence | not timed |
+| heart-rate calibration | `.venv\Scripts\python -m scripts.heart_rate` | results/heart_rate | not timed |
+| pooled training | `.venv\Scripts\python -m scripts.pooled` | results/pooled | ~1 h |
+| heart-failure patients | `.venv\Scripts\python -m scripts.rhc --part prep transfer revisit axes summary` | results/rhc | ~4 h |
+| fixed beat at perfect timing | `.venv\Scripts\python -m scripts.ceiling` | results/ceiling | not timed |
+| model's inner distance | `.venv\Scripts\python -m scripts.feature_distance` | results/feature_distance | ~5 min (CPU) |
+| summary figure | `.venv\Scripts\python -m scripts.figures` | results/figures | ~1 min |
 
 Long steps are resumable: re-running one skips the work already saved.
 
@@ -72,9 +81,18 @@ Follow-ups, after the holdout:
 - **Cheaper calibration:** 3 s of ECG gives 0.94; beat times alone give 0.84 (`docs/12_cheap_calibration.md`).
 - **Heartbeat check:** SCG periodicity passes 92% of real windows and about 0% of noise (`docs/10_gate.md`).
 - **Leave one out:** trained on 15 people, the U-Net beats the baseline for 14 of 16 (`docs/13_loso.md`).
+- **Heart rate:** a second 10 s calibration clip right after exercise lifts after-exercise r from 0.52 to
+  0.65. A time-warped rest clip does not help (`docs/14_heart_rate.md`).
+- **Heart-failure patients** (SCG-RHC, 39 patients): r 0.05 without calibration, 0.61 after 10 s and 0.66 after
+  30 s. A fixed beat at perfect timing reaches only 0.73 on them, against 0.97 on CEBS. Two recorders' clocks drift
+  apart in this dataset and had to be re-aligned first (`docs/15_patients.md`).
+- **Irregular rhythms:** a beat-shape check keeps 97% of irregular windows but lets some noise through,
+  so the check needs two levels (`docs/16_gate_irregular.md`).
+- **ECG-free aids:** timing guessed from SCG features, seed-disagreement confidence, and the model's inner
+  distance from its training people are all weak (`docs/17_delay_and_confidence.md`).
 
 Notes per phase in `docs/`: what the original did (01), GANs (04), calibration (05), holdout plan (06),
-clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-13).
+clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-17).
 
 ## Evaluation rules
 
@@ -87,6 +105,8 @@ clinical scoring (07), a write-up draft (08), holdout results (09), and follow-u
   pasted at beats detected in the SCG. It needs no learning beyond two averages.
 - Scores: Pearson r, RMSE, PRD, plus R-peaks found by neurokit2 in the output, compared with the
   database's lead I beat annotations (sensitivity, PPV, timing error, R-R error).
+- In the generated tables, `beat_r` of the average-heartbeat rows covers only people for whom it missed no beat, so
+  it flatters that baseline. r is not affected.
 
 ## A data note
 

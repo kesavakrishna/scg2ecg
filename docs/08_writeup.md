@@ -165,6 +165,48 @@ These came after the holdout, so they are development or external evidence, not 
   U-Net still beats the baseline for 14 of 16 development people (0.65 against 0.41). The four holdout
   people just suited the baseline.
 
+![One unseen person, four steps](../results/figures/journey.png)
+
+*Subject 6, whom no model saw in training (`scripts/figures.py`). From top:
+- the SCG input;
+- the U-Net without calibration;
+- the same output shifted by a lag measured on 10 s of the person's ECG;
+- the U-Net fine-tuned on 3 s of their ECG;
+- the same U-Net fed white noise, which still draws ECG-like beats and is stopped by the heartbeat check.
+
+Grey is the real ECG.*
+
+## A second round: heart rate, timing, irregular rhythms, confidence
+
+- **Calibrating across heart rates** (`docs/14_heart_rate.md`).
+  - Adding 10 s recorded right after exercise to the 10 s at rest lifts after-exercise r from 0.52 to 0.65
+    (better for 28 of 31 people).
+  - Where the heart rate is more than 1.5 times the calibration's, r goes from 0.31 to 0.68.
+  - Time-warping the rest clip to fake a faster heart does nothing. The chest vibration itself changes
+    with effort, not just its timing.
+- **Guessing the timing offset from the SCG alone** (`docs/17_delay_and_confidence.md`). It doesn't work on
+  the training sensor (13.4 ms error against 7.7 ms for no correction). It partly works on a new sensor
+  (21 ms against 35 ms), mostly because the new sensor's average offset is consistent. A few seconds of ECG
+  does far better (2-3 ms).
+- **A heartbeat check that is fair to irregular hearts** (`docs/16_gate_irregular.md`).
+  - Beat-shape consistency plus interval regularity keeps 97% of windows with an irregular beat, where
+    periodicity keeps only 46%.
+  - But it also passes a third of brown noise and half of coarsely scrambled SCG.
+  - So the check should have two levels: show, show flagged, or withhold.
+- **Per-beat confidence from seed disagreement** (`docs/17_delay_and_confidence.md`).
+  - It is weak: Spearman 0.36 with beat quality.
+  - It is blind to errors the seeds share. Subject 6 is confidently wrong: seed agreement 0.90, beat
+    quality -0.05.
+  - The model's inner features don't help either. Subject 6 looks no more unfamiliar than most (11th farthest
+    of 16 from the training people).
+- **Heart-failure patients** (`docs/15_patients.md`, SCG-RHC on PhysioNet, 39 patients).
+  - The first run looked hopeless. Part of the reason was that the ECG and SCG recorders' clocks drift apart by
+    1.6 ms per minute. Correcting that lifted r from 0.57 to 0.66 on the same patients.
+  - Without calibration r is 0.05. With 10 s it is 0.61, with 30 s 0.66 (median patient 0.73).
+  - Their ECG varies more: even a fixed beat pasted at the true R-peaks reaches only 0.73, against 0.97 on CEBS.
+  - Training on two datasets instead of one does not help on this third one.
+  - In the 3 patients with two usable visits, a calibration from the earlier visit was much worse.
+
 ## What I would tell my 2022 self
 
 - **Split by person, and say which question the number answers.** Same-person r of 0.9 and new-person r

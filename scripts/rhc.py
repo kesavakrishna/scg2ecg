@@ -449,7 +449,8 @@ def summarize():
     if tr.exists():
         df = pd.read_csv(tr)
         df = df[df.visit == 1]
-        df["label"] = df.method + df.calib_s.map(lambda c: "" if c == 0 else f" {int(c)}s")
+        suffix = lambda c: "" if c == 0 else f" {int(c)}s"
+        df["label"] = df.method + df.calib_s.map(suffix)
         order = ["unet", "unet_shift 30s", "avg_beat_own 10s", "avg_beat_own 30s", "unet_finetune 10s",
                  "unet_finetune 30s", "trained_cebs", "trained_sst", "trained_pooled", "trained_cebs_finetune 10s",
                  "trained_sst_finetune 10s", "trained_pooled_finetune 10s"]
@@ -474,7 +475,24 @@ def summarize():
                 d = (pp[a] - pp[b]).dropna()
                 lines.append(f"- {a} vs {b}: better for {(d > 0).sum()} of {len(d)} patients; mean r difference "
                              f"{d.mean():+.3f}")
-        lines.append("")
+        old = pd.read_csv(OUT / "uncorrected" / "transfer.csv")
+        old = old[old.record.isin(df.record)]
+        before = old.groupby([old.method + old.calib_s.map(suffix), "patient"]).r.mean()
+        lines += ["", "## The clock correction: the same patients before and after", ""]
+        for m in ("avg_beat_own 30s", "unet_finetune 10s", "unet_finetune 30s"):
+            d = pp[m] - before[m]
+            lines.append(f"- {m}: mean r {before[m].mean():.3f} -> {pp[m].mean():.3f}, better for {(d > 0).sum()} of {len(d)}")
+        ft = pp["unet_finetune 30s"]
+        ref = pd.read_csv(RESULTS / "ceiling" / "per_person.csv").query("dataset == 'SCG-RHC'").set_index("person").calib_beat
+        late = df[df.label == "unet_finetune 30s"].groupby("patient").r_timing_abs_ms.mean()
+        # beat_r is undefined for a recording where the average beat missed a beat, so compare only shared recordings
+        ib = df.groupby(["label", "record"]).beat_r_irregular.mean().unstack(0)[["avg_beat_own 30s", "unet_finetune 30s"]].dropna()
+        lines += ["", "## Spread over patients (unet_finetune 30s)", "",
+                  f"- median r {ft.median():.3f}; {(ft >= 0.8).sum()} of {len(ft)} patients at 0.8 or more, {(ft < 0.3).sum()} below 0.3",
+                  f"- timing error: median patient {late.median():.1f} ms, mean {late.mean():.1f} ms",
+                  f"- Spearman with a fixed beat at perfect timing (scripts/ceiling.py): {ft.corr(ref, method='spearman'):.2f}",
+                  f"- irregular beats, the {len(ib)} recordings where both have a score: median beat r {ib.iloc[:, 1].median():.2f} "
+                  f"against {ib.iloc[:, 0].median():.2f} for the patient's own average beat", ""]
     rv = OUT / "revisit.csv"
     if rv.exists():
         df = pd.read_csv(rv)
