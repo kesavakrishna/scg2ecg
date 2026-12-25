@@ -1,0 +1,80 @@
+run,time,why,mean_r,A,B,C,D,E
+1,05:17:03,"v1: fast + slow matched filter, threshold 3.2, average ECG beat [built without A]",0.8291,0.6275,0.8741,0.8648,0.8848,0.8945
+2,05:17:16,"v1: fast + slow matched filter, threshold 3.2, average ECG beat [built without B]",0.8300,0.7221,0.7961,0.8671,0.8912,0.8733
+3,05:17:30,"v1: fast + slow matched filter, threshold 3.2, average ECG beat [built without C]",0.8361,0.7735,0.9195,0.7690,0.8474,0.8713
+4,05:17:44,"v1: fast + slow matched filter, threshold 3.2, average ECG beat [built without D]",0.8211,0.7095,0.8988,0.8267,0.7804,0.8899
+5,05:17:58,"v1: fast + slow matched filter, threshold 3.2, average ECG beat [built without E]",0.8458,0.7672,0.9037,0.8595,0.8907,0.8077
+6,05:23:23,"v2 leave-one-out: + quiet test, capped heights, first-swing fallback [built from BCDE]",0.8124,0.6689,0.8506,0.8081,0.8529,0.8815
+7,05:23:34,"v2 leave-one-out: + quiet test, capped heights, first-swing fallback [built from ACDE]",0.8152,0.6616,0.8249,0.8678,0.8624,0.8594
+8,05:23:45,"v2 leave-one-out: + quiet test, capped heights, first-swing fallback [built from ABDE]",0.8169,0.7196,0.9031,0.7884,0.8230,0.8503
+9,05:23:55,"v2 leave-one-out: + quiet test, capped heights, first-swing fallback [built from ABCE]",0.7811,0.6127,0.8604,0.8104,0.7732,0.8487
+10,05:24:06,"v2 leave-one-out: + quiet test, capped heights, first-swing fallback [built from ABCD]",0.8156,0.7105,0.8988,0.8275,0.8295,0.8117
+11,05:24:16,v2 leave-family-out: same design judged on the family it has not seen [built from BCE],0.5796,0.0094,0.9145,0.8430,0.2272,0.9038
+12,05:24:27,v2 leave-family-out: same design judged on the family it has not seen [built from AD],0.4872,0.7681,0.3115,0.2756,0.8709,0.2099
+13,05:27:08,"v3 leave-one-out: + local competition, cap 1.0, fallback spread over all delays [built from BCDE]",0.8353,0.6642,0.9129,0.8445,0.8645,0.8903
+14,05:27:19,"v3 leave-one-out: + local competition, cap 1.0, fallback spread over all delays [built from ACDE]",0.8509,0.7539,0.8630,0.8928,0.8714,0.8736
+15,05:27:29,"v3 leave-one-out: + local competition, cap 1.0, fallback spread over all delays [built from ABDE]",0.8490,0.7809,0.9515,0.8263,0.8224,0.8641
+16,05:27:40,"v3 leave-one-out: + local competition, cap 1.0, fallback spread over all delays [built from ABCE]",0.8361,0.7153,0.9449,0.8555,0.7773,0.8873
+17,05:27:50,"v3 leave-one-out: + local competition, cap 1.0, fallback spread over all delays [built from ABCD]",0.8543,0.7845,0.9346,0.8627,0.8827,0.8068
+18,05:28:01,v3 leave-family-out [built from BCE],0.6488,0.0266,0.9066,0.8877,0.5056,0.9173
+19,05:28:12,v3 leave-family-out [built from AD],0.7176,0.8174,0.7228,0.6323,0.8657,0.5501
+20,05:31:18,"v4 leave-one-out: only strong matches suppress, narrower slow bump, dead time in fallback [built from BCDE]",0.8457,0.7072,0.9065,0.8521,0.8721,0.8907
+21,05:31:28,"v4 leave-one-out: only strong matches suppress, narrower slow bump, dead time in fallback [built from ACDE]",0.8644,0.7588,0.9133,0.8867,0.8888,0.8743
+22,05:31:39,"v4 leave-one-out: only strong matches suppress, narrower slow bump, dead time in fallback [built from ABDE]",0.8579,0.8102,0.9484,0.8208,0.8449,0.8650
+23,05:31:49,"v4 leave-one-out: only strong matches suppress, narrower slow bump, dead time in fallback [built from ABCE]",0.8311,0.6447,0.9510,0.8560,0.8150,0.8886
+24,05:31:59,"v4 leave-one-out: only strong matches suppress, narrower slow bump, dead time in fallback [built from ABCD]",0.8616,0.8040,0.9373,0.8637,0.8961,0.8068
+25,05:32:10,v4 leave-family-out [built from BCE],0.6443,0.0110,0.9095,0.8941,0.4884,0.9184
+26,05:32:21,v4 leave-family-out [built from AD],0.7408,0.8360,0.7158,0.6528,0.8893,0.6101
+27,05:36:34,"v5 leave-family-out: fallback with two swing speeds, burst after, quiet before [built from BCE]",0.6950,0.2148,0.9068,0.8918,0.5443,0.9175
+28,05:36:44,"v5 leave-family-out: fallback with two swing speeds, burst after, quiet before [built from AD]",0.6750,0.6554,0.6741,0.6205,0.8880,0.5368
+29,05:36:55,v5 leave-one-out [built from BCDE],0.8337,0.6449,0.9058,0.8516,0.8753,0.8906
+30,05:37:06,v5 leave-one-out [built from ACDE],0.8587,0.7396,0.9015,0.8867,0.8917,0.8740
+31,05:37:16,v5 leave-one-out [built from ABDE],0.8292,0.6678,0.9475,0.8191,0.8490,0.8628
+32,05:37:27,v5 leave-one-out [built from ABCE],0.7990,0.4825,0.9508,0.8555,0.8195,0.8868
+33,05:37:37,v5 leave-one-out [built from ABCD],0.8302,0.6501,0.9357,0.8627,0.8968,0.8057
+34,05:39:25,v6 leave-family-out: pickier fallback [built from BCE],0.6799,0.1680,0.9095,0.8942,0.5092,0.9184
+35,05:39:35,v6 leave-family-out: pickier fallback [built from AD],0.7326,0.8048,0.7042,0.6493,0.8911,0.6137
+36,05:39:46,v6 leave-one-out: pickier fallback [built from BCDE],0.8462,0.7059,0.9065,0.8520,0.8756,0.8909
+37,05:39:57,v6 leave-one-out: pickier fallback [built from ACDE],0.8648,0.7586,0.9123,0.8869,0.8917,0.8745
+38,05:40:07,v6 leave-one-out: pickier fallback [built from ABDE],0.8555,0.7933,0.9487,0.8205,0.8493,0.8656
+39,05:40:17,v6 leave-one-out: pickier fallback [built from ABCE],0.8289,0.6283,0.9513,0.8562,0.8195,0.8891
+40,05:40:28,v6 leave-one-out: pickier fallback [built from ABCD],0.8585,0.7858,0.9377,0.8637,0.8978,0.8074
+41,05:45:30,v9 leave-family-out: shared shape at two speeds + fallback [built from BCE],0.8303,0.6161,0.9076,0.8947,0.8146,0.9183
+42,05:45:41,v9 leave-family-out: shared shape at two speeds + fallback [built from AD],0.8215,0.8373,0.8510,0.7766,0.8924,0.7503
+43,05:45:51,v9 leave-one-out: shared shape at two speeds + fallback [built from BCDE],0.8517,0.6649,0.9069,0.9197,0.8747,0.8921
+44,05:46:02,v9 leave-one-out: shared shape at two speeds + fallback [built from ACDE],0.8642,0.7415,0.9145,0.8978,0.8913,0.8761
+45,05:46:13,v9 leave-one-out: shared shape at two speeds + fallback [built from ABDE],0.8563,0.7774,0.9466,0.8373,0.8486,0.8716
+46,05:46:23,v9 leave-one-out: shared shape at two speeds + fallback [built from ABCE],0.8434,0.6962,0.9403,0.8584,0.8277,0.8946
+47,05:46:34,v9 leave-one-out: shared shape at two speeds + fallback [built from ABCD],0.8507,0.7218,0.9345,0.8769,0.8960,0.8245
+48,05:49:44,"v11 leave-family-out: three speeds, only clearly strong matches suppress [built from BCE]",0.8152,0.5952,0.8833,0.8784,0.8113,0.9078
+49,05:49:54,"v11 leave-family-out: three speeds, only clearly strong matches suppress [built from AD]",0.7998,0.8472,0.7713,0.7475,0.8838,0.7491
+50,05:50:05,"v11 leave-one-out: three speeds, only clearly strong matches suppress [built from BCDE]",0.8309,0.6240,0.8769,0.8979,0.8713,0.8844
+51,05:50:15,"v11 leave-one-out: three speeds, only clearly strong matches suppress [built from ACDE]",0.8462,0.7355,0.8518,0.8813,0.8875,0.8750
+52,05:50:26,"v11 leave-one-out: three speeds, only clearly strong matches suppress [built from ABDE]",0.8318,0.7251,0.9152,0.8123,0.8460,0.8602
+53,05:50:36,"v11 leave-one-out: three speeds, only clearly strong matches suppress [built from ABCE]",0.8294,0.6864,0.9003,0.8471,0.8243,0.8887
+54,05:50:47,"v11 leave-one-out: three speeds, only clearly strong matches suppress [built from ABCD]",0.8316,0.6909,0.8930,0.8678,0.8889,0.8176
+55,05:52:11,"v12 leave-one-out: stricter slow filter, higher bar for the middle speed [built from BCDE]",0.8482,0.6714,0.8883,0.9183,0.8708,0.8920
+56,05:52:21,"v12 leave-one-out: stricter slow filter, higher bar for the middle speed [built from ACDE]",0.8574,0.7615,0.8642,0.8976,0.8879,0.8760
+57,05:52:32,"v12 leave-one-out: stricter slow filter, higher bar for the middle speed [built from ABDE]",0.8534,0.7876,0.9294,0.8343,0.8449,0.8707
+58,05:52:42,"v12 leave-one-out: stricter slow filter, higher bar for the middle speed [built from ABCE]",0.8488,0.7441,0.9255,0.8586,0.8220,0.8940
+59,05:52:53,"v12 leave-one-out: stricter slow filter, higher bar for the middle speed [built from ABCD]",0.8555,0.7609,0.9221,0.8771,0.8926,0.8250
+60,05:53:51,v13 leave-one-out: v9 plus a middle speed [built from BCDE],0.8377,0.5873,0.9081,0.9207,0.8804,0.8920
+61,05:54:01,v13 leave-one-out: v9 plus a middle speed [built from ACDE],0.8584,0.7107,0.9107,0.8986,0.8963,0.8757
+62,05:54:12,v13 leave-one-out: v9 plus a middle speed [built from ABDE],0.8438,0.7123,0.9459,0.8370,0.8526,0.8710
+63,05:54:23,v13 leave-one-out: v9 plus a middle speed [built from ABCE],0.8293,0.6286,0.9340,0.8606,0.8297,0.8936
+64,05:54:33,v13 leave-one-out: v9 plus a middle speed [built from ABCD],0.8372,0.6487,0.9342,0.8782,0.8999,0.8252
+65,05:55:27,v14 leave-one-out: separate bars for strong fast / slow matches [built from BCDE],0.8531,0.6822,0.9014,0.9195,0.8706,0.8918
+66,05:55:37,v14 leave-one-out: separate bars for strong fast / slow matches [built from ACDE],0.8664,0.7668,0.9049,0.8982,0.8866,0.8754
+67,05:55:48,v14 leave-one-out: separate bars for strong fast / slow matches [built from ABDE],0.8593,0.8044,0.9401,0.8364,0.8449,0.8709
+68,05:55:58,v14 leave-one-out: separate bars for strong fast / slow matches [built from ABCE],0.8553,0.7685,0.9322,0.8603,0.8222,0.8934
+69,05:56:09,v14 leave-one-out: separate bars for strong fast / slow matches [built from ABCD],0.8636,0.7921,0.9317,0.8778,0.8916,0.8250
+70,05:56:19,v14 leave-family-out [built from BCE],0.8365,0.6571,0.9018,0.8974,0.8092,0.9170
+71,05:56:30,v14 leave-family-out [built from AD],0.8263,0.8716,0.8457,0.7764,0.8874,0.7505
+72,05:58:18,"v15 leave-one-out: measured speeds per person, slow filter at 1.75 [built from BCDE]",0.8497,0.6766,0.9114,0.9113,0.8566,0.8926
+73,05:58:29,"v15 leave-one-out: measured speeds per person, slow filter at 1.75 [built from ACDE]",0.8664,0.7763,0.9054,0.8951,0.8806,0.8749
+74,05:58:39,"v15 leave-one-out: measured speeds per person, slow filter at 1.75 [built from ABDE]",0.8592,0.8137,0.9356,0.8381,0.8420,0.8667
+75,05:58:50,"v15 leave-one-out: measured speeds per person, slow filter at 1.75 [built from ABCE]",0.8532,0.7749,0.9295,0.8579,0.8119,0.8917
+76,05:59:00,"v15 leave-one-out: measured speeds per person, slow filter at 1.75 [built from ABCD]",0.8642,0.7986,0.9307,0.8755,0.8906,0.8255
+77,05:59:11,v15 leave-family-out [built from BCE],0.8283,0.6474,0.9106,0.8881,0.7826,0.9128
+78,05:59:21,v15 leave-family-out [built from AD],0.8276,0.8641,0.8514,0.7881,0.8891,0.7451
+79,06:00:39,final weights: v14 built from all five people,0.8668,0.7720,0.9324,0.8841,0.8689,0.8766

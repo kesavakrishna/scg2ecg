@@ -32,6 +32,7 @@ from __future__ import annotations
 
 import argparse
 import shutil
+from concurrent.futures import ProcessPoolExecutor
 from functools import lru_cache
 from pathlib import Path
 
@@ -151,22 +152,25 @@ def run_train():
 
 # ---------------------------------------------------------------- the test
 
-def run_test():
-    test, rows = people()[1], []
-    groups = [list(g) for g in np.array_split(test, 4)]
+def test_person(s: int) -> list[dict]:
+    groups, rows = [list(g) for g in np.array_split(people()[1], 4)], []
     nets = {f.stem: task_net.load(f) for f in sorted((OUT / "trained").glob("*.npz"))}
     nets["claude"] = task_net.load(OUT / "claude" / "weights.npz")
-    for s in test:
-        segs = test_segments(s)
-        low = [resample_poly(t["x"], 1, Q).astype(np.float32) for t in segs]
-        for name, net in nets.items():
-            if name.startswith("n13") and s not in groups[int(name[9])]:
-                continue
-            preds = [resample_poly(predict(net, x), Q, 1)[:len(t["y"])].astype(np.float32) for x, t in zip(low, segs)]
-            base = {"subject": s, "network": name, "kind": name.split("_")[0]}
-            rows.append(scored(base, segs, preds) if name == "claude" or name.startswith("n5") else
-                        {**base, "r": pearson(np.concatenate([t["y"] for t in segs]), np.concatenate(preds))})
-        print(f"tested on subject {s}", flush=True)
+    segs = test_segments(s)
+    low = [resample_poly(t["x"], 1, Q).astype(np.float32) for t in segs]
+    for name, net in nets.items():
+        if name.startswith("n13") and s not in groups[int(name[9])]:
+            continue
+        preds = [resample_poly(predict(net, x), Q, 1)[:len(t["y"])].astype(np.float32) for x, t in zip(low, segs)]
+        base = {"subject": s, "network": name, "kind": name.split("_")[0]}
+        rows.append(scored(base, segs, preds) if name == "claude" or name.startswith("n5") else
+                    {**base, "r": pearson(np.concatenate([t["y"] for t in segs]), np.concatenate(preds))})
+    return rows
+
+
+def run_test():
+    with ProcessPoolExecutor(4) as pool:
+        rows = [r for part in pool.map(test_person, people()[1]) for r in part]
     pd.DataFrame(rows).to_csv(OUT / "per_person.csv", index=False)
 
 
