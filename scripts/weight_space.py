@@ -139,13 +139,14 @@ def run_train():
     jobs |= {f"n5_seed{k}": (practice, k) for k in SEEDS}
     jobs |= {f"n13_group{g}_seed{k}": (practice + [s for s in test if s not in group], k)
              for g, group in enumerate(np.array_split(test, 4)) for k in SEEDS}
-    for name, (who, seed) in jobs.items():
-        task_net.save(train(who, loss, lr, seed), OUT / "trained" / f"{name}.npz")
-        print(f"trained {name}", flush=True)
     claude = OUT / "claude" / "weights.npz"
     if claude.exists():
-        for k in SEEDS:
-            task_net.save(train(practice, loss, lr, k, init=task_net.load(claude)), OUT / "trained" / f"n5fromclaude_seed{k}.npz")
+        jobs |= {f"n5fromclaude_seed{k}": (practice, k) for k in SEEDS}
+    for name, (who, seed) in jobs.items():
+        path = OUT / "trained" / f"{name}.npz"
+        if not path.exists():
+            task_net.save(train(who, loss, lr, seed, init=task_net.load(claude) if "fromclaude" in name else None), path)
+            print(f"trained {name}", flush=True)
 
 
 # ---------------------------------------------------------------- the test
