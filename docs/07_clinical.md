@@ -41,8 +41,10 @@ abnormal beat shapes.
 
 Every method still puts a beat at the irregular beats (95-99%). But an average beat pastes the same shape
 everywhere, so it fails exactly at the beats that differ, and those are the ones a clinician cares about.
-The fine-tuned U-Net follows the actual vibration beat by beat and keeps their shape (0.97). This is the
-real argument for a learned model over a template, and it only shows on the beats that are not average.
+The fine-tuned U-Net follows the actual vibration beat by beat and keeps their shape (0.97).
+
+That is an argument against pasting a template, but not for a learned model: a simple lookup in the calibration clip,
+with nothing learned, gets 0.965 on the same beats (`docs/18_lookup.md`).
 
 ## Flat-line test: inputs with no heartbeat
 

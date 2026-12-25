@@ -99,6 +99,11 @@ If each new person contributes a short paired recording, the 10-60 s at the star
 
 - **Fine-tuning on 10 s lifts every one of the 16 people.** Subject 6 goes from 0.03 to 0.98, and the
   lowest score is now 0.90 (subject 2).
+- **At rest, the network isn't what makes this work** (`docs/18_lookup.md`). For each moment of new vibration, find the
+  most similar moments in the clip and average the ECG recorded there: no network, no training. That scores 0.94 with
+  3 s and 0.95 with 10 s here, and 0.88 against the network's 0.86 on a new sensor.
+- **The network earns its place when the heart changes.** After exercise it leads the lookup by 0.13 with the better
+  calibration (0.65 against 0.52), and on heart-failure patients by 0.06 (0.61 against 0.55).
 - **It also holds across recordings:** calibrating on the separate after-music recording works as well.
 - **The caveat:** CEBS has one session per person, so a calibration surviving a new day or a re-attached
   sensor is untested.
@@ -113,8 +118,8 @@ From `docs/07_clinical.md`:
   error is half a QRS. After 30 s of calibration they are 8-15 ms.
 - **Irregular beats.** The person's own average beat pastes the same shape everywhere, so it fails at the
   beats that differ: per-beat r 0.73. The fine-tuned U-Net follows the actual vibration and keeps their
-  shape: 0.97. That is the argument for a learned model over a template, and it only appears on the
-  beats that are not average.
+  shape: 0.97. So does the lookup (0.965), at rest. On heart-failure patients the network does it better (0.57 against
+  0.44 with 10 s).
 - **Noise.** Every model draws a full-size, convincing ECG from white noise or scrambled SCG. A detached
   sensor would produce a believable fake ECG. Any real use needs a check that there is a heartbeat in the
   SCG before showing the output.
@@ -221,8 +226,8 @@ Grey is the real ECG.*
 
 - **Split by person, and say which question the number answers.** Same-person r of 0.9 and new-person r
   of 0.6 are different results.
-- **Compare against the dumbest baseline that could work.** Here that is the person's average beat, and
-  it beat the published model.
+- **Compare against the dumbest baseline that could work, and do it again for your own best result.** The person's
+  average beat beat the published model. Later, a lookup with no network tied my calibrated one at rest.
 - **Check that every loss term moves.** A discriminator whose loss cannot depend on its input is easy to
   miss if you only look at the final r.
 - **Look at the data files.** Two of three result columns were the same recording.

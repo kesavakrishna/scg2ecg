@@ -32,6 +32,9 @@ For scale: a U-Net trained on about 35 minutes of each person's own data reaches
 - The number of fine-tuning steps was chosen per fold on the 2 tune people, never on test people. The
   choice hardly matters: every option from 50 to 400 steps scores within about 0.01.
 
+**Follow-up:** the average beat turned out to be too weak a baseline. Looking up the most similar moments of the clip, with no
+network and no training, does as well as fine-tuning at rest, but not after exercise or on patients (`docs/18_lookup.md`).
+
 ## What this does and does not show
 
 - Calibration needs a short real ECG from the person. The use case this supports is "record the ECG

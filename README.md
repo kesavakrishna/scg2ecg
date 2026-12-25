@@ -43,6 +43,7 @@ laptop RTX 4060 (8 GB) and 16 CPU cores, about 32 hours in total, 12 of them for
 | heartbeat check | `.venv\Scripts\python -m scripts.gate` | results/gate | ~20 min |
 | external test | `.venv\Scripts\python -m scripts.external` | results/external | ~30 min |
 | cheaper calibration | `.venv\Scripts\python -m scripts.cheap_calibration` | results/cheap_calibration | ~1 h |
+| calibration without a network | `.venv\Scripts\python -m scripts.lookup` | results/lookup | ~15 min (mostly CPU) |
 | calibrating a part of the model | `.venv\Scripts\python -m scripts.calibration_parts` | results/calibration_parts | ~1.6 h |
 | leave one out | `.venv\Scripts\python -m scripts.loso` | results/loso | ~1.5 h |
 | check for irregular rhythms | `.venv\Scripts\python -m scripts.gate2` | results/gate2 | ~2 min |
@@ -73,6 +74,7 @@ person, same 5 min recording); the others score each person's 'late' data.
 | paired GANs (pix2pix, CycleGAN, 2-generator / 6-discriminator cGAN) | 0.59-0.62 |
 | CycleGAN, unpaired | 0.12 |
 | U-Net fine-tuned on 10 s of the new person's data | 0.96 |
+| no network: look up the most similar moments of the same 10 s | 0.95 |
 | U-Net, same people it was trained on | 0.99 |
 
 Holdout (4 people, scored once): the U-Net fine-tuned on 10 s reaches 0.94, the best method for every
@@ -80,6 +82,10 @@ holdout person. Without calibration, the average-heartbeat baseline (0.69) beat 
 four people, reversing the development result. See `docs/09_holdout.md`.
 
 Follow-ups, after the holdout:
+- **Does calibration need the network?** Not at rest. Averaging the ECG at the most similar moments of the person's clip,
+  with nothing trained, does as well on CEBS (0.937 against 0.934 with 3 s) and on a new sensor (0.875 against 0.863).
+  After exercise (0.52 against 0.65) and on heart-failure patients (0.55 against 0.61) the network wins
+  (`docs/18_lookup.md`).
 - **External test** on SensSmartTech (32 new people, a different sensor and lab): CEBS models score r ≈ 0.2
   without calibration and 0.86 after fine-tuning on 10 s from another recording; about 0.5 after exercise
   (`docs/11_external.md`).
@@ -100,7 +106,7 @@ Follow-ups, after the holdout:
   distance from its training people are all weak (`docs/17_delay_and_confidence.md`).
 
 Notes per phase in `docs/`: what the original did (01), GANs (04), calibration (05), holdout plan (06),
-clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-17).
+clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-18).
 
 ## Evaluation rules
 
