@@ -84,8 +84,9 @@ Follow-ups, after the holdout:
 - **Heart rate:** a second 10 s calibration clip right after exercise lifts after-exercise r from 0.52 to
   0.65. A time-warped rest clip does not help (`docs/14_heart_rate.md`).
 - **Heart-failure patients** (SCG-RHC, 39 patients): r 0.05 without calibration, 0.61 after 10 s and 0.66 after
-  30 s. A fixed beat at perfect timing reaches only 0.73 on them, against 0.97 on CEBS. Two recorders' clocks drift
-  apart in this dataset and had to be re-aligned first (`docs/15_patients.md`).
+  30 s. A fixed beat at perfect timing reaches only 0.73 on them, against 0.97 on CEBS. Training on the patients
+  themselves, with one or three axes, does not replace calibration. Two recorders' clocks drift apart in this dataset
+  and had to be re-aligned first (`docs/15_patients.md`).
 - **Irregular rhythms:** a beat-shape check keeps 97% of irregular windows but lets some noise through,
   so the check needs two levels (`docs/16_gate_irregular.md`).
 - **ECG-free aids:** timing guessed from SCG features, seed-disagreement confidence, and the model's inner

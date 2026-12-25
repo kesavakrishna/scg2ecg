@@ -205,6 +205,10 @@ Grey is the real ECG.*
   - Without calibration r is 0.05. With 10 s it is 0.61, with 30 s 0.66 (median patient 0.73).
   - Their ECG varies more: even a fixed beat pasted at the true R-peaks reaches only 0.73, against 0.97 on CEBS.
   - Training on two datasets instead of one does not help on this third one.
+  - Training on the patients themselves does not replace calibration either: r is still about zero on a new patient,
+    with one axis or all three. After 10 s of calibration it is slightly ahead of training on CEBS (0.65 against 0.61).
+  - The reason is timing first, shape second. Other people's average beat pasted at the true R-peaks scores 0.48
+    here (0.85 on CEBS). Pasted 40 ms off, about the error of these uncalibrated models, it scores zero everywhere.
   - In the 3 patients with two usable visits, a calibration from the earlier visit was much worse.
 
 ## What I would tell my 2022 self

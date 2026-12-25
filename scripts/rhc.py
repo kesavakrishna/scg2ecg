@@ -515,7 +515,10 @@ def summarize():
         for m in ("no_calibration", "finetune_10s"):
             d = (pp.loc[m][3] - pp.loc[m][1]).dropna()
             lines.append(f"- {m}: 3 axes minus 1 axis: mean r {d.mean():+.3f}, better for {(d > 0).sum()} of {len(d)}")
-        lines.append("")
+        cebs = pd.read_csv(tr).query("visit == 1 and method == 'unet_finetune' and calib_s == 10").groupby("patient").r.mean()
+        d = (pp.loc["finetune_10s"][1] - cebs).dropna()
+        lines += [f"- finetune_10s, 1 axis: trained on patients minus trained on CEBS (A2; not planned): mean r "
+                  f"{d.mean():+.3f}, better for {(d > 0).sum()} of {len(d)}", ""]
     (OUT / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 

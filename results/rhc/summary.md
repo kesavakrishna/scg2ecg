@@ -78,3 +78,16 @@ trained_*: U-Nets of scripts/pooled.py (CEBS only / SensSmartTech only / both), 
 - avg_beat_own: previous-visit calibration minus same-visit: mean r -0.376, lower for 3 of 3 patients
 - unet_shift: previous-visit calibration minus same-visit: mean r -0.029, lower for 3 of 3 patients
 
+## B5: U-Nets trained on patients, 1 axis vs 3 axes (unseen patients, 4 folds)
+
+|                       |   patients |      r |   beat_se |   beat_ppv |   r_timing_abs_ms |   template_r |   beat_r |   r_amp_ratio |
+|:----------------------|-----------:|-------:|----------:|-----------:|------------------:|-------------:|---------:|--------------:|
+| (1, 'finetune_10s')   |         38 |  0.647 |     0.8   |      0.847 |            13.579 |        0.875 |    0.783 |         1.506 |
+| (1, 'no_calibration') |         38 |  0.04  |     0.794 |      0.816 |            38.561 |        0.112 |    0.046 |        -1.074 |
+| (3, 'finetune_10s')   |         38 |  0.652 |     0.796 |      0.846 |            13.675 |        0.894 |    0.798 |         1.912 |
+| (3, 'no_calibration') |         38 | -0.016 |     0.785 |      0.792 |            39.939 |       -0.013 |   -0.023 |        -2.159 |
+
+- no_calibration: 3 axes minus 1 axis: mean r -0.056, better for 16 of 38
+- finetune_10s: 3 axes minus 1 axis: mean r +0.005, better for 21 of 38
+- finetune_10s, 1 axis: trained on patients minus trained on CEBS (A2; not planned): mean r +0.038, better for 33 of 38
+

@@ -28,7 +28,8 @@ Recordings used:
 
 The first full run gave strange numbers: U-Nets trained on these patients themselves scored r = 0.03 on unseen
 patients, and even after calibration, beat timing stayed poor. Checking the timing turned up a
-fault in how the two devices line up.
+fault in how the two devices line up. Fixing it helped every calibrated model, but not that first number (now 0.04):
+the reasons for that one are under B5.
 
 - **The two ECG recorders run on separate clocks.** The patch's accelerometer and its own ECG share one
   clock; the catheter lab's lead I has another. They are aligned at the start of each recording and then drift
@@ -48,22 +49,26 @@ come to about 2 ms, so neither should be affected.
 
 ## How high could any method score? A fixed beat at perfect timing
 
-To read the patient numbers, `scripts/ceiling.py` pastes each person's own average ECG beat at the *true*
-R-peaks, taken from the ECG itself. No SCG and no model are involved: it is a method that times every beat
-perfectly and draws the same beat each time.
+To read the patient numbers, `scripts/ceiling.py` pastes one average ECG beat at the *true* R-peaks, taken from
+the ECG itself. No SCG and no model are involved: it is a method that times every beat perfectly and draws the
+same beat each time. The beat is either the person's own, or the average of everyone else's, which is the best guess
+without calibration.
 
-| dataset | people | fixed beat, perfect timing (mean r) | people below 0.5 |
-|---|---|---|---|
-| CEBS | 16 | 0.97 | 0 |
-| SensSmartTech, rest | 31 | 0.93 | 0 |
-| SensSmartTech, after exercise | 32 | 0.80 | 0 |
-| SCG-RHC | 39 | **0.73** | 5 |
+| mean r | people | own beat | other people's beat | other people's beat, 40 ms off |
+|---|---|---|---|---|
+| CEBS | 16 | 0.97 | 0.85 | -0.03 |
+| SensSmartTech, rest | 31 | 0.93 | 0.80 | -0.06 |
+| SensSmartTech, after exercise | 32 | 0.80 | 0.73 | -0.08 |
+| SCG-RHC | 39 | **0.73** | **0.48** | -0.12 |
 
 - On CEBS a fixed beat at the right times is almost the whole ECG: once a model has the person's beat, timing is
   most of the job. 10 s of calibration reaches 0.96 there.
 - In these patients the ECG itself varies far more. A method that times beats perfectly but draws one fixed beat
-  stops at 0.73. Irregular beats, changing conduction, the catheter and noise are possible reasons; they were
-  not separated here.
+  stops at 0.73 (5 of 39 patients are below 0.5). Irregular beats, changing conduction, the catheter and noise are
+  possible reasons; they were not separated here.
+- Their beats also differ more from each other. Someone else's beat costs 0.12 on CEBS and 0.25 here.
+- **Timing comes first, on every dataset.** Someone else's beat at the right time still gives 0.48-0.85. The same
+  beat 40 ms off gives nothing.
 
 ## A2: does calibration work on patients?
 
@@ -116,4 +121,39 @@ All 3 patients do worse with the older calibration. The first run pointed the sa
 against 0.13), but with the clocks uncorrected. The patch was re-attached in between, so position and time are mixed
 together. Until there is more data: recalibrate whenever the patch goes back on.
 
-B5_PENDING
+## B5: do three axes help? Does training on patients replace calibration?
+
+U-Nets trained on the patients themselves, in 4 folds so that every patient is scored by models that never saw them.
+They get either the dorsal-ventral axis alone or all three axes. 38 patients, 3 seeds.
+
+| input | no calibration | fine-tuned on 10 s |
+|---|---|---|
+| dorsal-ventral axis | 0.04 | **0.65** |
+| all three axes | -0.02 | **0.65** |
+
+- **Three axes don't help.** After calibration they make no difference (+0.005, better for 21 of 38). Without
+  calibration neither version works.
+- **Training on patients doesn't replace calibration.** Models that learned from 26 or 27 other patients still score
+  about zero on a new one.
+- **It gives a slightly better start.** After the same 10 s clip they beat the U-Net trained on healthy CEBS people for
+  33 of 38 patients, by 0.04 on average. This comparison was not planned in advance.
+
+**Why zero, if the models learned something?** Without calibration a model doesn't know two things about a new
+patient, and the table above shows what each one costs.
+
+- **When the beat comes.** These models find most beats (sensitivity 79%) but place them 39 ms off on average, and
+  being 40 ms off is enough to take r to zero. The delay from the heart's electrical signal to the chest vibration
+  differs from person to person. 10 s of ECG brings the error down to 14 ms.
+- **What the beat looks like.** Even perfectly timed, the other patients' average beat reaches only 0.48.
+
+The clock fix is not the reason. It matches two different ECG leads, which could have added an offset of its own to
+each patient, but the lag it finds at the start varies by only 5 ms (SD) between patients
+(`lag_start_ms` in `results/rhc/records.csv`).
+
+## What this adds up to
+
+- 10-30 s of the patient's own ECG lifts r from about 0 to 0.61-0.66, on a sensor and in people the model never saw.
+- Nothing tried here replaces that clip: not training on a second sensor, not three axes, not training on patients.
+  Only training on patients adds anything on top of it (0.04).
+- It stays well below the 0.94-0.96 of healthy people. Part of that is the patients' ECG itself: one fixed beat at
+  perfect timing stops at 0.73.

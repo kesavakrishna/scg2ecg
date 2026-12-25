@@ -1,14 +1,17 @@
-"""How far can a fixed beat go? The person's own average ECG beat pasted at the TRUE R-peaks (from the ECG itself).
+"""How far can a fixed beat go? One average ECG beat pasted at the TRUE R-peaks (from the ECG itself).
 
 Added after the SCG-RHC results, to read them (not part of any plan). No SCG and no model is involved: this is what a
 method would score if it timed every beat perfectly but drew the same beat each time. Where it is low, the ECG itself
 varies from beat to beat (or is noisy), and r of every SCG method is held down with it.
 
-Two templates per person:
-  calib_beat  the average beat of the same calibration clip the methods use
-              (CEBS: first 30 s of the music record; SensSmartTech: the 26 s first rest recording;
-               SCG-RHC: 30 s from 10 s, lead I synchronised to the patch)
-  test_beat   the average beat of the test part itself (the best any single fixed beat can do)
+Templates per person:
+  calib_beat   the average beat of the same calibration clip the methods use
+               (CEBS: first 30 s of the music record; SensSmartTech: the 26 s first rest recording;
+                SCG-RHC: 30 s from 10 s, lead I synchronised to the patch)
+  test_beat    the average beat of the test part itself (the best any single fixed beat can do)
+  others_beat  the mean calib_beat of the other people in the dataset: the shape to guess without calibration
+  others_40ms  the same, pasted 40 ms too early and 40 ms too late (mean of both): about the timing error of the
+               uncalibrated U-Nets on SCG-RHC
 Test parts as in each experiment: CEBS late part (16 development people), SensSmartTech rest and after-exercise
 recordings except the calibration one, SCG-RHC 60 s to 660 s (first visits, the 44 drift-corrected recordings).
 
@@ -25,25 +28,29 @@ from scg2ecg.paths import RESULTS
 from scg2ecg.splits import get_splits, segments
 
 from . import external, rhc
-from .calibration import calib_segment, raw_piece
+from .calibration import apply_shift, calib_segment, raw_piece
 from .simple_models import FS
 
 OUT = RESULTS / "ceiling"
 
 
-def fixed_beat(pieces_fit, tests) -> float:
-    """r of the pieces_fit average beat pasted at each test part's true R-peaks (pooled over test parts)."""
-    ab = AverageBeat(FS).fit(pieces_fit)
-    return score([t[1] for t in tests], [ab.paste(t[2], len(t[1])) for t in tests], [t[2] for t in tests], FS,
-                 detect=False)["r"]
+def beat_of(pieces) -> np.ndarray:
+    return AverageBeat(FS).fit(pieces).ecg_beat
+
+
+def pasted(beat, tests, early_ms=0) -> float:
+    """r of one fixed beat pasted at each test part's true R-peaks (pooled over test parts)."""
+    ab = AverageBeat(FS)
+    ab.ecg_beat = beat
+    return score([t[1] for t in tests], [apply_shift(ab.paste(t[2], len(t[1])), early_ms * FS // 1000) for t in tests],
+                 [t[2] for t in tests], FS, detect=False)["r"]
 
 
 def rows_cebs():
     for s in get_splits()["dev"]:
         cal = [raw_piece(calib_segment(s, 30))]
         tests = [raw_piece(seg) for seg in segments(s, FS)["late"]]
-        yield {"dataset": "CEBS", "person": s, "part": "test", "calib_beat": fixed_beat(cal, tests),
-               "test_beat": fixed_beat(tests, tests)}
+        yield {"dataset": "CEBS", "person": s, "part": "test"}, cal, tests
 
 
 def rows_sst():
@@ -56,8 +63,7 @@ def rows_sst():
         for part, files in (("rest", rest[1:]), ("after exercise", g[g.state != "B"].file.tolist())):
             tests = [(data[f]["scg"], data[f]["y"], data[f]["r"]) for f in files]
             if tests:
-                yield {"dataset": "SensSmartTech", "person": s, "part": part, "calib_beat": fixed_beat(cal, tests),
-                       "test_beat": fixed_beat(tests, tests)}
+                yield {"dataset": "SensSmartTech", "person": s, "part": part}, cal, tests
 
 
 def rows_rhc():
@@ -67,22 +73,32 @@ def rows_rhc():
         d = rhc.load(row.record)
         cl = rhc.cut(d, c0, c0 + 30 * FS)
         t = rhc.cut(d, rhc.TEST_START_S * FS, (rhc.TEST_START_S + rhc.TEST_LEN_S) * FS)
-        cal, tests = [(cl["scg"], cl["y"], cl["r"])], [(t["scg"], t["y"], t["r"])]
-        yield {"dataset": "SCG-RHC", "person": row.patient, "part": "test", "calib_beat": fixed_beat(cal, tests),
-               "test_beat": fixed_beat(tests, tests)}
+        yield ({"dataset": "SCG-RHC", "person": row.patient, "part": "test"}, [(cl["scg"], cl["y"], cl["r"])],
+               [(t["scg"], t["y"], t["r"])])
 
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
-    df = pd.DataFrame([*rows_cebs(), *rows_sst(), *rows_rhc()])
+    people = [*rows_cebs(), *rows_sst(), *rows_rhc()]
+    beats = {(k["dataset"], k["person"]): beat_of(cal) for k, cal, _ in people}
+    rows = []
+    for k, _, tests in people:
+        me = k["dataset"], k["person"]
+        others = np.mean([b for key, b in beats.items() if key[0] == me[0] and key != me], axis=0)
+        rows.append({**k, "calib_beat": pasted(beats[me], tests), "test_beat": pasted(beat_of(tests), tests),
+                     "others_beat": pasted(others, tests),
+                     "others_40ms": (pasted(others, tests, 40) + pasted(others, tests, -40)) / 2})
+    df = pd.DataFrame(rows)
     df.to_csv(OUT / "per_person.csv", index=False)
     t = df.groupby(["dataset", "part"], sort=False).agg(
         people=("person", "nunique"), calib_beat=("calib_beat", "mean"), calib_beat_median=("calib_beat", "median"),
-        test_beat=("test_beat", "mean"), below_0_5=("calib_beat", lambda v: int((v < 0.5).sum()))).round(3)
+        test_beat=("test_beat", "mean"), below_0_5=("calib_beat", lambda v: int((v < 0.5).sum())),
+        others_beat=("others_beat", "mean"), others_40ms=("others_40ms", "mean")).round(3)
     lines = ["# A fixed beat at perfect timing (generated by scripts/ceiling.py)", "",
-             "The person's own average ECG beat pasted at the true R-peaks: no SCG, no model. Pearson r per person, "
-             "then mean (and median) over people. calib_beat = average beat of the methods' calibration clip; "
-             "test_beat = average beat of the test part itself; below_0_5 = people with calib_beat r < 0.5.", "",
+             "One average ECG beat pasted at the true R-peaks: no SCG, no model. Pearson r per person, "
+             "then mean (and median) over people. calib_beat = the person's average beat in the methods' calibration "
+             "clip; test_beat = in the test part itself; below_0_5 = people with calib_beat r < 0.5; others_beat = "
+             "the other people's mean calib_beat; others_40ms = the same, pasted 40 ms early or late.", "",
              t.reset_index().to_markdown(index=False), ""]
     (OUT / "summary.md").write_text("\n".join(lines), encoding="utf-8")
     print("\n".join(lines))
