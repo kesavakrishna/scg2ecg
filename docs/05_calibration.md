@@ -24,8 +24,8 @@ For scale: a U-Net trained on about 35 minutes of each person's own data reaches
   timing error drops to 2 ms and beat PPV rises from 0.93 to 0.99, so the invented beats are gone.
 - **Correcting the delay alone recovers part of the gap** (0.62 to 0.72; better for 12 of 16 people,
   p = 0.003). The delay fitted on 10 s agrees with the best delay on the test data within a few ms for
-  most people; subject 6 is -33 ms against -38 ms. The rest of the gap is the person's own beat shape,
-  which other people's data cannot supply.
+  most people; subject 6 is -33 ms against -38 ms. Other people's beat shape drawn at the right times gets to
+  0.84 (`docs/12_cheap_calibration.md`); the gap above that is the person's own beat shape.
 - **The person's own average beat is the right baseline for calibration, and the U-Net still beats it**
   (15 or 16 of 16 people at every length). The margin is largest with 10 s (0.96 against 0.82), where
   10 beats make a noisy average.

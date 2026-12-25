@@ -8,6 +8,8 @@ Data: the [CEBS database](https://physionet.org/content/cebsdb/1.0.0/) on Physio
 I and II, respiration and SCG at 5 kHz; ODC-By 1.0).
 External test data: [SensSmartTech](https://physionet.org/content/senssmarttech/1.0.0/) on PhysioNet
 (Lazović et al.; 32 people; ECG and a chest accelerometer; CC BY 4.0).
+Heart-failure data: [SCG-RHC](https://physionet.org/content/scg-rhc-wearable-database/1.0.0/) on PhysioNet
+(Chan et al., 2023; 73 patients; lead I ECG, and a chest patch with a 3-axis accelerometer; ODC-By 1.0).
 
 ## Setup
 
@@ -19,12 +21,14 @@ curl -L -o data/cebsdb-1.0.0.zip https://physionet.org/content/cebsdb/get-zip/1.
 # for the external test only (CC BY 4.0, 265 MB):
 curl -L -o data/external/senssmarttech/senssmarttech.zip https://physionet.org/content/senssmarttech/get-zip/1.0.0/
 # unzip and rename the extracted folder to data/external/senssmarttech/sst
+# for the heart-failure patients only (3.9 GB): put the processed_data folder of
+# https://physionet.org/files/scg-rhc-wearable-database/1.0.0/ in data/external/scg_rhc/
 ```
 
 ## Reproduce
 
 Run from the repo root, in this order (later steps load earlier steps' models). Times are approximate on a
-laptop RTX 4060 (8 GB) and 16 CPU cores, about one GPU day in total, mostly the GANs.
+laptop RTX 4060 (8 GB) and 16 CPU cores, about 32 hours in total, 12 of them for the GANs.
 
 | step | command | writes | time |
 |---|---|---|---|
@@ -39,6 +43,7 @@ laptop RTX 4060 (8 GB) and 16 CPU cores, about one GPU day in total, mostly the 
 | heartbeat check | `.venv\Scripts\python -m scripts.gate` | results/gate | ~20 min |
 | external test | `.venv\Scripts\python -m scripts.external` | results/external | ~30 min |
 | cheaper calibration | `.venv\Scripts\python -m scripts.cheap_calibration` | results/cheap_calibration | ~1 h |
+| calibrating a part of the model | `.venv\Scripts\python -m scripts.calibration_parts` | results/calibration_parts | ~1.6 h |
 | leave one out | `.venv\Scripts\python -m scripts.loso` | results/loso | ~1.5 h |
 | check for irregular rhythms | `.venv\Scripts\python -m scripts.gate2` | results/gate2 | ~2 min |
 | timing guess from SCG | `.venv\Scripts\python -m scripts.delay_features` | results/delay_features | < 1 min |
@@ -46,7 +51,7 @@ laptop RTX 4060 (8 GB) and 16 CPU cores, about one GPU day in total, mostly the 
 | heart-rate calibration | `.venv\Scripts\python -m scripts.heart_rate` | results/heart_rate | not timed |
 | pooled training | `.venv\Scripts\python -m scripts.pooled` | results/pooled | ~1 h |
 | heart-failure patients | `.venv\Scripts\python -m scripts.rhc --part prep transfer revisit axes summary` | results/rhc | ~4 h |
-| fixed beat at perfect timing | `.venv\Scripts\python -m scripts.ceiling` | results/ceiling | not timed |
+| fixed beat at perfect timing | `.venv\Scripts\python -m scripts.ceiling` | results/ceiling | ~1 min (CPU) |
 | model's inner distance | `.venv\Scripts\python -m scripts.feature_distance` | results/feature_distance | ~5 min (CPU) |
 | summary figure | `.venv\Scripts\python -m scripts.figures` | results/figures | ~1 min |
 
@@ -78,7 +83,9 @@ Follow-ups, after the holdout:
 - **External test** on SensSmartTech (32 new people, a different sensor and lab): CEBS models score r ≈ 0.2
   without calibration and 0.86 after fine-tuning on 10 s from another recording; about 0.5 after exercise
   (`docs/11_external.md`).
-- **Cheaper calibration:** 3 s of ECG gives 0.94; beat times alone give 0.84 (`docs/12_cheap_calibration.md`).
+- **Cheaper calibration:** 3 s of ECG gives 0.94; beat times alone give 0.84. Updating only the normalisation
+  layers (2,944 of 1.9 million parameters) gives 0.958 with 10 s, against 0.965 for updating everything
+  (`docs/12_cheap_calibration.md`).
 - **Heartbeat check:** SCG periodicity passes 92% of real windows and about 0% of noise (`docs/10_gate.md`).
 - **Leave one out:** trained on 15 people, the U-Net beats the baseline for 14 of 16 (`docs/13_loso.md`).
 - **Heart rate:** a second 10 s calibration clip right after exercise lifts after-exercise r from 0.52 to

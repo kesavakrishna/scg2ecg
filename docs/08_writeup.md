@@ -156,7 +156,7 @@ These came after the holdout, so they are development or external evidence, not 
 - **How little calibration?** (`docs/12_cheap_calibration.md`)
   - 3 s of ECG, about three beats, already gives 0.94 on CEBS.
   - Beat times alone, without the ECG's shape, give 0.84, and only if the times are accurate to a few ms.
-  - The person-specific part is mostly their beat shape.
+  - So both parts count: the timing closes about 60% of the gap, the person's own beat shape the rest.
 - **A heartbeat check** (`docs/10_gate.md`).
   - The periodicity of the SCG's energy envelope passes 92% of real 8 s windows and essentially none of the
     noise or scrambled SCG. That stops the models from drawing an ECG out of nothing.
@@ -199,6 +199,11 @@ Grey is the real ECG.*
     quality -0.05.
   - The model's inner features don't help either. Subject 6 looks no more unfamiliar than most (11th farthest
     of 16 from the training people).
+- **Where calibration changes the model** (`docs/12_cheap_calibration.md`).
+  - It changes every block of the U-Net by 1-4%. No single block is essential, and none is enough on its own.
+  - Updating only the normalisation layers, one scale and one offset per channel, gives 0.958 after 10 s of ECG
+    against 0.965 for updating everything. That is 2,944 numbers out of 1.9 million.
+  - So the features look shared between people: a new person mostly needs them re-weighted, not relearned.
 - **Heart-failure patients** (`docs/15_patients.md`, SCG-RHC on PhysioNet, 39 patients).
   - The first run looked hopeless. Part of the reason was that the ECG and SCG recorders' clocks drift apart by
     1.6 ms per minute. Correcting that lifted r from 0.57 to 0.66 on the same patients.
@@ -223,10 +228,11 @@ Grey is the real ECG.*
 - **Lock a holdout and write the plan down before you look.** Here it overturned a 14-of-16 result.
 - **The interesting result is not the architecture.** It is that the person-specific part is small: a few
   seconds of their own ECG. It survives a new sensor and lab (0.86-0.90), but not a big change in heart rate.
+  On CEBS, updating 0.15% of the model is nearly enough to hold it.
 - **Test what the model does when there is nothing to see.** Every model here drew a convincing ECG from
   noise. A ten-line periodicity check stops that.
 
 ## Reproduce
 
-Everything runs from the repo root (`README.md`). It takes about one GPU day on a laptop RTX 4060, most
-of it on the GANs.
+Everything runs from the repo root (`README.md`). It takes about 32 hours on a laptop RTX 4060, 12 of
+them for the GANs.

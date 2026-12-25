@@ -109,7 +109,7 @@ def run(sp):
                 m = load_unet(k, seed)
                 full, base = calibrate(m, clip, 10, seed), {"fold": k, "subject": s, "seed": seed}
                 ref = {**base, "r_none": r_of(m, test), "r_full": r_of(full, test)}
-                pa, pb = dict(m.named_parameters()), dict(full.named_parameters())
+                pa, pb = m.state_dict(), full.state_dict()
                 for b in BLOCKS:
                     inside = lambda n: block(n) == b
                     names = [n for n in pa if inside(n)]
