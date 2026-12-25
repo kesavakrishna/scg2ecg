@@ -77,7 +77,7 @@ def record_list() -> pd.DataFrame:
         meta = json.load(open(j))
         rows.append({"record": name, "patient": int(name[3:6]), "visit": int(name.split("RHC")[1]),
                      "fine_alignment": bool(meta.get("fine_alignment", False)), "nyha": meta.get("NYHAC"),
-                     "challenge": meta.get("IsChallenge"), "history": meta.get("history of patient", "")})
+                     "challenge": meta.get("IsChallenge")})
     return pd.DataFrame(rows).sort_values(["patient", "visit"]).reset_index(drop=True)
 
 
