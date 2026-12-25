@@ -1,8 +1,8 @@
 """SCG-RHC: heart-failure patients, a third sensor (PhysioNet, ODC-By 1.0). Parts A2, A3, B4 (test) and B5.
 
-Data: 83 right-heart-catheter recordings (~10 min each) of 73 patients. A chest patch below the jugular notch records
+Data: 83 right-heart-catheter recordings (6-87 min, about 30 on average) of 73 patients. A chest patch below the jugular notch records
 a single-lead ECG and a 3-axis accelerometer; the catheter lab records a standard ECG, including lead I. Everything is
-at 500 Hz and synchronised. Used here: ECG lead I (target, as in CEBS), the patch's dorsal-ventral axis (the axis
+at 500 Hz, aligned at the start, but the two devices' clocks drift apart (see the amendment below). Used here: ECG lead I (target, as in CEBS), the patch's dorsal-ventral axis (the axis
 CEBS measures) and, for B5, all three axes. Only recordings marked fine_alignment are used, and only those where the
 lead I detector finds a plausible heart rate (30-150 bpm); 17 of the 83 recordings have no lead I channel at all
 and are left out. R-peaks: neurokit2 on lead I.
@@ -20,6 +20,13 @@ Plan, fixed before running (committed with this file):
   B5 axes       U-Nets trained on SCG-RHC patients themselves, 4 folds by patient (early stopping on ~10% of the
                 training patients), 1 axis (dorsal-ventral) vs 3 axes, 3 seeds; unseen patients, without and with
                 10 s fine-tuning.
+
+Amendment after the first full run (its results kept in results/rhc/uncorrected/): lead I drifts against the patch by
+a median 1.6 ms per minute (up to 4.0), so relative to the calibration clip it had slid a median 15 ms (up to 43) by
+the end of the test part, and the B5 models trained on misaligned pairs (whole recordings, up to 87 min). Lead I is now resampled onto the patch's clock using the patch's own ECG
+(sync_to_patch). Recordings where that lag cannot be tracked in at least 70% of 30 s windows are dropped (14 of 58).
+Nothing else changed. Fixed after seeing the uncorrected results; of the corrected ones, only the first recording's
+scores had been looked at when this was committed.
 
 Writes results/rhc/{records.csv, transfer.csv, revisit.csv, axes.csv, summary.md}.
 Run from the repo root:  .venv\\Scripts\\python -m scripts.rhc [--part prep transfer revisit axes summary]
@@ -74,21 +81,71 @@ def record_list() -> pd.DataFrame:
     return pd.DataFrame(rows).sort_values(["patient", "visit"]).reset_index(drop=True)
 
 
+SYNC_WIN_S, SYNC_SEARCH_MS, SYNC_MIN_C = 30, 60, 0.5
+SYNC_MIN_GOOD = 0.7  # recordings whose lag can be tracked in fewer windows than this are dropped
+
+
+def lead_lag(ref: np.ndarray, y: np.ndarray, centre: int, search: int) -> tuple[int, float]:
+    """Lag l (samples) maximising |corr(ref[n], y[n + l])| within centre +- search."""
+    m = abs(centre) + search
+    a = (ref[m:-m] - ref[m:-m].mean()) / (ref[m:-m].std() + 1e-9)
+    best, bc = centre, 0.0
+    for l in range(centre - search, centre + search + 1):
+        b = y[m + l:len(y) - m + l]
+        c = float(np.dot(a, (b - b.mean()) / (b.std() + 1e-9)) / len(a))
+        if abs(c) > abs(bc):
+            best, bc = l, c
+    return best, bc
+
+
+def sync_to_patch(patch_ecg: np.ndarray, y: np.ndarray) -> tuple[np.ndarray, np.ndarray, float]:
+    """The catheter-lab ECG and the patch run on separate clocks that drift apart by ~1-4 ms per minute (found after
+    the first run; the patch's own ECG shares the accelerometer's clock). Track the lag between the two ECGs in
+    30 s windows (each window searches +-60 ms around the previous estimate), smooth it, and resample lead I onto the
+    patch's clock. Returns the corrected lead I, the lag per window (ms) and the share of windows tracked."""
+    w, s = SYNC_WIN_S * FS, int(SYNC_SEARCH_MS * FS / 1000)
+    starts = list(range(0, len(y) - w + 1, w))
+    lags, good, prev = [], [], None
+    for a in starts:
+        # until the first confident window: wide search (+-200 ms) for the start offset; then track
+        centre, search = (0, int(0.2 * FS)) if prev is None else (prev, s)
+        l, c = lead_lag(patch_ecg[a:a + w], y[a:a + w], centre, search)
+        ok = abs(c) >= SYNC_MIN_C
+        lags.append(l if ok else (prev if prev is not None else 0))
+        good.append(ok)
+        if ok:
+            prev = l
+    lags = np.array(lags, float)
+    k = min(5, len(lags) // 2 * 2 + 1)
+    smooth = np.array([np.median(lags[max(0, i - k // 2):i + k // 2 + 1]) for i in range(len(lags))])
+    centres = np.array(starts) + w / 2
+    n = np.arange(len(y))
+    lag_n = np.interp(n, centres, smooth)
+    y_sync = np.interp(n + lag_n, n, y)
+    return y_sync, smooth * 1000 / FS, float(np.mean(good))
+
+
 def load(name: str) -> dict:
-    """Cached: band-passed, normalised axes (3, n), dorsal-ventral raw band-passed SCG, z-scored lead I, R-peaks."""
+    """Cached: band-passed, normalised axes (3, n), dorsal-ventral raw band-passed SCG, z-scored lead I synchronised
+    to the patch's clock, R-peaks, and the sync quality."""
     CACHE.mkdir(parents=True, exist_ok=True)
-    path = CACHE / f"rhc_{name}.npz"
+    path = CACHE / f"rhc_sync_{name}.npz"
     if not path.exists():
         rec = wfdb.rdrecord(str(RAW / name))
         assert rec.fs == FS
         sig = {n: rec.p_signal[:, i].astype(np.float64) for i, n in enumerate(rec.sig_name)}
         ecg = np.nan_to_num(sig["ECG_lead_I"])
-        y = zscore(bandpass(ecg - np.median(ecg), *ECG_BAND, FS))
+        y = bandpass(ecg - np.median(ecg), *ECG_BAND, FS)
+        pe = np.nan_to_num(sig["patch_ECG"])
+        y, lag_ms, good = sync_to_patch(bandpass(pe - np.median(pe), *ECG_BAND, FS), y)
+        y = zscore(y)
         raw = [bandpass(np.nan_to_num(sig[a]) - np.nanmedian(sig[a]), *SCG_BAND, FS) for a in AXES]
         x3 = np.stack([normalize_scg(a, FS) for a in raw]).astype(np.float32)
-        np.savez(path, x3=x3, scg=raw[2].astype(np.float32), y=y, r=detect_r_peaks(y, FS))
+        np.savez(path, x3=x3, scg=raw[2].astype(np.float32), y=y, r=detect_r_peaks(y, FS), lag_ms=lag_ms,
+                 sync_good=good)
     z = np.load(path)
-    return {"x3": z["x3"], "x": z["x3"][2], "scg": z["scg"], "y": z["y"], "r": z["r"]}
+    return {"x3": z["x3"], "x": z["x3"][2], "scg": z["scg"], "y": z["y"], "r": z["r"], "lag_ms": z["lag_ms"],
+            "sync_good": float(z["sync_good"])}
 
 
 def cut(d: dict, a: int, b: int | None = None) -> dict:
@@ -107,8 +164,11 @@ def usable(recs: pd.DataFrame) -> pd.DataFrame:
         d = load(row.record)
         minutes = len(d["y"]) / FS / 60
         hr = len(d["r"]) / minutes if minutes else 0
-        if minutes >= 3 and 30 <= hr <= 150 and np.std(d["scg"]) > 0:
-            keep.append({**row._asdict(), "minutes": round(minutes, 2), "hr": round(hr, 1)})
+        if minutes >= 3 and 30 <= hr <= 150 and np.std(d["scg"]) > 0 and d["sync_good"] >= SYNC_MIN_GOOD:
+            lag = d["lag_ms"]
+            keep.append({**row._asdict(), "minutes": round(minutes, 2), "hr": round(hr, 1),
+                         "sync_good": round(d["sync_good"], 2), "lag_start_ms": float(lag[0]),
+                         "lag_range_ms": float(lag.max() - lag.min())})
     return pd.DataFrame(keep).drop(columns=["Index"])
 
 
