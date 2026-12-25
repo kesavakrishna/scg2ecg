@@ -13,8 +13,9 @@ adds an identification module on top.
 - **ICPEEV 2023 (this paper):** an "identification module" (Pan-Tompkins) to tell ECG from SCG in a mixed
   signal before handing it to the SPL model. Its own results are QRS-detection accuracies of 93-97%. The
   abstract names the MIT-BIH arrhythmia database, but the CSVs in the repo (`DBS_1.csv`, `DBS_2.csv`) are
-  the Kaggle PTB heartbeat files (125 Hz single beats); the saved notebook cells that call the detector
-  fail with a `NameError`, and `Code.py` assumes 250 Hz on 1 kHz data. The 93-97% cannot be traced to code.
+  the Kaggle PTB heartbeat files (125 Hz single beats). Where the notebook cells that call the detector have
+  saved output, it is a `NameError`; `Code.py` assumes 250 Hz on 1 kHz data; and no code compares detected beats
+  with annotated ones. The 93-97% cannot be traced to the code that is left.
 
 ## The checklist, answered from the code
 
