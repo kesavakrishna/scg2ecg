@@ -21,12 +21,15 @@ Plan, fixed before anything was run on the test people (committed with this file
              at least 8 of the 11 people.
   also       description only: the average-heartbeat baseline and the 1.9M-number U-Net on the same 11 people, and normal
              training on the 5 people that starts from Claude's weights instead of random ones.
+  added      after the test, because the 13-14 people came out worse than the 5: 3,000 steps turned out to be too few for
+             them, so both were also trained for 9,000 (n5long, n13long). To see why Claude's forecast was too high: shape()
+             and the table of practice against test people. Not part of the rule.
   limits     one attempt, 11 test people who were already used in earlier phases, and a public dataset that Claude may
              have met in its own training.
 
-Writes results/weight_space/{choice.csv, per_person.csv, summary.md, trained/*.npz}; Claude's files go in claude/.
+Writes results/weight_space/{choice.csv, per_person.csv, shape.csv, summary.md, example.png, trained/*.npz}; Claude's files go in claude/.
 Run from the repo root:  .venv\\Scripts\\python -m scripts.weight_space --part prep --folder <empty folder>
-                         .venv\\Scripts\\python -m scripts.weight_space --part train test summary
+                         .venv\\Scripts\\python -m scripts.weight_space --part train test shape summary figure
 """
 from __future__ import annotations
 
@@ -88,7 +91,7 @@ def prep(folder: Path):
 
 # ---------------------------------------------------------------- normal training
 
-def train(who: list[int], loss: str, lr: float, seed: int, init: TinyNet | None = None) -> TinyNet:
+def train(who: list[int], loss: str, lr: float, seed: int, init: TinyNet | None = None, steps: int = STEPS) -> TinyNet:
     torch.manual_seed(seed)
     net = TinyNet().to(DEV)
     if init is not None:
@@ -98,8 +101,8 @@ def train(who: list[int], loss: str, lr: float, seed: int, init: TinyNet | None 
     n = np.array([len(d["x"]) for d in data])
     first, rng = np.concatenate([[0], np.cumsum(n)[:-1]]), np.random.default_rng(seed)
     opt = torch.optim.AdamW(net.parameters(), lr=lr, weight_decay=1e-4)
-    sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, STEPS)
-    for _ in range(STEPS):
+    sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, steps)
+    for _ in range(steps):
         p = rng.integers(0, len(who), BATCH)  # every window lies inside one person's record
         a = first[p] + (rng.random(BATCH) * (n[p] - WIN)).astype(int)
         i = torch.from_numpy(a[:, None] + np.arange(WIN)).to(DEV)
@@ -140,13 +143,15 @@ def run_train():
     jobs |= {f"n5_seed{k}": (practice, k) for k in SEEDS}
     jobs |= {f"n13_group{g}_seed{k}": (practice + [s for s in test if s not in group], k)
              for g, group in enumerate(np.array_split(test, 4)) for k in SEEDS}
+    jobs |= {name.replace("_", "long_", 1): job for name, job in jobs.items() if name.startswith(("n5", "n13"))}
     claude = OUT / "claude" / "weights.npz"
     if claude.exists():
         jobs |= {f"n5fromclaude_seed{k}": (practice, k) for k in SEEDS}
     for name, (who, seed) in jobs.items():
         path = OUT / "trained" / f"{name}.npz"
         if not path.exists():
-            task_net.save(train(who, loss, lr, seed, init=task_net.load(claude) if "fromclaude" in name else None), path)
+            task_net.save(train(who, loss, lr, seed, init=task_net.load(claude) if "fromclaude" in name else None,
+                                steps=3 * STEPS if "long" in name else STEPS), path)
             print(f"trained {name}", flush=True)
 
 
@@ -159,7 +164,7 @@ def test_person(s: int) -> list[dict]:
     segs = test_segments(s)
     low = [resample_poly(t["x"], 1, Q).astype(np.float32) for t in segs]
     for name, net in nets.items():
-        if name.startswith("n13") and s not in groups[int(name[9])]:
+        if "group" in name and s not in groups[int(name.split("group")[1][0])]:
             continue
         preds = [resample_poly(predict(net, x), Q, 1)[:len(t["y"])].astype(np.float32) for x, t in zip(low, segs)]
         base = {"subject": s, "network": name, "kind": name.split("_")[0]}
@@ -174,16 +179,39 @@ def run_test():
     pd.DataFrame(rows).to_csv(OUT / "per_person.csv", index=False)
 
 
+def shape_lines(r: pd.DataFrame) -> list[str]:
+    if not (OUT / "shape.csv").exists():
+        return []
+    d = pd.read_csv(OUT / "shape.csv").set_index("subject")
+    new = d[~d.practice]
+    top = new.match.nlargest(5).index
+    part = lambda who: ", ".join(f"{n} {r.loc[who, c].mean():.2f}" for c, n in (("claude", "Claude's"), ("n5", "trained on the 5"), ("unet", "U-Net")))
+    return ["## Does Claude's 'one shape, personal speed' hold for people it had not seen? (added after the test)", "",
+            f"Match of each person's average vibration beat with the shape at their best speed: practice people "
+            f"{d[d.practice].match.min():.2f} to {d[d.practice].match.max():.2f}; the {len(new)} others {new.match.min():.2f} to "
+            f"{new.match.max():.2f}, median {new.match.median():.2f}, {(new.match >= 0.7).sum()} of them 0.7 or more. Anchored at wrong moments: "
+            f"median {d.wrong_anchor_median.median():.2f}, highest {d.wrong_anchor_highest.max():.2f}.", "",
+            f"Mean r on the 5 test people who match best: {part(top)}. On the other {len(new) - 5}: {part(new.index.difference(top))}. "
+            f"Spearman of match and r (Claude's network): {new.match.corr(r.claude[new.index], method='spearman'):.2f}.", ""]
+
+
 def summarize():
-    df, test = pd.read_csv(OUT / "per_person.csv"), people()[1]
+    df, (practice, test) = pd.read_csv(OUT / "per_person.csv"), people()
     old = pd.read_csv(RESULTS / "simple_models" / "per_person.csv")
     base = pd.read_csv(RESULTS / "baselines" / "per_person.csv")
-    old = pd.concat([old, base]).query("setting == 'unseen' and subject in @test")
+    old = pd.concat([old, base]).query("setting == 'unseen'")
+    runs = pd.read_csv(OUT / "claude" / "runs.csv")
+    runs = runs[runs.why.str.startswith("v14 leave-one-out")]  # its final design built from four people, e.g. "[built from BCDE]"
+    left_out = [np.mean([run[(set("ABCDE") - set(run.why.split("built from ")[1])).pop()] for _, run in runs.iterrows()]),
+                pd.read_csv(OUT / "choice.csv").groupby(["loss", "lr"]).r.mean().max(),
+                old[(old.method == "unet") & old.subject.isin(practice)].groupby("subject").r.mean().mean()]
+    old = old[old.subject.isin(test)]
     r = df.groupby(["kind", "subject"]).r.mean().unstack(0)
     for m in ("avg_beat", "unet"):
         r[m] = old[old.method == m].groupby("subject").r.mean()
     names = {"claude": "written by Claude from 5 people, no training", "n1": "trained on 1 person", "n2": "trained on 2 people",
              "n5": "trained on the same 5 people", "n13": "trained on 13-14 people", "n5fromclaude": "trained on the 5 people, starting from Claude's weights",
+             "n5long": "added later: the same 5 people, 3x longer", "n13long": "added later: 13-14 people, 3x longer",
              "avg_beat": "average heartbeat at detected beats (10 people)", "unet": "U-Net, 1.9 million numbers (10 people)"}
     d = r.claude - r.n5
     boot = np.random.default_rng(0).choice(d, (10000, len(d))).mean(1)
@@ -196,22 +224,89 @@ def summarize():
              f"Claude's network minus the one trained on the same 5 people: {d.mean():+.3f} (95% interval over people "
              f"{np.percentile(boot, 2.5):+.3f} to {np.percentile(boot, 97.5):+.3f}), higher for {(d > 0).sum()} of {len(d)}. "
              f"By the rule fixed in advance, it **{verdict}** normal training on the same 5 people.", "",
-             "## Person by person", "", r[list(names)].round(3).to_markdown(), "", "## Other scores", "", full.to_markdown(), "",
+             "## Practice people against test people (added after the test)", "",
+             "Mean r. Each practice person was left out of the network scored on them. The U-Net is scored on its usual test part, "
+             "the small networks on the practice people's whole music record.", "",
+             pd.DataFrame({"5 practice people": left_out, "11 test people": [r.claude.mean(), r.n5.mean(), r.unet.mean()]},
+                          index=["Claude's final design", "trained normally", "U-Net"]).round(3).to_markdown(), "",
+             *shape_lines(r), "## Person by person", "", r[list(names)].round(3).to_markdown(), "", "## Other scores", "", full.to_markdown(), "",
              "## Choosing how to train", "", "Mean r on the practice person left out:", "",
              pd.read_csv(OUT / "choice.csv").groupby(["loss", "lr"]).r.mean().round(3).to_markdown(), ""]
     (OUT / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 
 
+def shape():
+    """Added after the test. Claude built its network on 'everyone shares one vibration shape per beat, played at a personal
+    speed from the R-peak'. True for the 5 practice people; is it for the 11 others? For each person: the speed at which
+    their average vibration beat best matches that shape (the network's first filter), and how well. Control: the best match
+    when the shape is anchored at 12 wrong moments instead of the R-peak."""
+    f = task_net.load(OUT / "claude" / "weights.npz").c1.weight[0, 0].detach().numpy()
+    lags, speeds, pre, post, rows = np.arange(-6, 27), np.arange(0.6, 2.61, 0.05), 150, 200, []
+    practice, test = people()
+    for s in practice + test:
+        d = music(s)
+        r = d["r"][(d["r"] > pre) & (d["r"] < len(d["x"]) - post)]
+        beat = np.stack([d["x"][k - pre:k + post] for k in r]).mean(0)
+
+        def best(anchor):
+            m = [np.corrcoef(f, np.interp(lags * v + anchor, np.arange(-pre, post), beat))[0, 1] for v in speeds]
+            return float(np.max(m)), float(speeds[int(np.argmax(m))])
+        wrong = [best(a)[0] for a in (*range(-80, -20, 10), *range(30, 90, 10))]
+        rows.append({"subject": s, "practice": s in practice, "match": best(0)[0], "speed": best(0)[1],
+                     "wrong_anchor_median": np.median(wrong), "wrong_anchor_highest": max(wrong)})
+    pd.DataFrame(rows).to_csv(OUT / "shape.csv", index=False)
+
+
+def figure():
+    """The shape Claude wrote into the first layer, and what its network draws for the best, median and worst test person."""
+    import matplotlib
+    matplotlib.use("Agg")
+    import matplotlib.pyplot as plt
+    from .figures import AQUA, BLUE, INK, INK2, MUTED, ORANGE, SURFACE
+    net = task_net.load(OUT / "claude" / "weights.npz")
+    r = pd.read_csv(OUT / "per_person.csv").query("kind == 'claude'").set_index("subject").r.sort_values()
+    fig, axes = plt.subplots(4, 1, figsize=(11, 8.6), facecolor=SURFACE, height_ratios=[1.25, 1, 1, 1])
+    ms = (np.arange(33) - 6) * 8
+    # its filters 0, 2, 1 (results/weight_space/claude/design.md)
+    for c, name, color in ((0, "normal speed", BLUE), (2, "1.3x slower", AQUA), (1, "1.7x slower", ORANGE)):
+        w = net.c1.weight[c, 0].detach().numpy()
+        axes[0].plot(ms, w, color=color, lw=2, label=name)
+    axes[0].axvline(0, color=MUTED, lw=1)
+    axes[0].text(-1, axes[0].get_ylim()[1], "R-peak of the ECG ", color=INK2, fontsize=8, va="top", ha="right")
+    axes[0].legend(fontsize=8, loc="upper right", frameon=False, labelcolor=INK2)
+    axes[0].set_xlabel("milliseconds from the R-peak", color=INK2, fontsize=8)
+    axes[0].set_title("What Claude wrote into the first layer: one chest-vibration shape, at three speeds", fontsize=9, loc="left", color=INK)
+    for ax, (label, s) in zip(axes[1:], (("Best", r.index[-1]), ("Median", r.index[len(r) // 2]), ("Worst", r.index[0]))):
+        t = test_segments(s)[0]
+        out = resample_poly(predict(net, resample_poly(t["x"], 1, Q).astype(np.float32)), Q, 1)[:len(t["y"])]
+        a = len(out) // 3
+        sl = slice(a, a + 5 * FS)
+        ax.plot(np.arange(5 * FS) / FS, t["y"][sl], color=INK, lw=1, alpha=0.55, label="real ECG")
+        ax.plot(np.arange(5 * FS) / FS, out[sl] / out.std(), color=BLUE, lw=1.6, label="drawn by Claude's network")
+        ax.set_title(f"{label} of the {len(r)} people it had never seen (subject {s}): r = {r[s]:.2f}", fontsize=9, loc="left", color=INK)
+    axes[1].legend(fontsize=8, loc="upper right", frameon=False, labelcolor=INK2, ncol=2)
+    axes[-1].set_xlabel("seconds", color=INK2, fontsize=8)
+    for ax in axes:
+        ax.set_facecolor(SURFACE)
+        ax.set_yticks([])
+        ax.spines[["top", "right", "left"]].set_visible(False)
+        ax.spines["bottom"].set_color(MUTED)
+        ax.tick_params(colors=INK2, labelsize=8)
+    fig.tight_layout()
+    fig.savefig(OUT / "example.png", dpi=130, facecolor=SURFACE)
+    plt.close(fig)
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--part", nargs="+", required=True, choices=["prep", "choose", "train", "test", "summary"])
+    ap.add_argument("--part", nargs="+", required=True, choices=["prep", "choose", "train", "test", "shape", "summary", "figure"])
     ap.add_argument("--folder", type=Path)
     args = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
     for p in args.part:
         {"prep": lambda: prep(args.folder), "choose": lambda: choose(people()[0]), "train": run_train, "test": run_test,
-         "summary": summarize}[p]()
+         "shape": shape, "summary": summarize, "figure": figure}[p]()
 
 
 if __name__ == "__main__":

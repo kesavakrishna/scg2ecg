@@ -222,6 +222,23 @@ Grey is the real ECG.*
     here (0.85 on CEBS). Pasted 40 ms off, about the error of these uncalibrated models, it scores zero everywhere.
   - In the 3 patients with two usable visits, a calibration from the earlier visit was much worse.
 
+## One more experiment: a network nobody trained
+
+A paper from November 2026 let a language model choose the weights of small EEG and ECG networks by reasoning, instead of
+training them. I tried the same here (`docs/19_weight_space.md`). A separate Claude agent, not told what this
+project had found, got 5 people's recordings and wrote all 3,169 numbers of a small network, with a reason for each filter.
+
+| on 11 people none of them had seen | mean r |
+|---|---|
+| written by Claude, no training | 0.56 |
+| the same network, trained normally on the same 5 people | 0.58 |
+| the U-Net above, 1.9 million numbers | 0.57 |
+
+- **It ties normal training, and a network 600 times larger.** All three end up at about the same place. That fits everything above:
+  without calibration the limit is mostly what a model can't know about a new person, not its size or how it was made.
+- **It was too confident:** it expected 0.74. Leaving out each of its 5 people in turn it had scored 0.81, but it had made its
+  design choices looking at all five. Part of the drop is that the 11 are harder people. The rest looks like overfitting, done by hand.
+
 ## What I would tell my 2022 self
 
 - **Split by person, and say which question the number answers.** Same-person r of 0.9 and new-person r
@@ -240,5 +257,5 @@ Grey is the real ECG.*
 
 ## Reproduce
 
-Everything runs from the repo root (`README.md`). It takes about 32 hours on a laptop RTX 4060, 12 of
+Everything runs from the repo root (`README.md`). It takes about 33 hours on a laptop RTX 4060, 12 of
 them for the GANs.
