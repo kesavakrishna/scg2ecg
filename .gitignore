@@ -9,6 +9,7 @@ data/
 # trained weights
 *.pt
 results/weight_space/trained/
+results/more_people/parts/
 
 # not ours to publish / personal: IEEE paper PDF, project plan, original notebooks and EDF copies
 *.pdf

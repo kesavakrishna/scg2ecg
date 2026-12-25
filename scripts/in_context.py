@@ -123,20 +123,22 @@ def another_state(x, y, r, rng, block: int = 40):
 
 
 class Recordings:
-    """Everybody's recordings in one long tensor on the GPU, each as recorded and in two versions with other states."""
+    """Everybody's recordings in one long tensor, each as recorded and in two versions with other states.
+    load(person): their recordings; "state": 1 marks one that already is in another state (after exercise)."""
 
-    def __init__(self, people, seed, states: bool = True):
+    def __init__(self, people, seed, states: bool = True, load=lambda s: segs([s], "all")):
         rng, self.people, self.states, self.parts, X, Y, n = np.random.default_rng(seed), people, states, {}, [], [], 0
         for s in people:
-            rec = segs([s], "all")
-            both = [(d["x"], d["y"], 0) for d in rec] + [(*another_state(d["x"], d["y"], d["r"], rng)[:2], 1) for d in rec for _ in range(2)]
+            rec = load(s)
+            both = [(d["x"], d["y"], d.get("state", 0)) for d in rec]
+            both += [(*another_state(d["x"], d["y"], d["r"], rng)[:2], 1) for d in rec if not d.get("state") for _ in range(2)]
             self.parts[s] = []
             for x, y, changed in both:
                 self.parts[s].append((n, len(x), changed))
                 X.append(x)
                 Y.append(y)
                 n += len(x)
-        self.X, self.Y = (torch.from_numpy(np.concatenate(a)).to(DEV) for a in (X, Y))
+        self.X, self.Y = (torch.from_numpy(np.concatenate(a)) for a in (X, Y))
 
     def place(self, s, need, changed, rng) -> int:
         """A random start for this person with room for `need` samples (and 200 on both sides)."""
@@ -150,8 +152,8 @@ class Recordings:
         def read(Z, shift):
             p = starts[:, None].double() + shift[:, None] + torch.arange(n, device=DEV) * speed[:, None]
             i = p.long()
-            w = (p - i).float()
-            return Z[i] * (1 - w) + Z[i + 1] * w
+            w, i = (p - i).float(), i.cpu()
+            return Z[i].to(DEV) * (1 - w) + Z[i + 1].to(DEV) * w
         return read(self.X, 0 * delay), read(self.Y, delay)
 
 
@@ -196,12 +198,14 @@ def examples(rec: Recordings, rng, clip_len: int, clips: int, new_people: bool =
 
 # ---------------------------------------------------------------- training
 
-def train(people, seed: int, in_context: bool = True, states: bool = True) -> nn.Module:
+def train(people, seed: int, in_context: bool = True, states: bool = True, rec: Recordings | None = None) -> nn.Module:
     """in_context=False: the control, a plain U-Net trained in the same way on the same made-up states of the heart, but on
-    the real people (without the clip it could not know who a made-up person is). states=False: without these states."""
+    the real people (without the clip it could not know who a made-up person is). states=False: without these states.
+    rec: prepared recordings of these people, and maybe of others, who are then left out."""
     torch.backends.cudnn.benchmark = True
     torch.manual_seed(seed)
-    rng, rec, m = np.random.default_rng(seed), Recordings(people, seed, states), (InContext() if in_context else UNet1d()).to(DEV)
+    rng, rec, m = np.random.default_rng(seed), rec or Recordings(people, seed, states), (InContext() if in_context else UNet1d()).to(DEV)
+    rec.people = people
     opt = torch.optim.AdamW(m.parameters(), lr=LR, weight_decay=1e-4, fused=True)
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, LR, STEPS, pct_start=0.1)
     for _ in range(STEPS):
@@ -239,7 +243,7 @@ def run_train():
 
 @lru_cache(maxsize=5)
 def model(name: str) -> nn.Module:
-    m = (UNet1d() if name.startswith("control") else InContext()).to(DEV)
+    m = (UNet1d() if "control" in name else InContext()).to(DEV)
     m.load_state_dict(torch.load(OUT / f"{name}.pt", map_location=DEV))
     return m.eval()
 
@@ -249,8 +253,8 @@ def read_clip(seed, clips, fold, name="final"):
     return lambda x: stitch_predict(m, x, LEN, DEV, batch=16)  # on the CPU, 64 windows and a 30 s clip take 5 GB
 
 
-def fine_tune(seed, clips, fold):
-    m = finetune_clips(model(f"control_seed{seed}"), clips, seed)
+def fine_tune(seed, clips, fold, name="control"):
+    m = finetune_clips(model(f"{name}_seed{seed}"), clips, seed)
     return lambda x: stitch_predict(m, x, LEN, DEV)
 
 

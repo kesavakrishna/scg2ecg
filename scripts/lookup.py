@@ -88,10 +88,10 @@ def fit_lookup(clips, fold):
     return partial(lookup, clips)
 
 
-def run_cebs(fit=fit_lookup) -> pd.DataFrame:
+def run_cebs(fit=fit_lookup, people=None) -> pd.DataFrame:
     rows = []
     for k, fold in enumerate(get_splits()["folds"]):
-        for s in fold["test"]:
+        for s in (fold["test"] if people is None else [p for p in fold["test"] if p in people]):
             test = test_segments(s)
             for c in (3, 10, 30):
                 clip = load_segments([calib_segment(s, c)], FS)[0]
@@ -100,9 +100,9 @@ def run_cebs(fit=fit_lookup) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def run_sst(fit=fit_lookup) -> pd.DataFrame:
-    rows = []
-    for s, g in recordings().groupby("subject"):
+def run_sst(fit=fit_lookup, people=None) -> pd.DataFrame:
+    rows, recs = [], recordings()
+    for s, g in (recs if people is None else recs[recs.subject.isin(people)]).groupby("subject"):
         rest, fast = g[g.state == "B"].file.tolist(), g[g.state == "A"].file.tolist()
         if len(rest) < 2 or len(fast) < 2:
             continue
@@ -115,10 +115,10 @@ def run_sst(fit=fit_lookup) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def run_rhc(fit=fit_lookup) -> pd.DataFrame:
+def run_rhc(fit=fit_lookup, people=None) -> pd.DataFrame:
     rows, c0 = [], rhc.CAL_START_S * FS
     recs = pd.read_csv(rhc.OUT / "records.csv")
-    for row in recs[recs.visit == 1].itertuples():
+    for row in recs[(recs.visit == 1) & (True if people is None else recs.patient.isin(people))].itertuples():
         d = rhc.load(row.record)
         test = rhc.cut(d, rhc.TEST_START_S * FS, (rhc.TEST_START_S + rhc.TEST_LEN_S) * FS)
         for c in (10, 30):
