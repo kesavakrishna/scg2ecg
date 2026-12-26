@@ -10,8 +10,10 @@ External test data: [SensSmartTech](https://physionet.org/content/senssmarttech/
 (Lazović et al.; 32 people; ECG and a chest accelerometer; CC BY 4.0).
 Heart-failure data: [SCG-RHC](https://physionet.org/content/scg-rhc-wearable-database/1.0.0/) on PhysioNet
 (Chan et al., 2023; 73 patients; lead I ECG, and a chest patch with a 3-axis accelerometer; ODC-By 1.0).
-Fourth dataset: [FOSTER](https://osf.io/3u6yb/) on OSF (Parlato et al., 2025; 40 healthy people, sitting; ECG lead II and a
-chest accelerometer; CC BY 4.0).
+Fourth dataset: [FOSTER](https://osf.io/3u6yb/) on OSF (Parlato et al., 2025; 40 healthy people, sitting; ECG lead II, a
+chest accelerometer and heart sound; CC BY 4.0).
+Heart-valve patients: [Yang et al., 2021](https://zenodo.org/records/5279448) on Zenodo (100 patients; ECG lead I and a wireless
+vibration sensor on the breastbone; CC BY 4.0).
 
 ## Setup
 
@@ -27,6 +29,8 @@ curl -L -o data/external/senssmarttech/senssmarttech.zip https://physionet.org/c
 # https://physionet.org/files/scg-rhc-wearable-database/1.0.0/ in data/external/scg_rhc/
 # for the test on the fourth dataset only (2.4 GB, stays zipped):
 curl -L --create-dirs -o data/external/foster/raw/FOSTER_dataset_CSV.zip https://osf.io/download/yz5ch/
+# for the heart-valve patients only (415 MB, stays zipped):
+curl -L --create-dirs --output-dir data/external/valve/raw --remote-name-all "https://zenodo.org/records/5279448/files/{MAT_Files.zip,JSON_Files.zip,Summary_Pub_Deidentified.xlsx}"
 ```
 
 ## Reproduce
@@ -50,6 +54,7 @@ laptop RTX 4060 (8 GB) and 16 CPU cores, about 40 hours in total, 12 of them for
 | calibration without a network | `.venv\Scripts\python -m scripts.lookup` | results/lookup | ~15 min (mostly CPU) |
 | a model that reads the clip | `.venv\Scripts\python -m scripts.in_context` | results/in_context | ~3 h |
 | the same, trained on 87 people | `.venv\Scripts\python -m scripts.more_people` | results/more_people | ~2 h |
+| 90 heart-valve patients | `.venv\Scripts\python -m scripts.valve` | results/valve | ~40 min |
 | a flow-matching model in place of the GAN | `.venv\Scripts\python -m scripts.flow` | results/flow | ~1.5 h |
 | a network written by Claude | `.venv\Scripts\python -m scripts.weight_space --part train test shape summary figure` | results/weight_space | ~25 min |
 | calibrating a part of the model | `.venv\Scripts\python -m scripts.calibration_parts` | results/calibration_parts | ~1.6 h |
@@ -103,6 +108,10 @@ Follow-ups, after the holdout:
   real exercise, heart-failure patients) and tested on people left out, it scores 0.72 after exercise with one clip at rest, against
   0.52 for fine-tuning (0.64 if nobody with that sensor was in its training). At rest, on the patients (0.62 against 0.61) and on a
   dataset never used before (FOSTER, 0.904 against 0.895) it is as good as fine-tuning (`docs/21_more_people.md`).
+- **Does it hold for heart-valve patients and irregular heartbeats?** Yes. On 90 patients of a dataset never used before, that model
+  scores 0.82 (fine-tuning 0.80), and 0.81 on single irregular beats (0.78). It recognises every irregular rhythm, but raises a false alarm
+  for 14% of the regular ones. QRS, PR and QT are read more reliably off the 10 s of real ECG that it needs anyway
+  (`docs/23_valve_patients.md`).
 - **Does a newer generator than the GAN help?** No. A flow-matching model, which draws 8 possible ECGs for the same vibration, scores 0.56
   without calibration against 0.62 for the U-Net and the best GAN, and ties the U-Net after 30 s of calibration (0.977 against 0.973).
   Its drawings are too sure of themselves and warn of bad beats less well than three U-Nets do (`docs/22_flow.md`).
@@ -129,7 +138,7 @@ Follow-ups, after the holdout:
   distance from its training people are all weak (`docs/17_delay_and_confidence.md`).
 
 Notes per phase in `docs/`: what the original did (01), GANs (04), calibration (05), holdout plan (06),
-clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-22).
+clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-23).
 
 ## Evaluation rules
 

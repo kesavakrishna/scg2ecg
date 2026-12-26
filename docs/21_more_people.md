@@ -79,6 +79,6 @@ on the same 27 people:
 - The extra tests on what made the difference were added after the main results were known.
 - Two of the 38 patients stay at r near 0 with every method.
 - The recipe was not tuned again. Training twice as long was tried on the 4 development people and did not help.
-- Intervals (QRS, PR, QT) and irregular beats were not scored for this model, and like every model here it needs the heartbeat
-  check (`docs/10_gate.md`).
+- Intervals (QRS, PR, QT) and irregular beats were scored later, on heart-valve patients (`docs/23_valve_patients.md`). Like every
+  model here it needs the heartbeat check (`docs/10_gate.md`).
 - There is no holdout result: the four holdout people were scored once, and stay closed.
