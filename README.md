@@ -7,7 +7,7 @@ a plain supervised model at it?
 Data: the [CEBS database](https://physionet.org/content/cebsdb/1.0.0/) on PhysioNet (20 people; ECG leads
 I and II, respiration and SCG at 5 kHz; ODC-By 1.0).
 External test data: [SensSmartTech](https://physionet.org/content/senssmarttech/1.0.0/) on PhysioNet
-(Lazović et al.; 32 people; ECG and a chest accelerometer; CC BY 4.0).
+(Lazović et al.; 32 people; ECG, a chest accelerometer and heart sound; CC BY 4.0).
 Heart-failure data: [SCG-RHC](https://physionet.org/content/scg-rhc-wearable-database/1.0.0/) on PhysioNet
 (Chan et al., 2023; 73 patients; lead I ECG, and a chest patch with a 3-axis accelerometer; ODC-By 1.0).
 Fourth dataset: [FOSTER](https://osf.io/3u6yb/) on OSF (Parlato et al., 2025; 40 healthy people, sitting; ECG lead II, a
@@ -36,7 +36,7 @@ curl -L --create-dirs --output-dir data/external/valve/raw --remote-name-all "ht
 ## Reproduce
 
 Run from the repo root, in this order (later steps load earlier steps' models). Times are approximate on a
-laptop RTX 4060 (8 GB) and 16 CPU cores, about 40 hours in total, 12 of them for the GANs.
+laptop RTX 4060 (8 GB) and 16 CPU cores, about 42 hours in total, 12 of them for the GANs.
 
 | step | command | writes | time |
 |---|---|---|---|
@@ -55,6 +55,7 @@ laptop RTX 4060 (8 GB) and 16 CPU cores, about 40 hours in total, 12 of them for
 | a model that reads the clip | `.venv\Scripts\python -m scripts.in_context` | results/in_context | ~3 h |
 | the same, trained on 87 people | `.venv\Scripts\python -m scripts.more_people` | results/more_people | ~2 h |
 | 90 heart-valve patients | `.venv\Scripts\python -m scripts.valve` | results/valve | ~40 min |
+| a heart-sound microphone as a second input | `.venv\Scripts\python -m scripts.heart_sound` | results/heart_sound | ~2 h |
 | a flow-matching model in place of the GAN | `.venv\Scripts\python -m scripts.flow` | results/flow | ~1.5 h |
 | a network written by Claude | `.venv\Scripts\python -m scripts.weight_space --part train test shape summary figure` | results/weight_space | ~25 min |
 | calibrating a part of the model | `.venv\Scripts\python -m scripts.calibration_parts` | results/calibration_parts | ~1.6 h |
@@ -112,6 +113,10 @@ Follow-ups, after the holdout:
   scores 0.82 (fine-tuning 0.80), and 0.81 on single irregular beats (0.78). It recognises every irregular rhythm, but raises a false alarm
   for 14% of the regular ones. QRS, PR and QT are read more reliably off the 10 s of real ECG that it needs anyway
   (`docs/23_valve_patients.md`).
+- **Does a heart-sound microphone beside the vibration sensor help?** Yes, above all after exercise: 0.80 instead of 0.73 with a clip from
+  rest, and 0.83 instead of 0.78 with a second clip after exercise, the best scores there so far. It rescues the few people for whom the
+  vibration alone fails. At rest it adds little to a 10 s clip (0.91 instead of 0.90), and it does not replace the clip (0.73 without
+  one) (`docs/24_heart_sound.md`).
 - **Does a newer generator than the GAN help?** No. A flow-matching model, which draws 8 possible ECGs for the same vibration, scores 0.56
   without calibration against 0.62 for the U-Net and the best GAN, and ties the U-Net after 30 s of calibration (0.977 against 0.973).
   Its drawings are too sure of themselves and warn of bad beats less well than three U-Nets do (`docs/22_flow.md`).
@@ -138,7 +143,7 @@ Follow-ups, after the holdout:
   distance from its training people are all weak (`docs/17_delay_and_confidence.md`).
 
 Notes per phase in `docs/`: what the original did (01), GANs (04), calibration (05), holdout plan (06),
-clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-23).
+clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-24).
 
 ## Evaluation rules
 

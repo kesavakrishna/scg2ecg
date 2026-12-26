@@ -81,4 +81,5 @@ on the same 27 people:
 - The recipe was not tuned again. Training twice as long was tried on the 4 development people and did not help.
 - Intervals (QRS, PR, QT) and irregular beats were scored later, on heart-valve patients (`docs/23_valve_patients.md`). Like every
   model here it needs the heartbeat check (`docs/10_gate.md`).
+- With a heart-sound microphone as a second sensor the scores after exercise get better still: 0.80 and 0.83 (`docs/24_heart_sound.md`).
 - There is no holdout result: the four holdout people were scored once, and stay closed.

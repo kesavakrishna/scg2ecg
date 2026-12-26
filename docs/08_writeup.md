@@ -116,6 +116,8 @@ If each new person contributes a short paired recording, the 10-60 s at the star
 - **It holds for 90 heart-valve patients, 35 of them with an irregular heartbeat** (`docs/23_valve_patients.md`): r 0.82, and 0.81 on
   single irregular beats. Every irregular rhythm is recognised, but 14% of the regular ones raise a false alarm. For QRS, PR and QT the
   10 s of real ECG are the better source.
+- **A heart-sound microphone as a second sensor helps after exercise** (`docs/24_heart_sound.md`): 0.80 instead of 0.73 with one clip at
+  rest, 0.83 instead of 0.78 with two. It rescues the people for whom the vibration alone fails. At rest it adds little to the clip.
 - **It also holds across recordings:** calibrating on the separate after-music recording works as well.
 - **The caveat:** CEBS has one session per person, so a calibration surviving a new day or a re-attached
   sensor is untested.
@@ -269,5 +271,5 @@ project had found, got 5 people's recordings and wrote all 3,169 numbers of a sm
 
 ## Reproduce
 
-Everything runs from the repo root (`README.md`). It takes about 38 hours on a laptop RTX 4060, 12 of
+Everything runs from the repo root (`README.md`). It takes about 42 hours on a laptop RTX 4060, 12 of
 them for the GANs.

@@ -211,7 +211,7 @@ def scores() -> dict:
 
 
 def summarize():
-    d, best, main, wide, other, leak = scores(), more_people.results(), {}, {}, {}, {}
+    d, best, main, wide, other, leak, who = scores(), more_people.results(), {}, {}, {}, {}, {}
     for (way, name), rows in SETTINGS.items():
         get = lambda i, col="r", sound=AS_IT_IS: person(d[way, i, sound], rows, col)
         with_sound, without_it = get("vibration + sound"), get("vibration")
@@ -224,6 +224,9 @@ def summarize():
                 wide[f"{way}: {name}"][f"{m} (stored)"] = person(best[m][test], rows.split(" and ", 1)[1] if test == "sst" else "subject == subject").reindex(with_sound.index).mean()
         for i in ("vibration", "vibration + sound"):
             other[f"{way}: {name}, {i}"] = {k: get(i, k).mean() for k in ("beat_se", "beat_ppv", "r_timing_abs_ms", "template_r", "beat_r")}
+        gain = with_sound - without_it
+        who[f"{way}: {name}"] = {"median difference": gain.median(), "gain more than 0.05": (gain > 0.05).sum(), "lose more than 0.05": (gain < -0.05).sum(),
+                                 "below r 0.5 with vibration": (without_it < 0.5).sum(), "below r 0.5 with vibration + sound": (with_sound < 0.5).sum()}
         one = person(d[way, "vibration + sound", AS_IT_IS].query("seed == 0"), rows)
         leak[f"{way}: {name}"] = {"as recorded": one.mean(), **{f"quiet {s}": (get("vibration + sound", sound=s) - one).mean() for s in LEAK if s != AS_IT_IS}}
     table = lambda x, digits=3: pd.DataFrame(x).T.infer_objects().round(digits).to_markdown()
@@ -234,7 +237,8 @@ def summarize():
              "## 2. The sound alone, and the best models so far on the same people (description only)", "", table(wide), "",
              "## 3. The heartbeats (description only)", "", table(other), "",
              "## 4. Does the model live off an electrical leak of the ECG into the microphone?", "",
-             "Change of mean r when 72 ms of the sound per beat are replaced by quiet pieces of other beats (seed 0).", "", table(leak), ""]
+             "Change of mean r when 72 ms of the sound per beat are replaced by quiet pieces of other beats (seed 0).", "", table(leak), "",
+             "## 5. Who gains? (description, added after the results were known)", "", table(who), ""]
     (OUT / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 
