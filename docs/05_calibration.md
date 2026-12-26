@@ -62,4 +62,5 @@ Same test data (the late part of the music record only), 30 s of calibration fro
 - Subject 1, the one person with a separate rest record (made before the music record), gets 0.928 from a
   rest-record calibration, against 0.921 from the music record's start.
 - So within one session, the calibration does not depend on which recording it came from. Whether it
-  survives re-attaching the sensor, or a different day, cannot be tested on CEBS.
+  survives re-attaching the sensor, or a different day, cannot be tested on CEBS. Another dataset has one person
+  on eight days: `docs/25_next_day.md`.

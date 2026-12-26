@@ -120,6 +120,7 @@ Only 3 patients have two usable visits left, so this is a hint, not a result.
 All 3 patients do worse with the older calibration. The first run pointed the same way with 6 patients (0.34
 against 0.13), but with the clocks uncorrected. The patch was re-attached in between, so position and time are mixed
 together. Until there is more data: recalibrate whenever the patch goes back on.
+One healthy person lost much less from day to day (`docs/25_next_day.md`).
 
 ## B5: do three axes help? Does training on patients replace calibration?
 

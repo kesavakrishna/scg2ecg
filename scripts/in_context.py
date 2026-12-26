@@ -91,7 +91,7 @@ class InContext(nn.Module):
         return (y, looked_up) if clip else y
 
     @torch.no_grad()
-    def set_clip(self, clips):
+    def set_clip(self, clips):  # the ECG of a clip must have a standard deviation of about 1, as in training; see docs/25_next_day.md
         self.eval()
         t = lambda a: torch.from_numpy(a[:len(a) // 16 * 16].reshape(1, len(a) // 16 * 16, -1).copy()).transpose(1, 2).to(DEV)
         self.clip = self.read([(t(x), t(y)) for x, y in clips])

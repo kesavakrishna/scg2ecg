@@ -85,8 +85,11 @@ a change, for example a QT that gets longer with a drug. That would be the real 
 
 ## Limits
 
+- The clips were scaled with their whole recording. With each clip scaled by itself the mean scores stay the same to 0.001, but the best model
+  is then higher for 60 of 90 patients instead of 59, which turns "as good" into "better" (`docs/25_next_day.md`).
 - The table of patients gives no diagnosis of the rhythm. "Irregular" is my definition, and an occasional extra beat does not count as
   an irregular rhythm.
 - Six patients stay below r 0.5 with the best model. Two of these recordings have spikes inside the usable part.
 - PR was only measured for the 55 patients with a regular rhythm, since an irregular one often has no P wave.
-- One session per patient, lying down. Another day or a re-attached sensor is still untested.
+- One session per patient, lying down. Another day or a re-attached sensor is untested in patients like these
+  (for one healthy person see `docs/25_next_day.md`).

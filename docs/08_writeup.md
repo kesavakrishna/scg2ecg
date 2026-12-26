@@ -119,8 +119,8 @@ If each new person contributes a short paired recording, the 10-60 s at the star
 - **A heart-sound microphone as a second sensor helps after exercise** (`docs/24_heart_sound.md`): 0.80 instead of 0.73 with one clip at
   rest, 0.83 instead of 0.78 with two. It rescues the people for whom the vibration alone fails. At rest it adds little to the clip.
 - **It also holds across recordings:** calibrating on the separate after-music recording works as well.
-- **The caveat:** CEBS has one session per person, so a calibration surviving a new day or a re-attached
-  sensor is untested.
+- **It nearly survives a new day and a re-attached sensor, in the one person tested** (`docs/25_next_day.md`): over eight days, 0.92 to 0.93
+  with a clip from another day against 0.94 with one of the same day. Whether that holds for most people is open.
 - **What it means in practice:** record an ECG once, then monitor with the SCG sensor alone. It does not
   mean no ECG at all.
 
@@ -271,5 +271,5 @@ project had found, got 5 people's recordings and wrote all 3,169 numbers of a sm
 
 ## Reproduce
 
-Everything runs from the repo root (`README.md`). It takes about 42 hours on a laptop RTX 4060, 12 of
+Everything runs from the repo root (`README.md`). It takes about 43 hours on a laptop RTX 4060, 12 of
 them for the GANs.

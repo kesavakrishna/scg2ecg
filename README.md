@@ -40,7 +40,7 @@ curl -L --create-dirs --output-dir data/external/valve/raw --remote-name-all "ht
 ## Reproduce
 
 Run from the repo root, in this order (later steps load earlier steps' models). Times are approximate on a
-laptop RTX 4060 (8 GB) and 16 CPU cores, about 42 hours in total, 12 of them for the GANs.
+laptop RTX 4060 (8 GB) and 16 CPU cores, about 43 hours in total, 12 of them for the GANs.
 
 | step | command | writes | time |
 |---|---|---|---|
@@ -60,6 +60,7 @@ laptop RTX 4060 (8 GB) and 16 CPU cores, about 42 hours in total, 12 of them for
 | the same, trained on 87 people | `.venv\Scripts\python -m scripts.more_people` | results/more_people | ~2 h |
 | 90 heart-valve patients | `.venv\Scripts\python -m scripts.valve` | results/valve | ~40 min |
 | a heart-sound microphone as a second input | `.venv\Scripts\python -m scripts.heart_sound` | results/heart_sound | ~2 h |
+| does a calibration last until the next day? | `.venv\Scripts\python -m scripts.next_day` | results/next_day | ~1.2 h, plus the download |
 | a flow-matching model in place of the GAN | `.venv\Scripts\python -m scripts.flow` | results/flow | ~1.5 h |
 | a network written by Claude | `.venv\Scripts\python -m scripts.weight_space --part train test shape summary figure` | results/weight_space | ~25 min |
 | calibrating a part of the model | `.venv\Scripts\python -m scripts.calibration_parts` | results/calibration_parts | ~1.6 h |
@@ -121,6 +122,10 @@ Follow-ups, after the holdout:
   rest, and 0.83 instead of 0.78 with a second clip after exercise, the best scores there so far. It rescues the few people for whom the
   vibration alone fails. At rest it adds little to a 10 s clip (0.91 instead of 0.90), and it does not replace the clip (0.73 without
   one) (`docs/24_heart_sound.md`).
+- **Does a calibration still work the next day?** Nearly, for the one person who was recorded on eight days in a row, with the sensors taken off
+  in between. The model that reads the clip scores 0.92 with a clip of the day before and 0.93 with one of the first day, instead of 0.94
+  with one of the same day. The fine-tuned U-Net gets 0.90 in both cases instead of 0.94. The loss does not grow during the week
+  (`docs/25_next_day.md`).
 - **Does a newer generator than the GAN help?** No. A flow-matching model, which draws 8 possible ECGs for the same vibration, scores 0.56
   without calibration against 0.62 for the U-Net and the best GAN, and ties the U-Net after 30 s of calibration (0.977 against 0.973).
   Its drawings are too sure of themselves and warn of bad beats less well than three U-Nets do (`docs/22_flow.md`).
@@ -147,7 +152,7 @@ Follow-ups, after the holdout:
   distance from its training people are all weak (`docs/17_delay_and_confidence.md`).
 
 Notes per phase in `docs/`: what the original did (01), GANs (04), calibration (05), holdout plan (06),
-clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-24).
+clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-25).
 
 ## Evaluation rules
 
