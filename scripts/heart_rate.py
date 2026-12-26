@@ -57,7 +57,7 @@ def warp_beats(x: np.ndarray, y: np.ndarray, r: np.ndarray, f: float):
     return np.concatenate(xs).astype(np.float32), np.concatenate(ys).astype(np.float32)
 
 
-def finetune_clips(model, clips, seed, steps=STEPS, lr=1e-4, batch=16):
+def finetune_clips(model, clips, seed, steps=STEPS, lr=1e-4, batch=16, loss_fn=lambda m, x, y: F.l1_loss(m(x).float(), y)):
     """Fine-tune a copy on random crops drawn evenly from several (x, y) clips."""
     crop = min(LEN, min(len(x) for x, _ in clips) // 16 * 16)
     m = copy.deepcopy(model).train()
@@ -73,7 +73,7 @@ def finetune_clips(model, clips, seed, steps=STEPS, lr=1e-4, batch=16):
         xb = torch.from_numpy(np.stack(xb)[:, None]).to(DEV)
         yb = torch.from_numpy(np.stack(yb)[:, None]).to(DEV)
         with torch.autocast(device_type="cuda", dtype=torch.bfloat16, enabled=DEV == "cuda"):
-            loss = F.l1_loss(m(xb).float(), yb)
+            loss = loss_fn(m, xb, yb)
         opt.zero_grad(set_to_none=True)
         loss.backward()
         opt.step()
