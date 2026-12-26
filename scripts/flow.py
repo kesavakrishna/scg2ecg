@@ -319,8 +319,9 @@ def main():
     ap.add_argument("--part", nargs="+", default=list(parts), choices=list(parts))
     args = ap.parse_args()
     OUT.mkdir(parents=True, exist_ok=True)
-    with ProcessPoolExecutor(1) as pool:  # in a process of its own, which gives its memory back
-        pool.submit(check).result()
+    if "train" in args.part:
+        with ProcessPoolExecutor(1) as pool:  # in a process of its own, which gives its memory back
+            pool.submit(check).result()
     for p in args.part:
         parts[p]()
         print(f"{p} done", flush=True)
