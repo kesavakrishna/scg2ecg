@@ -20,7 +20,12 @@ Plan, fixed before any model was run on the person with the eight days (only the
     sixth. This was seen before the plan was fixed, at V2: the older clip was 0.03 lower, for 15 of 16 people.
   One person can show that a calibration may last or may fail, not how often it does.
 
-The download (13 GB) is turned into 1.3 GB on the way. Writes results/next_day/{others.csv, days.csv, tilt.csv, summary.md, days.png}.
+Corrected after the first results (kept in results/next_day/*_as_planned.csv): every ECG was scaled by its whole recording. The one with the clips of
+day 7 has a huge spike after 9 minutes, which left those clips at an eighth of their usual size. The model that reads the clip learned only from
+clips scaled by themselves, and failed on that day (r 0.47 even on the same day), which made older clips look better than new ones. Now every
+clip is scaled by itself, for all methods. Clips, tests, comparisons and rule are unchanged.
+
+The download (13 GB) is turned into 1.3 GB on the way. Writes results/next_day/{others.csv, days.csv, the same *_as_planned.csv, tilt.csv, summary.md, days.png}.
 Run from the repo root:  .venv\\Scripts\\python -m scripts.next_day [--part prep others days summary figure]
 """
 from __future__ import annotations
@@ -148,7 +153,7 @@ def hour(names: list[str]) -> dict:
         y = zscore(bandpass(d["ecg"][0] - np.median(d["ecg"][0]), *ECG_BAND, FS))
         r = detect_r_peaks(y, FS)
         cut = lambda a, b: {"x": x[a:b].copy(), "y": y[a:b].copy(), "r": r[(r >= a) & (r < b)] - a}
-        tens += [{"clips": [cut(a + c * FS, a + (c + 10) * FS) for c in CLIPS], "test": cut(a + TEST[0] * FS, a + TEST[1] * FS)}
+        tens += [{"clips": [{**k, "y": k["y"] / k["y"].std()} for k in (cut(a + c * FS, a + (c + 10) * FS) for c in CLIPS)], "test": cut(a + TEST[0] * FS, a + TEST[1] * FS)}
                  for a in range(0, len(y) - TEST[1] * FS, 600 * FS)]
     return {"clips": tens[0]["clips"], "late": tens[4]["clips"], "test": [t["test"] for t in tens[1:]]}
 
@@ -172,7 +177,7 @@ def once(name: str, model, seed, spot, jobs):
 
 
 def gather(name: str, files: str):
-    pd.concat(map(pd.read_csv, sorted((OUT / "parts").glob(files)))).to_csv(OUT / f"{name}.csv", index=False)
+    pd.concat(map(pd.read_csv, sorted((OUT / "parts").glob(files)))).to_csv(OUT / f"{name}.csv", index=False, float_format="%.4f")
 
 
 def run_others():
@@ -197,14 +202,18 @@ def run_days():
     alone = lambda wanted: [({"clip_day": c, "clip": i}, [clip], [t for d in range(8) if wanted(c, d) for t in tests[d]]) for c, h in enumerate(days) for i, clip in enumerate(h["clips"])]
     together = [({"clip_day": -1, "clip": i}, [h["clips"][i] for h in days[:d]], tests[d]) for d in range(1, 8) for i in range(len(CLIPS))]
     everything = alone(lambda c, d: True) + together
+
+    def by_clip_day(model, seed, spot, jobs):  # a file for each, so that little is lost if the run is stopped
+        for c in sorted({about["clip_day"] for about, *_ in jobs}):
+            once(f"days, clip {c}", model, seed, spot, [j for j in jobs if j[0]["clip_day"] == c])
     for seed in SEEDS:
-        once("days", NEW, seed, SPOT, everything)
-    once("days", "lookup", 0, SPOT, everything)
+        by_clip_day(NEW, seed, SPOT, everything)
+    by_clip_day("lookup", 0, SPOT, everything)
     for spot in SPOTS:
-        once("days", NEW, 0, spot, alone(lambda c, d: c in (0, d - 1, d)))
+        by_clip_day(NEW, 0, spot, alone(lambda c, d: c in (0, d - 1, d)))
     for seed in SEEDS:
-        once("days", NO_CLIP, seed, SPOT, everything[:1])  # it does not look at the clip
-        once("days", UNET, seed, SPOT, everything)
+        by_clip_day(NO_CLIP, seed, SPOT, everything[:1])  # it does not look at the clip
+        by_clip_day(UNET, seed, SPOT, everything)
     tilt = [{"day": d, "recording": i, "spot": s, **dict(zip("xyz", np.nanmedian(v, 0)))} for d, names in enumerate(DAYS) for i, name in enumerate(names)
             for s, v in zip(SPOTS, np.load(RAW / f"{name.replace('/', '_')}.npz")["tilt"])]
     pd.DataFrame(tilt).to_csv(OUT / "tilt.csv", index=False)
@@ -229,10 +238,8 @@ def turned(a: pd.DataFrame, b: pd.DataFrame) -> pd.Series:
     return np.degrees(np.arccos(((a * b).sum(axis=1) / np.sqrt((a ** 2).sum(axis=1) * (b ** 2).sum(axis=1))).clip(-1, 1)))
 
 
-def summarize():
-    d, o, tilt = pd.read_csv(OUT / "days.csv"), pd.read_csv(OUT / "others.csv"), pd.read_csv(OUT / "tilt.csv")
-    main = {m: d[(d.model == m) & (d.spot == SPOT)] for m in (NEW, UNET, "lookup", NO_CLIP)}
-    rows, wide, spots = {}, {}, {}
+def comparisons(d: pd.DataFrame, o: pd.DataFrame) -> dict:
+    rows, main = {}, {m: d[(d.model == m) & (d.spot == SPOT)] for m in (NEW, UNET)}
     row = lambda c, old, new: {"units": c["people"], new: c["fine-tuned U-Net"], old: c["lookup"], "difference": c["difference"], "95%": c["95% interval"],
                                "higher for": c["lookup better"], "verdict": verdict(c)}
     for m in (NEW, UNET):
@@ -240,7 +247,14 @@ def summarize():
             rows[f"{m}: clip of {source}"] = row(compare(per_day(main[m], source), per_day(main[m], "same day")), "older clip", "newer clip")
     last = o[(o.spot == SPOT) & (o.piece == 6)]
     first, fifth = (last[last.clips_of == k].groupby("person").r.mean() for k in (1, 5))
-    rows[f"{NEW}: clip of 50 minutes before, 16 people"] = row(compare(first, fifth), "older clip", "newer clip")
+    rows[f"{NEW}: clip 40 minutes older, 16 people"] = row(compare(first, fifth), "older clip", "newer clip")
+    return rows
+
+
+def summarize():
+    d, o, tilt = pd.read_csv(OUT / "days.csv"), pd.read_csv(OUT / "others.csv"), pd.read_csv(OUT / "tilt.csv")
+    main = {m: d[(d.model == m) & (d.spot == SPOT)] for m in (NEW, UNET, "lookup", NO_CLIP)}
+    wide, spots = {}, {}
     for m in (NEW, UNET, "lookup"):
         wide[m] = {s: per_day(main[m], s).mean() for s in SOURCES}
     wide[NO_CLIP] = {"no clip": main[NO_CLIP].query("day > 0").groupby("day").r.mean().mean()}
@@ -258,13 +272,15 @@ def summarize():
     lines = ["# Does a calibration still work the next day? (generated by scripts/next_day.py)", "",
              f"Mean r between drawn and real ECG, sensor at {SPOT}. One person on eight days in a row (day 0 to 7), sensors put on anew every day. Every number is the mean over",
              "5 clips of 10 s, 3 seeds and two minutes of each later 10 minutes of the hour, then over days 1 to 7.", "",
-             "## 1. The comparisons", "", table(rows), "",
+             "## 1. The comparisons", "", table(comparisons(d, o)), "",
              f"Rule fixed in advance: 'as good' = at most {MARGIN} below, 'better' = more than {MARGIN} above and higher for at least two thirds of the days or people, otherwise 'falls short'.", "",
              "## 2. All methods", "", table(wide), "", "## 3. The heartbeats, " + NEW, "", table(beats), "",
              "## 4. Every pair of days, " + NEW, "", "Rows: day of the clip. Columns: day of the test.", "", grid.round(3).to_markdown(), "",
              "Loss against the clip of the same day, by the number of days between clip and test:", "", table(apart), "",
              f"## 5. The six spots on the chest, {NEW} (seed 0)", "", table(spots), "",
-             "## 6. How far the sensors turned (degrees, median over the days)", "", table({k: v.median() for k, v in angles.items()}, 1), ""]
+             "## 6. How far the sensors turned (degrees, median over the days)", "", table({k: v.median() for k, v in angles.items()}, 1), "",
+             "## 7. The comparisons as planned, with clips scaled by their whole recording (see scripts/next_day.py)", "",
+             table(comparisons(*(pd.read_csv(OUT / f"{k}_as_planned.csv") for k in ("days", "others")))), ""]
     (OUT / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 

@@ -14,6 +14,8 @@ Fourth dataset: [FOSTER](https://osf.io/3u6yb/) on OSF (Parlato et al., 2025; 40
 chest accelerometer and heart sound; CC BY 4.0).
 Heart-valve patients: [Yang et al., 2021](https://zenodo.org/records/5279448) on Zenodo (100 patients; ECG lead I and a wireless
 vibration sensor on the breastbone; CC BY 4.0).
+Eight days in a row: [Vib2ECG](https://doi.org/10.21227/d0ex-qf92) (Lu et al., 2026, [paper](https://arxiv.org/abs/2603.15539); 17 healthy
+men lying down for an hour, one of them on eight days; ECG and a vibration sensor at each of the six chest-lead spots; CC BY 4.0).
 
 ## Setup
 
@@ -31,6 +33,8 @@ curl -L -o data/external/senssmarttech/senssmarttech.zip https://physionet.org/c
 curl -L --create-dirs -o data/external/foster/raw/FOSTER_dataset_CSV.zip https://osf.io/download/yz5ch/
 # for the heart-valve patients only (415 MB, stays zipped):
 curl -L --create-dirs --output-dir data/external/valve/raw --remote-name-all "https://zenodo.org/records/5279448/files/{MAT_Files.zip,JSON_Files.zip,Summary_Pub_Deidentified.xlsx}"
+# for the eight days only: the script downloads the files itself, from the link in the paper (13 GB, of which it keeps 1.3 GB)
+.venv\Scripts\python -m scripts.next_day --part prep
 ```
 
 ## Reproduce
