@@ -157,8 +157,8 @@ def check():
     noise = np.random.default_rng(0).standard_normal(60_000).astype(np.float32)
     rec = Recordings(["a", "b"], 0, lambda s: [{"x": np.stack([noise, noise], 1), "y": noise, "r": np.arange(100, 60_000, 400)}])
     assert torch.equal(rec.S, rec.X) and len(rec.X) > 170_000
-    rec.cut(torch.tensor([500, 90_000]), 1000, torch.tensor([1.1, 0.9]), torch.tensor([30.0, -20.0]))
-    assert torch.equal(rec.heard[0], in_context.Recordings.cut(rec, torch.tensor([500, 90_000]), 1000, torch.tensor([1.1, 0.9]), torch.tensor([30.0, -20.0]))[0])
+    x, _ = rec.cut(torch.tensor([500, 90_000], device=DEV), 1000, torch.tensor([1.1, 0.9], device=DEV), torch.tensor([30.0, -20.0], device=DEV))
+    assert torch.equal(rec.heard[0], x)
     r, s = np.arange(1000, 59_000, 400), noise.astype(np.float64)
     changed = blank(s, r, -60) != s
     assert changed[r - 15].all() and not changed[r + 10].any() and not changed[r - 40].any()
