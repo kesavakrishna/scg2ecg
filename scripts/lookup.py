@@ -100,13 +100,13 @@ def run_cebs(fit=fit_lookup, people=None) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def run_sst(fit=fit_lookup, people=None) -> pd.DataFrame:
+def run_sst(fit=fit_lookup, people=None, load=load_rec) -> pd.DataFrame:
     rows, recs = [], recordings()
     for s, g in (recs if people is None else recs[recs.subject.isin(people)]).groupby("subject"):
         rest, fast = g[g.state == "B"].file.tolist(), g[g.state == "A"].file.tolist()
         if len(rest) < 2 or len(fast) < 2:
             continue
-        data = {int(r.file): load_rec(r._asdict()) for r in g.itertuples()}
+        data = {int(r.file): load(r._asdict()) for r in g.itertuples()}
         a, b = [(data[f]["x"][:10 * FS], data[f]["y"][:10 * FS]) for f in (rest[0], fast[0])]
         for name, clips in (("rest_10s", [a]), ("rest_fast", [a, b])):
             draw = fit(clips, None)

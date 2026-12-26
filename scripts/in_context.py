@@ -67,16 +67,16 @@ ms = lambda t: int(t * FS / 1000)
 # ---------------------------------------------------------------- the model
 
 class InContext(nn.Module):
-    def __init__(self, heads: int = 4, d: int = 24):
+    def __init__(self, heads: int = 4, d: int = 24, cin: int = 1):
         super().__init__()
-        self.heads, self.compare, self.draw, self.clip = heads, UNet1d(), UNet1d(cin=1 + 2 * heads), None
+        self.heads, self.compare, self.draw, self.clip = heads, UNet1d(cin=cin), UNet1d(cin=cin + 2 * heads), None
         self.compare.out = nn.Conv1d(16, heads * d, 4, stride=4)
         self.log_t = nn.Parameter(torch.full((heads, 1, 1), 2.5))
 
-    def features(self, x):  # (B, 1, n) -> (B, heads, n/4, d), unit length
+    def features(self, x):  # (B, cin, n) -> (B, heads, n/4, d), unit length
         return F.normalize(self.compare(x).float().unflatten(1, (self.heads, -1)), dim=2).transpose(2, 3)
 
-    def read(self, clips):  # [(SCG, ECG), ...], each (B, 1, n): what to compare with, and the 4 ECG + 4 SCG samples there
+    def read(self, clips):  # [(SCG, ECG), ...], (B, cin, n) and (B, 1, n): what to compare with, and the 4 ECG + 4 SCG samples there
         return (torch.cat([self.features(x) for x, _ in clips], 2),
                 torch.cat([torch.cat([a.unflatten(-1, (-1, 4))[:, 0] for a in (y, x)], -1) for x, y in clips], 1))
 
@@ -93,7 +93,7 @@ class InContext(nn.Module):
     @torch.no_grad()
     def set_clip(self, clips):
         self.eval()
-        t = lambda a: torch.from_numpy(a[:len(a) // 16 * 16].copy())[None, None].to(DEV)
+        t = lambda a: torch.from_numpy(a[:len(a) // 16 * 16].reshape(1, len(a) // 16 * 16, -1).copy()).transpose(1, 2).to(DEV)
         self.clip = self.read([(t(x), t(y)) for x, y in clips])
         return self
 
@@ -149,14 +149,15 @@ class Recordings:
         a, n, _ = parts[rng.choice(len(parts), p=size / size.sum())]
         return a + 200 + int(rng.integers(0, n - need - 400))
 
+    def read(self, Z, starts, n, speed):
+        p = starts[:, None].double() + torch.arange(n, device=DEV) * speed[:, None]
+        i = p.long()
+        w, i = (p - i).float(), i.cpu()
+        return Z[i].to(DEV) * (1 - w) + Z[i + 1].to(DEV) * w
+
     def cut(self, starts, n, speed, delay):
         """(B, n) SCG and ECG, played at `speed`, the ECG moved by `delay` samples."""
-        def read(Z, shift):
-            p = starts[:, None].double() + shift[:, None] + torch.arange(n, device=DEV) * speed[:, None]
-            i = p.long()
-            w, i = (p - i).float(), i.cpu()
-            return Z[i].to(DEV) * (1 - w) + Z[i + 1].to(DEV) * w
-        return read(self.X, 0 * delay), read(self.Y, delay)
+        return self.read(self.X, starts, n, speed), self.read(self.Y, starts.double() + delay, n, speed)
 
 
 def random_filters(b, k):
@@ -172,10 +173,20 @@ def wobble(b, n, every):  # slow random curve, drawn every `every` samples
     return F.interpolate(torch.randn(b, 1, n // every + 2, device=DEV), size=n, mode="linear")[:, 0]
 
 
+def recorded_again(x, rng):
+    """What differs from recording to recording: the vibration a little, its strength, and noise below about 40 Hz."""
+    b, n = x.shape
+    U = lambda lo, hi: torch.from_numpy(rng.uniform(lo, hi, b)).float().to(DEV)[:, None]
+    x = (x + U(0, 0.7) * filtered(x, random_filters(b, 65))) * torch.exp(U(0, 0.6) * wobble(b, n, 80))
+    noise = filtered(wobble(b, n, 6), random_filters(b, int(rng.choice([17, 65, 129]))))
+    x = x / x.std(1, keepdim=True) + U(0, 0.8) * noise / noise.std(1, keepdim=True)
+    return x / x.std(1, keepdim=True)
+
+
 def examples(rec: Recordings, rng, clip_len: int, clips: int, new_people: bool = True):
     """Clips [(SCG, ECG), ...] of PEOPLE made-up people and WINDOWS new windows of each: (P, 1, n), (P x W, 1, LEN)."""
     who = rng.choice(rec.people, PEOPLE)
-    U = lambda lo, hi, n=PEOPLE: torch.from_numpy(rng.uniform(lo, hi, n)).float().to(DEV)
+    U = lambda lo, hi: torch.from_numpy(rng.uniform(lo, hi, PEOPLE)).float().to(DEV)
     on = float(new_people)
     speed, delay, flip = 1 + on * U(-0.15, 0.15), on * U(-ms(100), ms(100)), 1 - 2 * on * (U(0, 1) < 0.3).float()
     fx, fy, ax, ay = random_filters(PEOPLE, 65), random_filters(PEOPLE, 33), on * U(0, 1.5), on * U(0, 0.6)
@@ -185,12 +196,8 @@ def examples(rec: Recordings, rng, clip_len: int, clips: int, new_people: bool =
         at = [rec.place(s, int(1.2 * n) + 60, c, rng) for s, c in zip(np.repeat(who, rep), changed)]
         x, y = rec.cut(torch.tensor(at, device=DEV), n, same(speed), same(delay))
         x = (x + same(ax)[:, None] * filtered(x, same(fx))) * same(flip)[:, None]
-        y, b = y + same(ay)[:, None] * filtered(y, same(fy)), len(x)
-        # what differs from recording to recording: the vibration a little, its strength, and noise below about 40 Hz
-        x = (x + U(0, 0.7, b)[:, None] * filtered(x, random_filters(b, 65))) * torch.exp(U(0, 0.6, b)[:, None] * wobble(b, n, 80))
-        noise = filtered(wobble(b, n, 6), random_filters(b, int(rng.choice([17, 65, 129]))))
-        x = x / x.std(1, keepdim=True) + U(0, 0.8, b)[:, None] * noise / noise.std(1, keepdim=True)
-        return (x / x.std(1, keepdim=True))[:, None], y[:, None]
+        y = y + same(ay)[:, None] * filtered(y, same(fy))
+        return recorded_again(x, rng)[:, None], y[:, None]
 
     c = [cut(clip_len, (rng.random(PEOPLE) < (0.7 if j else 0.2)).astype(int)) for j in range(clips)]
     x, y = cut(LEN, (rng.random(PEOPLE * WINDOWS) < 0.6).astype(int), WINDOWS)
@@ -200,18 +207,19 @@ def examples(rec: Recordings, rng, clip_len: int, clips: int, new_people: bool =
 
 # ---------------------------------------------------------------- training
 
-def train(people, seed: int, in_context: bool = True, states: bool = True, rec: Recordings | None = None) -> nn.Module:
+def train(people, seed: int, in_context: bool = True, states: bool = True, rec: Recordings | None = None, cin: int = 1, draw=examples) -> nn.Module:
     """in_context=False: the control, a plain U-Net trained in the same way on the same made-up states of the heart, but on
     the real people (without the clip it could not know who a made-up person is). states=False: without these states.
-    rec: prepared recordings of these people, and maybe of others, who are then left out."""
+    rec: prepared recordings of these people, and maybe of others, who are then left out. cin, draw: for other inputs than the
+    vibration alone (scripts/heart_sound.py)."""
     torch.backends.cudnn.benchmark = True
     torch.manual_seed(seed)
-    rng, rec, m = np.random.default_rng(seed), rec or Recordings(people, seed, states), (InContext() if in_context else UNet1d()).to(DEV)
+    rng, rec, m = np.random.default_rng(seed), rec or Recordings(people, seed, states), (InContext(cin=cin) if in_context else UNet1d(cin=cin)).to(DEV)
     rec.people = people
     opt = torch.optim.AdamW(m.parameters(), lr=LR, weight_decay=1e-4, fused=True)
     sched = torch.optim.lr_scheduler.OneCycleLR(opt, LR, STEPS, pct_start=0.1)
     for _ in range(STEPS):
-        clips, x, y = examples(rec, rng, int(rng.choice(CLIPS)) if in_context else CLIPS[0], int(rng.choice([1, 2, 3], p=[0.4, 0.4, 0.2])) if in_context else 1, in_context)
+        clips, x, y = draw(rec, rng, int(rng.choice(CLIPS)) if in_context else CLIPS[0], int(rng.choice([1, 2, 3], p=[0.4, 0.4, 0.2])) if in_context else 1, in_context)
         with torch.autocast("cuda", dtype=torch.bfloat16, enabled=DEV == "cuda"):
             if in_context:
                 p, looked_up = m(x, m.read(clips))

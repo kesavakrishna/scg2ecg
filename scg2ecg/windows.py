@@ -68,11 +68,11 @@ class WindowDataset(Dataset):
 def stitch_predict(model: torch.nn.Module, x: np.ndarray, length: int, device: str, batch: int = 64,
                    hop: int | None = None) -> np.ndarray:
     """Predict a long signal with overlapping windows (50% by default) blended with Hann weights, so the
-    weak window edges get little weight."""
+    weak window edges get little weight. x: (n,) or (n, channels)."""
     hop = hop or length // 2
     n = len(x)
     if n < length:
-        xp = np.pad(x, (0, length - n))
+        xp = np.pad(x, [(0, length - n)] + [(0, 0)] * (x.ndim - 1))
         return stitch_predict(model, xp, length, device, batch, hop)[:n]
     starts = list(range(0, n - length + 1, hop))
     if starts[-1] != n - length:
@@ -83,7 +83,7 @@ def stitch_predict(model: torch.nn.Module, x: np.ndarray, length: int, device: s
     model.eval()
     for i in range(0, len(starts), batch):
         ss = starts[i:i + batch]
-        xb = torch.from_numpy(np.stack([x[a:a + length] for a in ss])[:, None]).to(device)
+        xb = torch.from_numpy(np.stack([x[a:a + length] for a in ss]).reshape(len(ss), length, -1)).transpose(1, 2).to(device)
         with torch.autocast(device_type="cuda", dtype=torch.bfloat16, enabled=device == "cuda"):
             yb = model(xb)
         yb = yb.float().cpu().numpy()[:, 0]

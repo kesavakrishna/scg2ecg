@@ -122,11 +122,11 @@ def run_train():
                     print(f"trained {path.stem} on {len(people)} people ({(time.time() - t0) / 60:.1f} min)", flush=True)
 
 
-def run_foster(fit, people=None) -> pd.DataFrame:
+def run_foster(fit, people=None, load=foster) -> pd.DataFrame:
     """Calibrated on seconds 10 to 20, tested from second 60 to the end (the patients' protocol)."""
     rows, c = [], 10 * FS
     for k in people or range(1, 41):
-        d = foster(k)
+        d = load(k)
         test = {"x": d["x"][6 * c:], "y": d["y"][6 * c:], "r": d["r"][d["r"] >= 6 * c] - 6 * c}
         rows.append(scored({"subject": k}, test, fit([(d["x"][c:2 * c], d["y"][c:2 * c])], None)(test["x"])))
     return pd.DataFrame(rows)
