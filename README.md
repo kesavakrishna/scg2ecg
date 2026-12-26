@@ -32,7 +32,7 @@ curl -L --create-dirs -o data/external/foster/raw/FOSTER_dataset_CSV.zip https:/
 ## Reproduce
 
 Run from the repo root, in this order (later steps load earlier steps' models). Times are approximate on a
-laptop RTX 4060 (8 GB) and 16 CPU cores, about 38 hours in total, 12 of them for the GANs.
+laptop RTX 4060 (8 GB) and 16 CPU cores, about 40 hours in total, 12 of them for the GANs.
 
 | step | command | writes | time |
 |---|---|---|---|
@@ -50,6 +50,7 @@ laptop RTX 4060 (8 GB) and 16 CPU cores, about 38 hours in total, 12 of them for
 | calibration without a network | `.venv\Scripts\python -m scripts.lookup` | results/lookup | ~15 min (mostly CPU) |
 | a model that reads the clip | `.venv\Scripts\python -m scripts.in_context` | results/in_context | ~3 h |
 | the same, trained on 87 people | `.venv\Scripts\python -m scripts.more_people` | results/more_people | ~2 h |
+| a flow-matching model in place of the GAN | `.venv\Scripts\python -m scripts.flow` | results/flow | ~1.5 h |
 | a network written by Claude | `.venv\Scripts\python -m scripts.weight_space --part train test shape summary figure` | results/weight_space | ~25 min |
 | calibrating a part of the model | `.venv\Scripts\python -m scripts.calibration_parts` | results/calibration_parts | ~1.6 h |
 | leave one out | `.venv\Scripts\python -m scripts.loso` | results/loso | ~1.5 h |
@@ -80,6 +81,7 @@ person, same 5 min recording); the others score each person's 'late' data.
 | 1D U-Net, unseen people | 0.62 |
 | paired GANs (pix2pix, CycleGAN, 2-generator / 6-discriminator cGAN) | 0.59-0.62 |
 | CycleGAN, unpaired | 0.12 |
+| flow matching, average of 8 drawings | 0.55-0.56 |
 | U-Net fine-tuned on 10 s of the new person's data | 0.96 |
 | no network: look up the most similar moments of the same 10 s | 0.95 |
 | U-Net, same people it was trained on | 0.99 |
@@ -101,6 +103,9 @@ Follow-ups, after the holdout:
   real exercise, heart-failure patients) and tested on people left out, it scores 0.72 after exercise with one clip at rest, against
   0.52 for fine-tuning (0.64 if nobody with that sensor was in its training). At rest, on the patients (0.62 against 0.61) and on a
   dataset never used before (FOSTER, 0.904 against 0.895) it is as good as fine-tuning (`docs/21_more_people.md`).
+- **Does a newer generator than the GAN help?** No. A flow-matching model, which draws 8 possible ECGs for the same vibration, scores 0.56
+  without calibration against 0.62 for the U-Net and the best GAN, and ties the U-Net after 30 s of calibration (0.977 against 0.973).
+  Its drawings are too sure of themselves and warn of bad beats less well than three U-Nets do (`docs/22_flow.md`).
 - **Can Claude write the network by hand?** A separate Claude agent chose all 3,169 numbers of a small network by reasoning, with no
   training, from 5 people's recordings. On 11 other people it scores 0.56, against 0.58 for the same network trained
   normally on the same 5 people and 0.57 for the 1.9-million-number U-Net (`docs/19_weight_space.md`).
@@ -124,7 +129,7 @@ Follow-ups, after the holdout:
   distance from its training people are all weak (`docs/17_delay_and_confidence.md`).
 
 Notes per phase in `docs/`: what the original did (01), GANs (04), calibration (05), holdout plan (06),
-clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-21).
+clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-22).
 
 ## Evaluation rules
 

@@ -112,3 +112,8 @@ domain, so the total adversarial weight is the same. Same folds, seeds and test 
   in most runs). Only the beat-wide waveform head keeps a gap (0.2-0.6). There is little left for the
   extra discriminators to push on, which matches the main finding above.
 - It costs about 3x the paired CycleGAN per step (131 s per quarter-size epoch with the GPU shared).
+
+## Later: a generator without a discriminator
+
+A flow-matching model on the same people, folds and seeds does not beat the U-Net or the GANs either (0.56 without calibration):
+`docs/22_flow.md`.

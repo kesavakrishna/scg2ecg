@@ -71,6 +71,9 @@ on, it can barely tell the U-Net's output from real ECG (50-58% accuracy), becau
 already close to perfect there. The errors are on new people, whom the discriminator never sees. An
 adversarial loss sharpens what the model does on its training data. It does not fix generalisation.
 
+A newer kind of generator does not fix it either (`docs/22_flow.md`). A flow-matching model, which draws several possible ECGs for the
+same vibration, gets 0.56 without calibration and ties the U-Net after 30 s of it.
+
 ## Where the error comes from: timing
 
 If each output is moved by the single best time shift, U-Net r goes from 0.62 to 0.75. Most people are
