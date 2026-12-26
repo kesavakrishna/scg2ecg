@@ -54,7 +54,7 @@ from .calibration import calib_segment, load_unet, scored
 from .confidence import POST, PRE
 from .heart_rate import finetune_clips
 from .in_context import MARGIN, filtered, random_filters
-from .lookup import compare
+from .lookup import compare, verdict
 from .simple_models import DEV, FS, LEN, SEEDS, segs
 
 OUT = RESULTS / "flow"
@@ -244,9 +244,7 @@ def summarize():
                 scores[(way, f"{v}: {o}")] = by[o][M].mean()
                 for name, other in {"U-Net": unet[c], **({"pix2pix_adv0.1 (best GAN)": pix} if c == 0 else {})}.items():
                     r = compare(by[o].r, other.r)
-                    won = int(r["lookup better"].split(" of ")[0])
-                    verdict = "better" if r["difference"] > MARGIN and 3 * won >= 2 * r["people"] else "as good" if r["difference"] >= -MARGIN else "falls short"
-                    rows[(way, f"{v}: {o}", name)] = {"flow": r["lookup"], "other": r["fine-tuned U-Net"], "difference": r["difference"], "95%": r["95% interval"], "higher for": r["lookup better"], "verdict": verdict}
+                    rows[(way, f"{v}: {o}", name)] = {"flow": r["lookup"], "other": r["fine-tuned U-Net"], "difference": r["difference"], "95%": r["95% interval"], "higher for": r["lookup better"], "verdict": verdict(r)}
             b = beats[(beats.version == v) & (beats.calib_s == c)]
             rho = lambda g: spearmanr(g.alike, g.quality).correlation
             trust[(way, v)] = {"real ECG between lowest and highest": by["average"].inside.mean(), "drawings alike": b.alike.mean(), "r of the average beat": b.quality.mean(),

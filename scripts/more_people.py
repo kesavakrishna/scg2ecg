@@ -132,16 +132,20 @@ def run_foster(fit, people=None) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def fit_of(model: str, seed: int, group: str = "all"):
+    """The method as a function of (clips, fold), see scripts/lookup.py."""
+    if model == "lookup":
+        return lookup.fit_lookup
+    if model == UNET:
+        return lambda clips, _: partial(stitch_predict, finetune_clips(load_models("unet")[seed], clips, seed), length=LEN, device=DEV)
+    if model in (NEW, STEP3):
+        return lambda clips, _: in_context.read_clip(seed, clips, None, f"{HERE}{group}" if model == NEW else "final")
+    return lambda clips, _: in_context.fine_tune(seed, clips, None, f"{HERE}control_{group}")
+
+
 def one_test(job):
     test, model, seed, group = job
-    if model == "lookup":
-        fit = lookup.fit_lookup
-    elif model == UNET:
-        fit = lambda clips, _: partial(stitch_predict, finetune_clips(load_models("unet")[seed], clips, seed), length=LEN, device=DEV)
-    elif model in (NEW, STEP3):
-        fit = lambda clips, _: in_context.read_clip(seed, clips, None, f"{HERE}{group}" if model == NEW else "final")
-    else:
-        fit = lambda clips, _: in_context.fine_tune(seed, clips, None, f"{HERE}control_{group}")
+    fit = fit_of(model, seed, group)
     run = run_foster if test == "foster" else getattr(lookup, f"run_{test}")
     t0, d = time.time(), run(fit, None if test == "foster" else left_out()[int(group[-1])][test])
     d.assign(model=model, seed=seed, group=group).to_csv(part(job), index=False)
@@ -228,11 +232,9 @@ def summarize():
             if test not in res[m]:
                 continue
             c = lookup.compare(new, person(res[m][test], pick))
-            won = int(c["lookup better"].split(" of ")[0])
             wide[name] = {"people": c["people"], NEW: c["lookup"], **wide.get(name, {}), m: c["fine-tuned U-Net"]}
             if i < 5 and (m != "lookup" or test == "foster"):
-                verdict = "better" if c["difference"] > MARGIN and 3 * won >= 2 * c["people"] else "as good" if c["difference"] >= -MARGIN else "falls short"
-                rows[(name, m)] = {"difference": c["difference"], "95%": c["95% interval"], "higher for": c["lookup better"], "verdict": verdict}
+                rows[(name, m)] = {"difference": c["difference"], "95%": c["95% interval"], "higher for": c["lookup better"], "verdict": lookup.verdict(c)}
         for m in (NEW, SAME, UNET) if test != "cebs" else ():
             other[(name, m)] = {k: person(res[m][test], pick, k).reindex(new.index).mean() for k in ("beat_se", "beat_ppv", "r_timing_abs_ms", "template_r", "beat_r")}
     table = lambda d, digits=3: pd.DataFrame(d).T.infer_objects().round(digits).to_markdown()

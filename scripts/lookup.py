@@ -162,6 +162,12 @@ def compare(look: pd.Series, net: pd.Series) -> dict:
             "worst person, U-Net": net[d.index].min()}
 
 
+def verdict(c: dict) -> str:
+    """The rule of the later steps, for a result of compare()."""
+    won = int(c["lookup better"].split(" of ")[0])
+    return "better" if c["difference"] > MARGIN and 3 * won >= 2 * c["people"] else "as good" if c["difference"] >= -MARGIN else "falls short"
+
+
 def summarize():
     cebs, sst, rh = (pd.read_csv(OUT / f"{n}.csv") for n in ("cebs", "sst", "rhc"))
     parts = pd.read_csv(RESULTS / "calibration_parts" / "parts.csv").query("part == 'all'")
