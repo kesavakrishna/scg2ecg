@@ -107,6 +107,9 @@ If each new person contributes a short paired recording, the 10-60 s at the star
 - **A network can also learn to read the clip, with no retraining for each person** (`docs/20_in_context.md`). Trained once, with
   simulated faster hearts among its examples, it ties fine-tuning at rest. After exercise it is better when the clip is from
   rest (0.61 against 0.52), but on heart-failure patients it falls short (0.58 against 0.61).
+- **With more people it becomes the best method after exercise** (`docs/21_more_people.md`). Trained on 87 people instead of 16, real
+  exercise and heart-failure patients among them, it reaches 0.72 there with one clip at rest. The fine-tuned network gets 0.52 with
+  that clip, and 0.64 with a second one after exercise. At rest, on the patients and on a fourth dataset the two are level.
 - **It also holds across recordings:** calibrating on the separate after-music recording works as well.
 - **The caveat:** CEBS has one session per person, so a calibration surviving a new day or a re-attached
   sensor is untested.
@@ -260,5 +263,5 @@ project had found, got 5 people's recordings and wrote all 3,169 numbers of a sm
 
 ## Reproduce
 
-Everything runs from the repo root (`README.md`). It takes about 36 hours on a laptop RTX 4060, 12 of
+Everything runs from the repo root (`README.md`). It takes about 38 hours on a laptop RTX 4060, 12 of
 them for the GANs.

@@ -138,7 +138,9 @@ class Recordings:
                 X.append(x)
                 Y.append(y)
                 n += len(x)
-        self.X, self.Y = (torch.from_numpy(np.concatenate(a)) for a in (X, Y))
+        self.X = torch.from_numpy(np.concatenate(X))
+        X.clear()  # frees memory for the second half
+        self.Y = torch.from_numpy(np.concatenate(Y))
 
     def place(self, s, need, changed, rng) -> int:
         """A random start for this person with room for `need` samples (and 200 on both sides)."""

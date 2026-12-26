@@ -10,6 +10,8 @@ External test data: [SensSmartTech](https://physionet.org/content/senssmarttech/
 (Lazović et al.; 32 people; ECG and a chest accelerometer; CC BY 4.0).
 Heart-failure data: [SCG-RHC](https://physionet.org/content/scg-rhc-wearable-database/1.0.0/) on PhysioNet
 (Chan et al., 2023; 73 patients; lead I ECG, and a chest patch with a 3-axis accelerometer; ODC-By 1.0).
+Fourth dataset: [FOSTER](https://osf.io/3u6yb/) on OSF (Parlato et al., 2025; 40 healthy people, sitting; ECG lead II and a
+chest accelerometer; CC BY 4.0).
 
 ## Setup
 
@@ -23,12 +25,14 @@ curl -L -o data/external/senssmarttech/senssmarttech.zip https://physionet.org/c
 # unzip and rename the extracted folder to data/external/senssmarttech/sst
 # for the heart-failure patients only (3.9 GB): put the processed_data folder of
 # https://physionet.org/files/scg-rhc-wearable-database/1.0.0/ in data/external/scg_rhc/
+# for the test on the fourth dataset only (2.4 GB, stays zipped):
+curl -L --create-dirs -o data/external/foster/raw/FOSTER_dataset_CSV.zip https://osf.io/download/yz5ch/
 ```
 
 ## Reproduce
 
 Run from the repo root, in this order (later steps load earlier steps' models). Times are approximate on a
-laptop RTX 4060 (8 GB) and 16 CPU cores, about 36 hours in total, 12 of them for the GANs.
+laptop RTX 4060 (8 GB) and 16 CPU cores, about 38 hours in total, 12 of them for the GANs.
 
 | step | command | writes | time |
 |---|---|---|---|
@@ -45,6 +49,7 @@ laptop RTX 4060 (8 GB) and 16 CPU cores, about 36 hours in total, 12 of them for
 | cheaper calibration | `.venv\Scripts\python -m scripts.cheap_calibration` | results/cheap_calibration | ~1 h |
 | calibration without a network | `.venv\Scripts\python -m scripts.lookup` | results/lookup | ~15 min (mostly CPU) |
 | a model that reads the clip | `.venv\Scripts\python -m scripts.in_context` | results/in_context | ~3 h |
+| the same, trained on 87 people | `.venv\Scripts\python -m scripts.more_people` | results/more_people | ~2 h |
 | a network written by Claude | `.venv\Scripts\python -m scripts.weight_space --part train test shape summary figure` | results/weight_space | ~25 min |
 | calibrating a part of the model | `.venv\Scripts\python -m scripts.calibration_parts` | results/calibration_parts | ~1.6 h |
 | leave one out | `.venv\Scripts\python -m scripts.loso` | results/loso | ~1.5 h |
@@ -92,6 +97,10 @@ Follow-ups, after the holdout:
   examples ("in-context learning"), it is as good as fine-tuning at rest (0.874 against 0.873 on a new sensor) and better after
   exercise when the clip is from rest (0.61 against 0.52). Neither the reading nor the simulated hearts give that gain alone. On
   heart-failure patients it falls short (0.58 against 0.61) (`docs/20_in_context.md`).
+- **Does that model get better with more people?** Yes, most of all after exercise. Trained on 87 people instead of 16 (other sensors,
+  real exercise, heart-failure patients) and tested on people left out, it scores 0.72 after exercise with one clip at rest, against
+  0.52 for fine-tuning (0.64 if nobody with that sensor was in its training). At rest, on the patients (0.62 against 0.61) and on a
+  dataset never used before (FOSTER, 0.904 against 0.895) it is as good as fine-tuning (`docs/21_more_people.md`).
 - **Can Claude write the network by hand?** A separate Claude agent chose all 3,169 numbers of a small network by reasoning, with no
   training, from 5 people's recordings. On 11 other people it scores 0.56, against 0.58 for the same network trained
   normally on the same 5 people and 0.57 for the 1.9-million-number U-Net (`docs/19_weight_space.md`).
@@ -115,7 +124,7 @@ Follow-ups, after the holdout:
   distance from its training people are all weak (`docs/17_delay_and_confidence.md`).
 
 Notes per phase in `docs/`: what the original did (01), GANs (04), calibration (05), holdout plan (06),
-clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-20).
+clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-21).
 
 ## Evaluation rules
 

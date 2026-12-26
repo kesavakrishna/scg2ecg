@@ -8,6 +8,9 @@ lookup (`docs/18_lookup.md`) trains nothing, but it can only copy what is in the
 third way: one network, trained once, that gets the clip as an input and has learned how to use it. In AI this is called
 in-context learning. It is how a chatbot picks up a task from a few examples in its prompt.
 
+Later: trained on 87 people instead of 16, the same model gets clearly better after exercise and no longer falls short on the
+patients (`docs/21_more_people.md`).
+
 ## The model
 
 1. **Compare.** A small U-Net describes the vibration every 8 ms, in 4 ways. (The lookup compares the raw vibration.)
