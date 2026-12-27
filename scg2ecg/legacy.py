@@ -57,13 +57,14 @@ def read_edf(path) -> np.ndarray:
     return np.stack(out, 1)
 
 
-def legacy_data(subject: int):
+def legacy_data(subject: int, x: np.ndarray | None = None):
     """Windows exactly as the notebook built them, plus the continuous 1 kHz signals.
+    x: another 5 kHz recording of this person to use instead of the EDF, same channels.
 
     Returns dict with X_train, Y_train, X_test, Y_test as (N, 1, 1000) float32, and scg/ecg (1 kHz),
     n_train (windows), n_windows.
     """
-    x = read_edf(LEGACY_EDF / f"b{subject:03d}.edf")
+    x = read_edf(LEGACY_EDF / f"b{subject:03d}.edf") if x is None else x
     scg, ecg = x[:, 3], x[:, 0]
     scg = (scg - scg.mean()) / scg.std()   # sklearn.preprocessing.scale(axis=1)
     ecg = (ecg - ecg.mean()) / ecg.std()

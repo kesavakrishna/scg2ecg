@@ -13,9 +13,20 @@ subject 10 (2023 re-runs) r = 0.790 and 0.771.
 
 Writes results/replication/{per_run.csv, summary.md, examples.png}.
 Run from the repo root:  .venv\\Scripts\\python -m scripts.replicate_original
+
+--real-rest: the same test on the real rest recordings. In CEBS 1.0.0 the rest files of subjects 2-20 are copies of the
+after-music files, so everything above is, for those people, a test on the after-music recording. The real rest recordings are in
+PhysioNet's version 1.1 of 2015, which was never released (docs/01_original.md). Plan, fixed before any of them was used:
+  same protocol, models (gan2021, sup2021), baselines and 3 seeds; the 16 development people. Subject 1's rest file was always the real
+  one, so its scores must come out the same and only the other 15 people are compared.
+  Two comparisons decide, on mean r per person over seeds: the 2021 model at real rest against after music (does the number hold for
+  real rest?), and the 2021 model against the average heartbeat, both at real rest (does the baseline still win?). Rule as in the other
+  steps: 'better' = more than 0.02 above and higher for at least two thirds of the people, 'as good' = at most 0.02 below, else 'falls short'.
+Writes results/replication/{real_rest.csv, real_rest.md}.
 """
 from __future__ import annotations
 
+import argparse
 import time
 
 import matplotlib
@@ -32,12 +43,13 @@ from scg2ecg.baselines import AverageBeat
 from scg2ecg.data import duplicate_of
 from scg2ecg.legacy import legacy_data, predict, train_gan, train_supervised
 from scg2ecg.metrics import beat_counts, detect_r_peaks, pearson, prd, prd_legacy, rmse, summarize_beats
-from scg2ecg.paths import RAW, RESULTS
+from scg2ecg.paths import RAW, RESULTS, ROOT
 from scg2ecg.splits import get_splits
 
 FS = 1000
 SEEDS = range(3)
 OUT = RESULTS / "replication"
+REAL_REST = ROOT / "data" / "external" / "cebs_rest"  # a001-a020 of https://archive.physionet.org/pn6/cebsdb-tmp/
 SAVED = {(1, "gan2021"): [0.877], (10, "gan2023"): [0.790, 0.771]}
 
 
@@ -49,6 +61,16 @@ def r_marks(subject: int) -> np.ndarray:
     return np.round(ann.sample[ann.chan == 0] / 5).astype(np.int64)
 
 
+def real_rest(subject: int) -> tuple[np.ndarray, np.ndarray]:
+    """The real rest recording (5 kHz, the four CEBS channels) and its lead I beat marks at 1 kHz. Its checksums must be those that
+    CEBS 1.0.0 lists for the rest recording (and that its own rest files of subjects 2-20 do not match)."""
+    rec, ann = wfdb.rdrecord(str(REAL_REST / f"a{subject:03d}"), physical=False), wfdb.rdann(str(REAL_REST / f"a{subject:03d}"), "atr")
+    listed = wfdb.rdheader(str(RAW / f"b{subject:03d}")).checksum
+    assert rec.sig_name == ["I", "II", "RESP", "SCG"] and rec.fs == 5000, (rec.sig_name, rec.fs)
+    assert [int(c) % 65536 for c in rec.d_signal.astype(np.int64).sum(0)] == [c % 65536 for c in listed], f"a{subject:03d}: not the listed signal"
+    return rec.dac(), np.round(ann.sample[ann.chan == 0] / 5).astype(np.int64)
+
+
 def scores(target, pred, ref, oracle) -> dict:
     det = detect_r_peaks(pred, FS)
     return {"r": pearson(target, pred), "rmse": rmse(target, pred), "mae": float(np.mean(np.abs(target - pred))),
@@ -57,16 +79,16 @@ def scores(target, pred, ref, oracle) -> dict:
             **summarize_beats([beat_counts(ref, det, len(pred), FS)])}
 
 
-def run_subject(s: int) -> tuple[list[dict], dict]:
+def run_subject(s: int, rest: bool = False) -> tuple[list[dict], dict]:
     """Every method and seed for one person (runs in a worker process)."""
     torch.backends.cuda.matmul.allow_tf32 = True
     torch.backends.cudnn.allow_tf32 = True
     device = "cuda" if torch.cuda.is_available() else "cpu"
     rows, keep = [], {}
-    d = legacy_data(s)
+    x, marks = real_rest(s) if rest else (None, r_marks(s))
+    d = legacy_data(s, x)
     a, b = d["n_train"] * 1000, d["n_windows"] * 1000
     target = d["ecg"][a:b]
-    marks = r_marks(s)
     ref = marks[(marks >= a) & (marks < b)] - a
     tr = marks[marks < a]
 
@@ -81,7 +103,7 @@ def run_subject(s: int) -> tuple[list[dict], dict]:
     keep[(s, "target")] = target
 
     noise = (0.01 * np.random.default_rng(0).standard_normal((16, 1, 1000))).astype(np.float32)
-    runs = [("gan2021", "2021"), ("sup2021", "2021")] + ([("gan2023", "2023")] if s in (1, 10) else [])
+    runs = [("gan2021", "2021"), ("sup2021", "2021")] + ([("gan2023", "2023")] if s in (1, 10) and not rest else [])
     for method, variant in runs:
         for seed in SEEDS:
             t0 = time.time()
@@ -189,5 +211,36 @@ def main():
     plt.close(fig)
 
 
+def main_real_rest():
+    from .lookup import compare, verdict
+    rows = []
+    for s in get_splits()["dev"]:
+        rows += run_subject(s, rest=True)[0]
+        pd.DataFrame(rows).to_csv(OUT / "real_rest.csv", index=False)
+    new, old = (pd.read_csv(OUT / f"{f}.csv").query("method != 'gan2023'") for f in ("real_rest", "per_run"))
+    one = [d[(d.subject == 1) & (d.method == "avg_beat")].r.item() for d in (new, old)]
+    assert abs(one[0] - one[1]) < 1e-3, one  # subject 1: the same recording, read from another file
+    new_r, old_r = (d[d.subject != 1].groupby(["subject", "method"]).r.mean().unstack() for d in (new, old))
+    pairs = {"2021 model, real rest against after music": (new_r.gan2021, old_r.gan2021),
+             "real rest, 2021 model against average heartbeat": (new_r.gan2021, new_r.avg_beat),
+             "real rest, 2021 model against the same without its GAN parts": (new_r.gan2021, new_r.sup2021),
+             "average heartbeat, real rest against after music": (new_r.avg_beat, old_r.avg_beat)}
+    table = {k: {n: c[n] for n in ("people", "difference", "95% interval")} | {"higher for": c["lookup better"], "by the rule": verdict(c)}
+             for k, c in ((k, compare(*v)) for k, v in pairs.items())}
+    M = ["r", "rmse", "beat_se", "beat_ppv", "r_timing_abs_ms"]
+    means = {(name, m): g.groupby("subject")[M].mean().mean() for name, d in (("real rest", new), ("after music", old)) for m, g in d[d.subject != 1].groupby("method")}
+    s1 = {n: d[d.subject == 1].groupby("method").r.mean().round(3).to_dict() for n, d in (("new file", new), ("old file", old))}
+    lines = ["# The original test on the real rest recordings (generated by scripts/replicate_original.py --real-rest)", "",
+             "Same protocol as summary.md. 15 people: subject 1 had the real rest recording all along. r per person is the mean over 3 seeds.", "",
+             "## Comparisons (the first two were planned)", "", pd.DataFrame(table).T.to_markdown(floatfmt="+.3f"), "",
+             "## Mean over the 15 people", "", pd.DataFrame(means).T.round(3).to_markdown(), "",
+             "## r per person at real rest", "", new_r.round(3).to_markdown(), "", "## r per person after music", "", old_r.round(3).to_markdown(), "",
+             f"Check, subject 1 (the same recording from two files): {s1}", ""]
+    (OUT / "real_rest.md").write_text("\n".join(lines), encoding="utf-8")
+    print("\n".join(lines))
+
+
 if __name__ == "__main__":
-    main()
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--real-rest", action="store_true")
+    main_real_rest() if ap.parse_args().real_rest else main()
