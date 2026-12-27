@@ -18,7 +18,7 @@ Run from the repo root:  .venv\\Scripts\\python -m scripts.replicate_original
 after-music files, so everything above is, for those people, a test on the after-music recording. The real rest recordings are in
 PhysioNet's version 1.1 of 2015, which was never released (docs/01_original.md). Plan, fixed before any of them was used:
   same protocol, models (gan2021, sup2021), baselines and 3 seeds; the 16 development people. Subject 1's rest file was always the real
-  one, so its scores must come out the same and only the other 15 people are compared.
+  one (the check), so only the other 15 people are compared.
   Two comparisons decide, on mean r per person over seeds: the 2021 model at real rest against after music (does the number hold for
   real rest?), and the 2021 model against the average heartbeat, both at real rest (does the baseline still win?). Rule as in the other
   steps: 'better' = more than 0.02 above and higher for at least two thirds of the people, 'as good' = at most 0.02 below, else 'falls short'.
@@ -68,7 +68,8 @@ def real_rest(subject: int) -> tuple[np.ndarray, np.ndarray]:
     listed = wfdb.rdheader(str(RAW / f"b{subject:03d}")).checksum
     assert rec.sig_name == ["I", "II", "RESP", "SCG"] and rec.fs == 5000, (rec.sig_name, rec.fs)
     assert [int(c) % 65536 for c in rec.d_signal.astype(np.int64).sum(0)] == [c % 65536 for c in listed], f"a{subject:03d}: not the listed signal"
-    return rec.dac(), np.round(ann.sample[ann.chan == 0] / 5).astype(np.int64)
+    flat = (-32768 - np.array(rec.baseline)) / rec.adc_gain  # the EDF copies end with a second of this lowest value, which counts in the scaling
+    return np.concatenate([rec.dac(), np.tile(flat, (5000 - rec.sig_len % 5000, 1))]), np.round(ann.sample[ann.chan == 0] / 5).astype(np.int64)
 
 
 def scores(target, pred, ref, oracle) -> dict:
@@ -213,13 +214,14 @@ def main():
 
 def main_real_rest():
     from .lookup import compare, verdict
-    rows = []
-    for s in get_splits()["dev"]:
+    path = OUT / "real_rest.csv"
+    rows = pd.read_csv(path).to_dict("records") if path.exists() else []
+    for s in [s for s in get_splits()["dev"] if s not in {r["subject"] for r in rows}]:  # resumable
         rows += run_subject(s, rest=True)[0]
-        pd.DataFrame(rows).to_csv(OUT / "real_rest.csv", index=False)
+        pd.DataFrame(rows).to_csv(path, index=False)
     new, old = (pd.read_csv(OUT / f"{f}.csv").query("method != 'gan2023'") for f in ("real_rest", "per_run"))
-    one = [d[(d.subject == 1) & (d.method == "avg_beat")].r.item() for d in (new, old)]
-    assert abs(one[0] - one[1]) < 1e-3, one  # subject 1: the same recording, read from another file
+    a, b = legacy_data(1), legacy_data(1, real_rest(1)[0])  # subject 1: one recording, two files
+    assert max(np.abs(a[k] - b[k]).max() for k in ("X_train", "Y_train")) < 1e-2 and pearson(a["X_test"].ravel(), b["X_test"].ravel()) > 0.9999
     new_r, old_r = (d[d.subject != 1].groupby(["subject", "method"]).r.mean().unstack() for d in (new, old))
     pairs = {"2021 model, real rest against after music": (new_r.gan2021, old_r.gan2021),
              "real rest, 2021 model against average heartbeat": (new_r.gan2021, new_r.avg_beat),

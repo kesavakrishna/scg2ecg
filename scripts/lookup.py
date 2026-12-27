@@ -51,11 +51,15 @@ MARGIN = 0.02
 
 
 @torch.no_grad()
-def lookup(clips: list[tuple[np.ndarray, np.ndarray]], x: np.ndarray) -> np.ndarray:
-    """clips: [(SCG, ECG), ...] of one person; x: new SCG, all at FS. Returns the looked-up ECG, as long as x."""
+def lookup(clips: list[tuple[np.ndarray, np.ndarray]], x: np.ndarray, keep: np.ndarray | None = None) -> np.ndarray:
+    """clips: [(SCG, ECG), ...] of one person; x: new SCG, all at FS. Returns the looked-up ECG, as long as x.
+    keep: True for the moments of a single clip that may be looked up."""
     windows = lambda a: torch.from_numpy(a).to(DEV).unfold(0, 2 * HALF + 1, 2)[:, ::EVERY]
     K = torch.cat([windows(cx) for cx, _ in clips])
     V = torch.cat([torch.from_numpy(cy).to(DEV)[HALF:len(cy) - HALF][::2] for _, cy in clips])
+    if keep is not None:
+        keep = torch.from_numpy(keep[HALF:len(keep) - HALF][::2].copy()).to(DEV)
+        K, V = K[keep], V[keep]
     mu, sd = K.mean(0), K.std(0) + 1e-6
     K, q, out = (K - mu) / sd, windows(np.pad(x, HALF)), []
     for i in range(0, len(q), CHUNK):
