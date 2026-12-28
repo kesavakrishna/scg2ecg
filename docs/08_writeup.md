@@ -27,7 +27,8 @@ Reading the original code (`docs/01_original.md`):
 - **For 19 of 20 people, two of the three result columns came from the same data.** In CEBS 1.0.0 the
   rest recordings of subjects 2-20 are byte-identical copies of the after-music recordings, so
   "basal" and "post-music" were two runs on one dataset. PhysioNet prepared a corrected version in 2015
-  but never released it, so this is still what you download today.
+  but never released it, so this is still what you download today. On the real rest recordings the original model scores
+  about the same (0.85 against 0.83), and still loses to the average heartbeat (0.94).
 - **A faithful PyTorch port reproduces the saved numbers** (subject 1: 0.88 against 0.877 saved). Deleting
   the GAN parts entirely changes nothing (0.84 against 0.83 over 16 people).
 - **Pasting the person's average heartbeat at beats found in the SCG scores higher**, 0.94, beating the
@@ -271,5 +272,5 @@ project had found, got 5 people's recordings and wrote all 3,169 numbers of a sm
 
 ## Reproduce
 
-Everything runs from the repo root (`README.md`). It takes about 43 hours on a laptop RTX 4060, 12 of
+Everything runs from the repo root (`README.md`). It takes about 44 hours on a laptop RTX 4060, 12 of
 them for the GANs.

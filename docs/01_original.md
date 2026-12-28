@@ -58,8 +58,8 @@ is training noise). The bug is still in CEBS 1.0.0 as distributed today; the reb
 PhysioNet knew about it. A corrected version 1.1, with the real rest recordings renamed `a001`-`a020`, was prepared in
 August 2015 but never released; it sits in a leftover folder, https://archive.physionet.org/pn6/cebsdb-tmp/. Checked
 on 2026-12-24: for all 20 people, its headers carry the same signal checksums as today's `b` headers, which today's
-`b002`-`b020` signals do not match, and its beat marks are identical to today's `b` marks. These recordings are not
-used anywhere in this rebuild. (An earlier version of this note said nobody had noticed the problem. That was wrong.)
+`b002`-`b020` signals do not match, and its beat marks are identical to today's `b` marks. These recordings are used
+only for the last section of this note. (An earlier version of this note said nobody had noticed the problem. That was wrong.)
 
 ## What this means for the rebuild
 
@@ -82,3 +82,20 @@ PyTorch port, original protocol, 16 development people, 3 seeds each:
   baseline's SCG beat detector.
 - Fed near-zero noise, the model still outputs a full-amplitude waveform (window SD 0.84 vs 0.85 on real
   SCG): it cannot draw a flat line.
+
+## The same test on the real rest recordings (results/replication/real_rest.md)
+
+Everything above calls itself "rest", but for 15 of the 16 people it used the after-music copies. On 2026-12-27 the test was repeated on the real rest
+recordings of the unreleased version 1.1. Protocol, models, baselines and seeds were the same, and the plan was committed first. The signals match the
+checksums that CEBS lists for them.
+
+| 15 people | real rest | after music |
+|---|---|---|
+| 2021 model | 0.854 | 0.828 |
+| the same without its GAN parts | 0.855 | 0.837 |
+| average heartbeat | 0.944 | 0.941 |
+
+- **The number holds.** By the rule used in this repo the model is even "better" at real rest (+0.026, higher for 10 of 15), but only just. The 95% interval
+  includes zero (-0.020 to +0.073), and a second run on the same recording (subject 1) already moved by 0.025.
+- **So do the conclusions.** The average heartbeat beats the model for all 15 people, and the GAN parts add nothing (-0.000).
+- **The mix-up in CEBS did not flatter the 2022 paper.** With the right files its rest column would probably have looked much the same.

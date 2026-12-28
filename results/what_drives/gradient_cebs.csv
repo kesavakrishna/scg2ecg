@@ -1,0 +1,2881 @@
+data,subject,seed,model,start_ms,beats,gradient
+CEBS at rest,2,0,no clip,-200,79,2.152
+CEBS at rest,2,0,no clip,-160,79,4.2
+CEBS at rest,2,0,no clip,-120,79,9.453
+CEBS at rest,2,0,no clip,-80,79,16.82
+CEBS at rest,2,0,no clip,-40,79,28.68
+CEBS at rest,2,0,no clip,0,79,19.16
+CEBS at rest,2,0,no clip,40,79,64.22
+CEBS at rest,2,0,no clip,80,79,76.77
+CEBS at rest,2,0,no clip,120,79,76.03
+CEBS at rest,2,0,no clip,160,79,162.9
+CEBS at rest,2,0,no clip,200,79,26.58
+CEBS at rest,2,0,no clip,240,79,63.17
+CEBS at rest,2,0,no clip,280,79,31.47
+CEBS at rest,2,0,no clip,320,79,29.59
+CEBS at rest,2,0,no clip,360,79,84.49
+CEBS at rest,2,0,no clip,400,79,39.5
+CEBS at rest,2,0,no clip,440,79,37.31
+CEBS at rest,2,0,no clip,480,79,45.7
+CEBS at rest,2,0,no clip,520,79,29.35
+CEBS at rest,2,0,no clip,560,79,4.726
+CEBS at rest,2,0,fine-tuned,-200,79,2.947
+CEBS at rest,2,0,fine-tuned,-160,79,5.592
+CEBS at rest,2,0,fine-tuned,-120,79,16.31
+CEBS at rest,2,0,fine-tuned,-80,79,15.4
+CEBS at rest,2,0,fine-tuned,-40,79,41
+CEBS at rest,2,0,fine-tuned,0,79,84.92
+CEBS at rest,2,0,fine-tuned,40,79,93.51
+CEBS at rest,2,0,fine-tuned,80,79,90.73
+CEBS at rest,2,0,fine-tuned,120,79,41.95
+CEBS at rest,2,0,fine-tuned,160,79,48
+CEBS at rest,2,0,fine-tuned,200,79,2.766
+CEBS at rest,2,0,fine-tuned,240,79,10.01
+CEBS at rest,2,0,fine-tuned,280,79,6.417
+CEBS at rest,2,0,fine-tuned,320,79,6.612
+CEBS at rest,2,0,fine-tuned,360,79,8.414
+CEBS at rest,2,0,fine-tuned,400,79,3.944
+CEBS at rest,2,0,fine-tuned,440,79,2.586
+CEBS at rest,2,0,fine-tuned,480,79,2.805
+CEBS at rest,2,0,fine-tuned,520,79,3.318
+CEBS at rest,2,0,fine-tuned,560,79,0.4576
+CEBS at rest,2,0,reads the clip,-200,79,0.1519
+CEBS at rest,2,0,reads the clip,-160,79,0.66
+CEBS at rest,2,0,reads the clip,-120,79,1.578
+CEBS at rest,2,0,reads the clip,-80,79,4.094
+CEBS at rest,2,0,reads the clip,-40,79,18.38
+CEBS at rest,2,0,reads the clip,0,79,22.21
+CEBS at rest,2,0,reads the clip,40,79,20.41
+CEBS at rest,2,0,reads the clip,80,79,17.36
+CEBS at rest,2,0,reads the clip,120,79,12.51
+CEBS at rest,2,0,reads the clip,160,79,25.98
+CEBS at rest,2,0,reads the clip,200,79,1.533
+CEBS at rest,2,0,reads the clip,240,79,1.672
+CEBS at rest,2,0,reads the clip,280,79,2.749
+CEBS at rest,2,0,reads the clip,320,79,1.512
+CEBS at rest,2,0,reads the clip,360,79,1.118
+CEBS at rest,2,0,reads the clip,400,79,1.453
+CEBS at rest,2,0,reads the clip,440,79,0.825
+CEBS at rest,2,0,reads the clip,480,79,0.8021
+CEBS at rest,2,0,reads the clip,520,79,0.6524
+CEBS at rest,2,0,reads the clip,560,79,0.1534
+CEBS at rest,2,1,no clip,-200,79,3.966
+CEBS at rest,2,1,no clip,-160,79,7.796
+CEBS at rest,2,1,no clip,-120,79,25.54
+CEBS at rest,2,1,no clip,-80,79,31.94
+CEBS at rest,2,1,no clip,-40,79,111.2
+CEBS at rest,2,1,no clip,0,79,57
+CEBS at rest,2,1,no clip,40,79,81.47
+CEBS at rest,2,1,no clip,80,79,36.28
+CEBS at rest,2,1,no clip,120,79,51.45
+CEBS at rest,2,1,no clip,160,79,135.7
+CEBS at rest,2,1,no clip,200,79,16.61
+CEBS at rest,2,1,no clip,240,79,40.22
+CEBS at rest,2,1,no clip,280,79,20.2
+CEBS at rest,2,1,no clip,320,79,27.29
+CEBS at rest,2,1,no clip,360,79,98.49
+CEBS at rest,2,1,no clip,400,79,43.39
+CEBS at rest,2,1,no clip,440,79,28.08
+CEBS at rest,2,1,no clip,480,79,19.35
+CEBS at rest,2,1,no clip,520,79,7.269
+CEBS at rest,2,1,no clip,560,79,3.511
+CEBS at rest,2,1,fine-tuned,-200,79,1.59
+CEBS at rest,2,1,fine-tuned,-160,79,3.481
+CEBS at rest,2,1,fine-tuned,-120,79,6.293
+CEBS at rest,2,1,fine-tuned,-80,79,9.184
+CEBS at rest,2,1,fine-tuned,-40,79,17.3
+CEBS at rest,2,1,fine-tuned,0,79,41.73
+CEBS at rest,2,1,fine-tuned,40,79,53.08
+CEBS at rest,2,1,fine-tuned,80,79,24.06
+CEBS at rest,2,1,fine-tuned,120,79,29.41
+CEBS at rest,2,1,fine-tuned,160,79,11.6
+CEBS at rest,2,1,fine-tuned,200,79,1.349
+CEBS at rest,2,1,fine-tuned,240,79,2.523
+CEBS at rest,2,1,fine-tuned,280,79,7.784
+CEBS at rest,2,1,fine-tuned,320,79,7.461
+CEBS at rest,2,1,fine-tuned,360,79,4.769
+CEBS at rest,2,1,fine-tuned,400,79,3.138
+CEBS at rest,2,1,fine-tuned,440,79,2.545
+CEBS at rest,2,1,fine-tuned,480,79,2.7
+CEBS at rest,2,1,fine-tuned,520,79,1.531
+CEBS at rest,2,1,fine-tuned,560,79,0.777
+CEBS at rest,2,1,reads the clip,-200,79,0.2502
+CEBS at rest,2,1,reads the clip,-160,79,0.5718
+CEBS at rest,2,1,reads the clip,-120,79,2.551
+CEBS at rest,2,1,reads the clip,-80,79,2.797
+CEBS at rest,2,1,reads the clip,-40,79,8.746
+CEBS at rest,2,1,reads the clip,0,79,13.66
+CEBS at rest,2,1,reads the clip,40,79,18.15
+CEBS at rest,2,1,reads the clip,80,79,22.1
+CEBS at rest,2,1,reads the clip,120,79,14.73
+CEBS at rest,2,1,reads the clip,160,79,12.58
+CEBS at rest,2,1,reads the clip,200,79,1.642
+CEBS at rest,2,1,reads the clip,240,79,1.582
+CEBS at rest,2,1,reads the clip,280,79,1.367
+CEBS at rest,2,1,reads the clip,320,79,2.268
+CEBS at rest,2,1,reads the clip,360,79,2.081
+CEBS at rest,2,1,reads the clip,400,79,1.123
+CEBS at rest,2,1,reads the clip,440,79,1.197
+CEBS at rest,2,1,reads the clip,480,79,1.354
+CEBS at rest,2,1,reads the clip,520,79,0.4669
+CEBS at rest,2,1,reads the clip,560,79,0.1099
+CEBS at rest,2,2,no clip,-200,79,4.429
+CEBS at rest,2,2,no clip,-160,79,10.55
+CEBS at rest,2,2,no clip,-120,79,18.23
+CEBS at rest,2,2,no clip,-80,79,32.41
+CEBS at rest,2,2,no clip,-40,79,43.9
+CEBS at rest,2,2,no clip,0,79,54.18
+CEBS at rest,2,2,no clip,40,79,100.7
+CEBS at rest,2,2,no clip,80,79,132.7
+CEBS at rest,2,2,no clip,120,79,74.84
+CEBS at rest,2,2,no clip,160,79,75.13
+CEBS at rest,2,2,no clip,200,79,36.41
+CEBS at rest,2,2,no clip,240,79,51.98
+CEBS at rest,2,2,no clip,280,79,54.86
+CEBS at rest,2,2,no clip,320,79,51.83
+CEBS at rest,2,2,no clip,360,79,86.26
+CEBS at rest,2,2,no clip,400,79,52.32
+CEBS at rest,2,2,no clip,440,79,90.48
+CEBS at rest,2,2,no clip,480,79,46.19
+CEBS at rest,2,2,no clip,520,79,23.72
+CEBS at rest,2,2,no clip,560,79,11.27
+CEBS at rest,2,2,fine-tuned,-200,79,3.209
+CEBS at rest,2,2,fine-tuned,-160,79,5.156
+CEBS at rest,2,2,fine-tuned,-120,79,25.61
+CEBS at rest,2,2,fine-tuned,-80,79,18.9
+CEBS at rest,2,2,fine-tuned,-40,79,36.81
+CEBS at rest,2,2,fine-tuned,0,79,57.75
+CEBS at rest,2,2,fine-tuned,40,79,45.84
+CEBS at rest,2,2,fine-tuned,80,79,74.98
+CEBS at rest,2,2,fine-tuned,120,79,52.36
+CEBS at rest,2,2,fine-tuned,160,79,13.73
+CEBS at rest,2,2,fine-tuned,200,79,7.56
+CEBS at rest,2,2,fine-tuned,240,79,5.525
+CEBS at rest,2,2,fine-tuned,280,79,9.42
+CEBS at rest,2,2,fine-tuned,320,79,11.28
+CEBS at rest,2,2,fine-tuned,360,79,16.06
+CEBS at rest,2,2,fine-tuned,400,79,9.094
+CEBS at rest,2,2,fine-tuned,440,79,4.39
+CEBS at rest,2,2,fine-tuned,480,79,3.261
+CEBS at rest,2,2,fine-tuned,520,79,1.498
+CEBS at rest,2,2,fine-tuned,560,79,0.6656
+CEBS at rest,2,2,reads the clip,-200,79,0.4566
+CEBS at rest,2,2,reads the clip,-160,79,1.302
+CEBS at rest,2,2,reads the clip,-120,79,6.392
+CEBS at rest,2,2,reads the clip,-80,79,11.24
+CEBS at rest,2,2,reads the clip,-40,79,31.45
+CEBS at rest,2,2,reads the clip,0,79,35.88
+CEBS at rest,2,2,reads the clip,40,79,22.06
+CEBS at rest,2,2,reads the clip,80,79,19.09
+CEBS at rest,2,2,reads the clip,120,79,45.68
+CEBS at rest,2,2,reads the clip,160,79,40.18
+CEBS at rest,2,2,reads the clip,200,79,2.667
+CEBS at rest,2,2,reads the clip,240,79,7.274
+CEBS at rest,2,2,reads the clip,280,79,6.65
+CEBS at rest,2,2,reads the clip,320,79,1.993
+CEBS at rest,2,2,reads the clip,360,79,6.339
+CEBS at rest,2,2,reads the clip,400,79,3.563
+CEBS at rest,2,2,reads the clip,440,79,1.876
+CEBS at rest,2,2,reads the clip,480,79,1.524
+CEBS at rest,2,2,reads the clip,520,79,0.921
+CEBS at rest,2,2,reads the clip,560,79,0.2599
+CEBS at rest,5,0,no clip,-200,92,9.451
+CEBS at rest,5,0,no clip,-160,92,8.325
+CEBS at rest,5,0,no clip,-120,92,25.19
+CEBS at rest,5,0,no clip,-80,92,35.15
+CEBS at rest,5,0,no clip,-40,92,31.31
+CEBS at rest,5,0,no clip,0,92,223.1
+CEBS at rest,5,0,no clip,40,92,113.1
+CEBS at rest,5,0,no clip,80,92,135.9
+CEBS at rest,5,0,no clip,120,92,100.4
+CEBS at rest,5,0,no clip,160,92,33.79
+CEBS at rest,5,0,no clip,200,92,21.31
+CEBS at rest,5,0,no clip,240,92,26.92
+CEBS at rest,5,0,no clip,280,92,21.22
+CEBS at rest,5,0,no clip,320,92,49.12
+CEBS at rest,5,0,no clip,360,92,40.28
+CEBS at rest,5,0,no clip,400,92,47.19
+CEBS at rest,5,0,no clip,440,92,14.63
+CEBS at rest,5,0,no clip,480,92,13.56
+CEBS at rest,5,0,no clip,520,92,6.228
+CEBS at rest,5,0,no clip,560,92,3.432
+CEBS at rest,5,0,fine-tuned,-200,92,1.616
+CEBS at rest,5,0,fine-tuned,-160,92,1.254
+CEBS at rest,5,0,fine-tuned,-120,92,5.885
+CEBS at rest,5,0,fine-tuned,-80,92,5.393
+CEBS at rest,5,0,fine-tuned,-40,92,13.94
+CEBS at rest,5,0,fine-tuned,0,92,34.8
+CEBS at rest,5,0,fine-tuned,40,92,54.03
+CEBS at rest,5,0,fine-tuned,80,92,22
+CEBS at rest,5,0,fine-tuned,120,92,6.759
+CEBS at rest,5,0,fine-tuned,160,92,5.371
+CEBS at rest,5,0,fine-tuned,200,92,2.616
+CEBS at rest,5,0,fine-tuned,240,92,3.414
+CEBS at rest,5,0,fine-tuned,280,92,2.396
+CEBS at rest,5,0,fine-tuned,320,92,7.539
+CEBS at rest,5,0,fine-tuned,360,92,6.814
+CEBS at rest,5,0,fine-tuned,400,92,5.417
+CEBS at rest,5,0,fine-tuned,440,92,2.568
+CEBS at rest,5,0,fine-tuned,480,92,2.205
+CEBS at rest,5,0,fine-tuned,520,92,1.23
+CEBS at rest,5,0,fine-tuned,560,92,0.6645
+CEBS at rest,5,0,reads the clip,-200,92,1.251
+CEBS at rest,5,0,reads the clip,-160,92,0.5359
+CEBS at rest,5,0,reads the clip,-120,92,4.056
+CEBS at rest,5,0,reads the clip,-80,92,1.673
+CEBS at rest,5,0,reads the clip,-40,92,2.739
+CEBS at rest,5,0,reads the clip,0,92,25.73
+CEBS at rest,5,0,reads the clip,40,92,15.92
+CEBS at rest,5,0,reads the clip,80,92,15
+CEBS at rest,5,0,reads the clip,120,92,6.324
+CEBS at rest,5,0,reads the clip,160,92,1.533
+CEBS at rest,5,0,reads the clip,200,92,0.4451
+CEBS at rest,5,0,reads the clip,240,92,0.6598
+CEBS at rest,5,0,reads the clip,280,92,0.5919
+CEBS at rest,5,0,reads the clip,320,92,2.655
+CEBS at rest,5,0,reads the clip,360,92,2.143
+CEBS at rest,5,0,reads the clip,400,92,2.231
+CEBS at rest,5,0,reads the clip,440,92,0.9776
+CEBS at rest,5,0,reads the clip,480,92,1.59
+CEBS at rest,5,0,reads the clip,520,92,0.7239
+CEBS at rest,5,0,reads the clip,560,92,0.4019
+CEBS at rest,5,1,no clip,-200,92,9.283
+CEBS at rest,5,1,no clip,-160,92,8.443
+CEBS at rest,5,1,no clip,-120,92,22.44
+CEBS at rest,5,1,no clip,-80,92,13.19
+CEBS at rest,5,1,no clip,-40,92,16.75
+CEBS at rest,5,1,no clip,0,92,114.8
+CEBS at rest,5,1,no clip,40,92,108
+CEBS at rest,5,1,no clip,80,92,97.22
+CEBS at rest,5,1,no clip,120,92,42.34
+CEBS at rest,5,1,no clip,160,92,23
+CEBS at rest,5,1,no clip,200,92,11.64
+CEBS at rest,5,1,no clip,240,92,17.68
+CEBS at rest,5,1,no clip,280,92,14.36
+CEBS at rest,5,1,no clip,320,92,19.03
+CEBS at rest,5,1,no clip,360,92,25.12
+CEBS at rest,5,1,no clip,400,92,26.46
+CEBS at rest,5,1,no clip,440,92,13.06
+CEBS at rest,5,1,no clip,480,92,10.13
+CEBS at rest,5,1,no clip,520,92,4.847
+CEBS at rest,5,1,no clip,560,92,3.259
+CEBS at rest,5,1,fine-tuned,-200,92,2.725
+CEBS at rest,5,1,fine-tuned,-160,92,1.974
+CEBS at rest,5,1,fine-tuned,-120,92,4.146
+CEBS at rest,5,1,fine-tuned,-80,92,5.763
+CEBS at rest,5,1,fine-tuned,-40,92,11.05
+CEBS at rest,5,1,fine-tuned,0,92,36.47
+CEBS at rest,5,1,fine-tuned,40,92,37.1
+CEBS at rest,5,1,fine-tuned,80,92,27.13
+CEBS at rest,5,1,fine-tuned,120,92,19.35
+CEBS at rest,5,1,fine-tuned,160,92,6.043
+CEBS at rest,5,1,fine-tuned,200,92,2.593
+CEBS at rest,5,1,fine-tuned,240,92,5.824
+CEBS at rest,5,1,fine-tuned,280,92,6.364
+CEBS at rest,5,1,fine-tuned,320,92,4.564
+CEBS at rest,5,1,fine-tuned,360,92,6.288
+CEBS at rest,5,1,fine-tuned,400,92,5.097
+CEBS at rest,5,1,fine-tuned,440,92,2.463
+CEBS at rest,5,1,fine-tuned,480,92,2.065
+CEBS at rest,5,1,fine-tuned,520,92,0.9934
+CEBS at rest,5,1,fine-tuned,560,92,0.9488
+CEBS at rest,5,1,reads the clip,-200,92,1.231
+CEBS at rest,5,1,reads the clip,-160,92,0.3603
+CEBS at rest,5,1,reads the clip,-120,92,1.281
+CEBS at rest,5,1,reads the clip,-80,92,0.9505
+CEBS at rest,5,1,reads the clip,-40,92,2.5
+CEBS at rest,5,1,reads the clip,0,92,24.78
+CEBS at rest,5,1,reads the clip,40,92,31.65
+CEBS at rest,5,1,reads the clip,80,92,13.59
+CEBS at rest,5,1,reads the clip,120,92,5.751
+CEBS at rest,5,1,reads the clip,160,92,1.111
+CEBS at rest,5,1,reads the clip,200,92,0.5554
+CEBS at rest,5,1,reads the clip,240,92,0.5477
+CEBS at rest,5,1,reads the clip,280,92,0.5467
+CEBS at rest,5,1,reads the clip,320,92,2.276
+CEBS at rest,5,1,reads the clip,360,92,1.479
+CEBS at rest,5,1,reads the clip,400,92,2.051
+CEBS at rest,5,1,reads the clip,440,92,1.033
+CEBS at rest,5,1,reads the clip,480,92,1.687
+CEBS at rest,5,1,reads the clip,520,92,0.4897
+CEBS at rest,5,1,reads the clip,560,92,0.3412
+CEBS at rest,5,2,no clip,-200,92,17.99
+CEBS at rest,5,2,no clip,-160,92,17.67
+CEBS at rest,5,2,no clip,-120,92,17.6
+CEBS at rest,5,2,no clip,-80,92,34.18
+CEBS at rest,5,2,no clip,-40,92,24.42
+CEBS at rest,5,2,no clip,0,92,117.3
+CEBS at rest,5,2,no clip,40,92,99.59
+CEBS at rest,5,2,no clip,80,92,80.27
+CEBS at rest,5,2,no clip,120,92,73.49
+CEBS at rest,5,2,no clip,160,92,40.79
+CEBS at rest,5,2,no clip,200,92,11.76
+CEBS at rest,5,2,no clip,240,92,19.67
+CEBS at rest,5,2,no clip,280,92,20.22
+CEBS at rest,5,2,no clip,320,92,29.73
+CEBS at rest,5,2,no clip,360,92,34.02
+CEBS at rest,5,2,no clip,400,92,51.27
+CEBS at rest,5,2,no clip,440,92,19.7
+CEBS at rest,5,2,no clip,480,92,18.86
+CEBS at rest,5,2,no clip,520,92,5.441
+CEBS at rest,5,2,no clip,560,92,4.166
+CEBS at rest,5,2,fine-tuned,-200,92,1.928
+CEBS at rest,5,2,fine-tuned,-160,92,1.45
+CEBS at rest,5,2,fine-tuned,-120,92,5.231
+CEBS at rest,5,2,fine-tuned,-80,92,6.492
+CEBS at rest,5,2,fine-tuned,-40,92,11.71
+CEBS at rest,5,2,fine-tuned,0,92,32.85
+CEBS at rest,5,2,fine-tuned,40,92,13.94
+CEBS at rest,5,2,fine-tuned,80,92,19.23
+CEBS at rest,5,2,fine-tuned,120,92,11.87
+CEBS at rest,5,2,fine-tuned,160,92,5.917
+CEBS at rest,5,2,fine-tuned,200,92,3.217
+CEBS at rest,5,2,fine-tuned,240,92,3.397
+CEBS at rest,5,2,fine-tuned,280,92,5.661
+CEBS at rest,5,2,fine-tuned,320,92,6.441
+CEBS at rest,5,2,fine-tuned,360,92,6.197
+CEBS at rest,5,2,fine-tuned,400,92,4.795
+CEBS at rest,5,2,fine-tuned,440,92,1.94
+CEBS at rest,5,2,fine-tuned,480,92,2.409
+CEBS at rest,5,2,fine-tuned,520,92,0.555
+CEBS at rest,5,2,fine-tuned,560,92,0.6131
+CEBS at rest,5,2,reads the clip,-200,92,1.963
+CEBS at rest,5,2,reads the clip,-160,92,0.7595
+CEBS at rest,5,2,reads the clip,-120,92,3.106
+CEBS at rest,5,2,reads the clip,-80,92,1.731
+CEBS at rest,5,2,reads the clip,-40,92,4.236
+CEBS at rest,5,2,reads the clip,0,92,19.77
+CEBS at rest,5,2,reads the clip,40,92,23.36
+CEBS at rest,5,2,reads the clip,80,92,17.91
+CEBS at rest,5,2,reads the clip,120,92,8.458
+CEBS at rest,5,2,reads the clip,160,92,1.444
+CEBS at rest,5,2,reads the clip,200,92,0.8014
+CEBS at rest,5,2,reads the clip,240,92,1.054
+CEBS at rest,5,2,reads the clip,280,92,1.103
+CEBS at rest,5,2,reads the clip,320,92,1.838
+CEBS at rest,5,2,reads the clip,360,92,2.58
+CEBS at rest,5,2,reads the clip,400,92,2.316
+CEBS at rest,5,2,reads the clip,440,92,1.928
+CEBS at rest,5,2,reads the clip,480,92,2.245
+CEBS at rest,5,2,reads the clip,520,92,1.042
+CEBS at rest,5,2,reads the clip,560,92,0.6414
+CEBS at rest,8,0,no clip,-200,135,11.36
+CEBS at rest,8,0,no clip,-160,135,12.15
+CEBS at rest,8,0,no clip,-120,135,7.872
+CEBS at rest,8,0,no clip,-80,135,40.06
+CEBS at rest,8,0,no clip,-40,135,60.77
+CEBS at rest,8,0,no clip,0,135,137.7
+CEBS at rest,8,0,no clip,40,135,103.6
+CEBS at rest,8,0,no clip,80,135,134
+CEBS at rest,8,0,no clip,120,135,39.37
+CEBS at rest,8,0,no clip,160,135,24.67
+CEBS at rest,8,0,no clip,200,135,23.39
+CEBS at rest,8,0,no clip,240,135,42.11
+CEBS at rest,8,0,no clip,280,135,32.62
+CEBS at rest,8,0,no clip,320,135,38.67
+CEBS at rest,8,0,no clip,360,135,7.652
+CEBS at rest,8,0,no clip,400,135,5.465
+CEBS at rest,8,0,no clip,440,135,4.569
+CEBS at rest,8,0,no clip,480,135,5.751
+CEBS at rest,8,0,no clip,520,135,6.071
+CEBS at rest,8,0,no clip,560,135,16.3
+CEBS at rest,8,0,fine-tuned,-200,135,0.3321
+CEBS at rest,8,0,fine-tuned,-160,135,0.3403
+CEBS at rest,8,0,fine-tuned,-120,135,0.7707
+CEBS at rest,8,0,fine-tuned,-80,135,4.84
+CEBS at rest,8,0,fine-tuned,-40,135,11.39
+CEBS at rest,8,0,fine-tuned,0,135,41.87
+CEBS at rest,8,0,fine-tuned,40,135,14.11
+CEBS at rest,8,0,fine-tuned,80,135,13.59
+CEBS at rest,8,0,fine-tuned,120,135,2.742
+CEBS at rest,8,0,fine-tuned,160,135,0.6353
+CEBS at rest,8,0,fine-tuned,200,135,0.645
+CEBS at rest,8,0,fine-tuned,240,135,1.19
+CEBS at rest,8,0,fine-tuned,280,135,2.127
+CEBS at rest,8,0,fine-tuned,320,135,2.503
+CEBS at rest,8,0,fine-tuned,360,135,1.233
+CEBS at rest,8,0,fine-tuned,400,135,0.5066
+CEBS at rest,8,0,fine-tuned,440,135,0.8888
+CEBS at rest,8,0,fine-tuned,480,135,0.9088
+CEBS at rest,8,0,fine-tuned,520,135,1.603
+CEBS at rest,8,0,fine-tuned,560,135,2.57
+CEBS at rest,8,0,reads the clip,-200,135,0.08564
+CEBS at rest,8,0,reads the clip,-160,135,0.06058
+CEBS at rest,8,0,reads the clip,-120,135,0.2447
+CEBS at rest,8,0,reads the clip,-80,135,4.702
+CEBS at rest,8,0,reads the clip,-40,135,9.04
+CEBS at rest,8,0,reads the clip,0,135,9.594
+CEBS at rest,8,0,reads the clip,40,135,2.568
+CEBS at rest,8,0,reads the clip,80,135,2.001
+CEBS at rest,8,0,reads the clip,120,135,3.515
+CEBS at rest,8,0,reads the clip,160,135,0.3883
+CEBS at rest,8,0,reads the clip,200,135,0.2622
+CEBS at rest,8,0,reads the clip,240,135,0.4024
+CEBS at rest,8,0,reads the clip,280,135,0.5412
+CEBS at rest,8,0,reads the clip,320,135,0.563
+CEBS at rest,8,0,reads the clip,360,135,0.0887
+CEBS at rest,8,0,reads the clip,400,135,0.03889
+CEBS at rest,8,0,reads the clip,440,135,0.03189
+CEBS at rest,8,0,reads the clip,480,135,0.03041
+CEBS at rest,8,0,reads the clip,520,135,0.1048
+CEBS at rest,8,0,reads the clip,560,135,0.47
+CEBS at rest,8,1,no clip,-200,135,2.522
+CEBS at rest,8,1,no clip,-160,135,2.345
+CEBS at rest,8,1,no clip,-120,135,3.155
+CEBS at rest,8,1,no clip,-80,135,14.44
+CEBS at rest,8,1,no clip,-40,135,20.07
+CEBS at rest,8,1,no clip,0,135,75.22
+CEBS at rest,8,1,no clip,40,135,43.29
+CEBS at rest,8,1,no clip,80,135,32.37
+CEBS at rest,8,1,no clip,120,135,9.698
+CEBS at rest,8,1,no clip,160,135,5.177
+CEBS at rest,8,1,no clip,200,135,5.05
+CEBS at rest,8,1,no clip,240,135,9.183
+CEBS at rest,8,1,no clip,280,135,15.44
+CEBS at rest,8,1,no clip,320,135,11.26
+CEBS at rest,8,1,no clip,360,135,4.708
+CEBS at rest,8,1,no clip,400,135,1.228
+CEBS at rest,8,1,no clip,440,135,1.615
+CEBS at rest,8,1,no clip,480,135,1.694
+CEBS at rest,8,1,no clip,520,135,2.771
+CEBS at rest,8,1,no clip,560,135,6.621
+CEBS at rest,8,1,fine-tuned,-200,135,0.5847
+CEBS at rest,8,1,fine-tuned,-160,135,0.6426
+CEBS at rest,8,1,fine-tuned,-120,135,1.328
+CEBS at rest,8,1,fine-tuned,-80,135,4.91
+CEBS at rest,8,1,fine-tuned,-40,135,7.758
+CEBS at rest,8,1,fine-tuned,0,135,20.45
+CEBS at rest,8,1,fine-tuned,40,135,13.2
+CEBS at rest,8,1,fine-tuned,80,135,11.1
+CEBS at rest,8,1,fine-tuned,120,135,3.375
+CEBS at rest,8,1,fine-tuned,160,135,4.027
+CEBS at rest,8,1,fine-tuned,200,135,2.108
+CEBS at rest,8,1,fine-tuned,240,135,1.551
+CEBS at rest,8,1,fine-tuned,280,135,3.634
+CEBS at rest,8,1,fine-tuned,320,135,2.384
+CEBS at rest,8,1,fine-tuned,360,135,0.885
+CEBS at rest,8,1,fine-tuned,400,135,0.4402
+CEBS at rest,8,1,fine-tuned,440,135,0.4788
+CEBS at rest,8,1,fine-tuned,480,135,0.6428
+CEBS at rest,8,1,fine-tuned,520,135,0.9369
+CEBS at rest,8,1,fine-tuned,560,135,1.925
+CEBS at rest,8,1,reads the clip,-200,135,0.05943
+CEBS at rest,8,1,reads the clip,-160,135,0.05514
+CEBS at rest,8,1,reads the clip,-120,135,0.2134
+CEBS at rest,8,1,reads the clip,-80,135,4.042
+CEBS at rest,8,1,reads the clip,-40,135,9.174
+CEBS at rest,8,1,reads the clip,0,135,3.691
+CEBS at rest,8,1,reads the clip,40,135,2.322
+CEBS at rest,8,1,reads the clip,80,135,3.238
+CEBS at rest,8,1,reads the clip,120,135,1.958
+CEBS at rest,8,1,reads the clip,160,135,0.157
+CEBS at rest,8,1,reads the clip,200,135,0.1667
+CEBS at rest,8,1,reads the clip,240,135,0.4369
+CEBS at rest,8,1,reads the clip,280,135,0.8911
+CEBS at rest,8,1,reads the clip,320,135,1.151
+CEBS at rest,8,1,reads the clip,360,135,0.06092
+CEBS at rest,8,1,reads the clip,400,135,0.03374
+CEBS at rest,8,1,reads the clip,440,135,0.03687
+CEBS at rest,8,1,reads the clip,480,135,0.08476
+CEBS at rest,8,1,reads the clip,520,135,0.2105
+CEBS at rest,8,1,reads the clip,560,135,0.3065
+CEBS at rest,8,2,no clip,-200,135,4.619
+CEBS at rest,8,2,no clip,-160,135,4.852
+CEBS at rest,8,2,no clip,-120,135,6.785
+CEBS at rest,8,2,no clip,-80,135,39.1
+CEBS at rest,8,2,no clip,-40,135,29.12
+CEBS at rest,8,2,no clip,0,135,121.8
+CEBS at rest,8,2,no clip,40,135,81.67
+CEBS at rest,8,2,no clip,80,135,78.58
+CEBS at rest,8,2,no clip,120,135,25.54
+CEBS at rest,8,2,no clip,160,135,6.973
+CEBS at rest,8,2,no clip,200,135,10.67
+CEBS at rest,8,2,no clip,240,135,12.11
+CEBS at rest,8,2,no clip,280,135,19.1
+CEBS at rest,8,2,no clip,320,135,24.68
+CEBS at rest,8,2,no clip,360,135,7.577
+CEBS at rest,8,2,no clip,400,135,2.752
+CEBS at rest,8,2,no clip,440,135,4.703
+CEBS at rest,8,2,no clip,480,135,4.212
+CEBS at rest,8,2,no clip,520,135,4.82
+CEBS at rest,8,2,no clip,560,135,6.958
+CEBS at rest,8,2,fine-tuned,-200,135,1.103
+CEBS at rest,8,2,fine-tuned,-160,135,1.241
+CEBS at rest,8,2,fine-tuned,-120,135,1.467
+CEBS at rest,8,2,fine-tuned,-80,135,3.956
+CEBS at rest,8,2,fine-tuned,-40,135,6.16
+CEBS at rest,8,2,fine-tuned,0,135,32.38
+CEBS at rest,8,2,fine-tuned,40,135,7.571
+CEBS at rest,8,2,fine-tuned,80,135,8.768
+CEBS at rest,8,2,fine-tuned,120,135,4.539
+CEBS at rest,8,2,fine-tuned,160,135,1.935
+CEBS at rest,8,2,fine-tuned,200,135,1.606
+CEBS at rest,8,2,fine-tuned,240,135,1.733
+CEBS at rest,8,2,fine-tuned,280,135,2.644
+CEBS at rest,8,2,fine-tuned,320,135,4.67
+CEBS at rest,8,2,fine-tuned,360,135,1.098
+CEBS at rest,8,2,fine-tuned,400,135,0.3936
+CEBS at rest,8,2,fine-tuned,440,135,0.5087
+CEBS at rest,8,2,fine-tuned,480,135,0.7917
+CEBS at rest,8,2,fine-tuned,520,135,1.091
+CEBS at rest,8,2,fine-tuned,560,135,1.745
+CEBS at rest,8,2,reads the clip,-200,135,0.06442
+CEBS at rest,8,2,reads the clip,-160,135,0.03335
+CEBS at rest,8,2,reads the clip,-120,135,0.1226
+CEBS at rest,8,2,reads the clip,-80,135,1.76
+CEBS at rest,8,2,reads the clip,-40,135,4.119
+CEBS at rest,8,2,reads the clip,0,135,2.953
+CEBS at rest,8,2,reads the clip,40,135,1.723
+CEBS at rest,8,2,reads the clip,80,135,1.856
+CEBS at rest,8,2,reads the clip,120,135,1.702
+CEBS at rest,8,2,reads the clip,160,135,0.2507
+CEBS at rest,8,2,reads the clip,200,135,0.2203
+CEBS at rest,8,2,reads the clip,240,135,0.3887
+CEBS at rest,8,2,reads the clip,280,135,0.4136
+CEBS at rest,8,2,reads the clip,320,135,0.8659
+CEBS at rest,8,2,reads the clip,360,135,0.03355
+CEBS at rest,8,2,reads the clip,400,135,0.02812
+CEBS at rest,8,2,reads the clip,440,135,0.05603
+CEBS at rest,8,2,reads the clip,480,135,0.0691
+CEBS at rest,8,2,reads the clip,520,135,0.2421
+CEBS at rest,8,2,reads the clip,560,135,0.3809
+CEBS at rest,10,0,no clip,-200,78,1.167
+CEBS at rest,10,0,no clip,-160,78,1.875
+CEBS at rest,10,0,no clip,-120,78,4.383
+CEBS at rest,10,0,no clip,-80,78,5.545
+CEBS at rest,10,0,no clip,-40,78,11.88
+CEBS at rest,10,0,no clip,0,78,170.6
+CEBS at rest,10,0,no clip,40,78,187.6
+CEBS at rest,10,0,no clip,80,78,32.67
+CEBS at rest,10,0,no clip,120,78,15.05
+CEBS at rest,10,0,no clip,160,78,12.95
+CEBS at rest,10,0,no clip,200,78,7.647
+CEBS at rest,10,0,no clip,240,78,3.867
+CEBS at rest,10,0,no clip,280,78,1.652
+CEBS at rest,10,0,no clip,320,78,4.814
+CEBS at rest,10,0,no clip,360,78,11.44
+CEBS at rest,10,0,no clip,400,78,4.725
+CEBS at rest,10,0,no clip,440,78,3.365
+CEBS at rest,10,0,no clip,480,78,1.958
+CEBS at rest,10,0,no clip,520,78,1.363
+CEBS at rest,10,0,no clip,560,78,2.343
+CEBS at rest,10,0,fine-tuned,-200,78,0.1388
+CEBS at rest,10,0,fine-tuned,-160,78,0.2451
+CEBS at rest,10,0,fine-tuned,-120,78,1.288
+CEBS at rest,10,0,fine-tuned,-80,78,2.567
+CEBS at rest,10,0,fine-tuned,-40,78,1.729
+CEBS at rest,10,0,fine-tuned,0,78,19.82
+CEBS at rest,10,0,fine-tuned,40,78,11.87
+CEBS at rest,10,0,fine-tuned,80,78,4.411
+CEBS at rest,10,0,fine-tuned,120,78,1.921
+CEBS at rest,10,0,fine-tuned,160,78,3.392
+CEBS at rest,10,0,fine-tuned,200,78,2.308
+CEBS at rest,10,0,fine-tuned,240,78,0.6459
+CEBS at rest,10,0,fine-tuned,280,78,0.7643
+CEBS at rest,10,0,fine-tuned,320,78,1.636
+CEBS at rest,10,0,fine-tuned,360,78,2.514
+CEBS at rest,10,0,fine-tuned,400,78,1.354
+CEBS at rest,10,0,fine-tuned,440,78,0.8424
+CEBS at rest,10,0,fine-tuned,480,78,0.4596
+CEBS at rest,10,0,fine-tuned,520,78,0.37
+CEBS at rest,10,0,fine-tuned,560,78,0.2093
+CEBS at rest,10,0,reads the clip,-200,78,0.03623
+CEBS at rest,10,0,reads the clip,-160,78,0.0765
+CEBS at rest,10,0,reads the clip,-120,78,0.07924
+CEBS at rest,10,0,reads the clip,-80,78,0.4671
+CEBS at rest,10,0,reads the clip,-40,78,2.981
+CEBS at rest,10,0,reads the clip,0,78,17.2
+CEBS at rest,10,0,reads the clip,40,78,5.91
+CEBS at rest,10,0,reads the clip,80,78,0.7523
+CEBS at rest,10,0,reads the clip,120,78,0.6058
+CEBS at rest,10,0,reads the clip,160,78,1.133
+CEBS at rest,10,0,reads the clip,200,78,0.2593
+CEBS at rest,10,0,reads the clip,240,78,0.1434
+CEBS at rest,10,0,reads the clip,280,78,0.169
+CEBS at rest,10,0,reads the clip,320,78,1.258
+CEBS at rest,10,0,reads the clip,360,78,0.8989
+CEBS at rest,10,0,reads the clip,400,78,0.16
+CEBS at rest,10,0,reads the clip,440,78,0.3986
+CEBS at rest,10,0,reads the clip,480,78,0.04299
+CEBS at rest,10,0,reads the clip,520,78,0.03583
+CEBS at rest,10,0,reads the clip,560,78,0.1401
+CEBS at rest,10,1,no clip,-200,78,0.4418
+CEBS at rest,10,1,no clip,-160,78,2.401
+CEBS at rest,10,1,no clip,-120,78,2.418
+CEBS at rest,10,1,no clip,-80,78,5.293
+CEBS at rest,10,1,no clip,-40,78,13.51
+CEBS at rest,10,1,no clip,0,78,31.89
+CEBS at rest,10,1,no clip,40,78,40.67
+CEBS at rest,10,1,no clip,80,78,25.94
+CEBS at rest,10,1,no clip,120,78,9.585
+CEBS at rest,10,1,no clip,160,78,7.952
+CEBS at rest,10,1,no clip,200,78,5.304
+CEBS at rest,10,1,no clip,240,78,3.018
+CEBS at rest,10,1,no clip,280,78,4
+CEBS at rest,10,1,no clip,320,78,6.045
+CEBS at rest,10,1,no clip,360,78,4.881
+CEBS at rest,10,1,no clip,400,78,2.017
+CEBS at rest,10,1,no clip,440,78,2.577
+CEBS at rest,10,1,no clip,480,78,1.988
+CEBS at rest,10,1,no clip,520,78,0.7446
+CEBS at rest,10,1,no clip,560,78,1.178
+CEBS at rest,10,1,fine-tuned,-200,78,0.1867
+CEBS at rest,10,1,fine-tuned,-160,78,0.8595
+CEBS at rest,10,1,fine-tuned,-120,78,1.005
+CEBS at rest,10,1,fine-tuned,-80,78,2.526
+CEBS at rest,10,1,fine-tuned,-40,78,5.28
+CEBS at rest,10,1,fine-tuned,0,78,18.62
+CEBS at rest,10,1,fine-tuned,40,78,23.43
+CEBS at rest,10,1,fine-tuned,80,78,7.202
+CEBS at rest,10,1,fine-tuned,120,78,2.459
+CEBS at rest,10,1,fine-tuned,160,78,2.715
+CEBS at rest,10,1,fine-tuned,200,78,2.311
+CEBS at rest,10,1,fine-tuned,240,78,1.135
+CEBS at rest,10,1,fine-tuned,280,78,0.8334
+CEBS at rest,10,1,fine-tuned,320,78,4.635
+CEBS at rest,10,1,fine-tuned,360,78,3.8
+CEBS at rest,10,1,fine-tuned,400,78,0.9046
+CEBS at rest,10,1,fine-tuned,440,78,0.6994
+CEBS at rest,10,1,fine-tuned,480,78,0.526
+CEBS at rest,10,1,fine-tuned,520,78,0.2551
+CEBS at rest,10,1,fine-tuned,560,78,0.3048
+CEBS at rest,10,1,reads the clip,-200,78,0.0462
+CEBS at rest,10,1,reads the clip,-160,78,0.1609
+CEBS at rest,10,1,reads the clip,-120,78,0.2036
+CEBS at rest,10,1,reads the clip,-80,78,0.6292
+CEBS at rest,10,1,reads the clip,-40,78,0.8255
+CEBS at rest,10,1,reads the clip,0,78,25.64
+CEBS at rest,10,1,reads the clip,40,78,19.31
+CEBS at rest,10,1,reads the clip,80,78,2.011
+CEBS at rest,10,1,reads the clip,120,78,0.3403
+CEBS at rest,10,1,reads the clip,160,78,1.576
+CEBS at rest,10,1,reads the clip,200,78,0.6886
+CEBS at rest,10,1,reads the clip,240,78,0.2997
+CEBS at rest,10,1,reads the clip,280,78,0.4027
+CEBS at rest,10,1,reads the clip,320,78,0.6805
+CEBS at rest,10,1,reads the clip,360,78,0.4482
+CEBS at rest,10,1,reads the clip,400,78,0.2978
+CEBS at rest,10,1,reads the clip,440,78,0.6116
+CEBS at rest,10,1,reads the clip,480,78,0.1696
+CEBS at rest,10,1,reads the clip,520,78,0.05184
+CEBS at rest,10,1,reads the clip,560,78,0.05269
+CEBS at rest,10,2,no clip,-200,78,0.8395
+CEBS at rest,10,2,no clip,-160,78,2.19
+CEBS at rest,10,2,no clip,-120,78,1.576
+CEBS at rest,10,2,no clip,-80,78,2.81
+CEBS at rest,10,2,no clip,-40,78,6.106
+CEBS at rest,10,2,no clip,0,78,59.68
+CEBS at rest,10,2,no clip,40,78,57.09
+CEBS at rest,10,2,no clip,80,78,12.71
+CEBS at rest,10,2,no clip,120,78,7.811
+CEBS at rest,10,2,no clip,160,78,8.609
+CEBS at rest,10,2,no clip,200,78,6.212
+CEBS at rest,10,2,no clip,240,78,2.279
+CEBS at rest,10,2,no clip,280,78,1.781
+CEBS at rest,10,2,no clip,320,78,4.543
+CEBS at rest,10,2,no clip,360,78,11.41
+CEBS at rest,10,2,no clip,400,78,3.683
+CEBS at rest,10,2,no clip,440,78,3.19
+CEBS at rest,10,2,no clip,480,78,1.733
+CEBS at rest,10,2,no clip,520,78,0.4924
+CEBS at rest,10,2,no clip,560,78,0.5747
+CEBS at rest,10,2,fine-tuned,-200,78,0.3232
+CEBS at rest,10,2,fine-tuned,-160,78,0.5336
+CEBS at rest,10,2,fine-tuned,-120,78,0.9313
+CEBS at rest,10,2,fine-tuned,-80,78,1.487
+CEBS at rest,10,2,fine-tuned,-40,78,2.869
+CEBS at rest,10,2,fine-tuned,0,78,15.38
+CEBS at rest,10,2,fine-tuned,40,78,5.701
+CEBS at rest,10,2,fine-tuned,80,78,4.068
+CEBS at rest,10,2,fine-tuned,120,78,1.853
+CEBS at rest,10,2,fine-tuned,160,78,2.333
+CEBS at rest,10,2,fine-tuned,200,78,1.241
+CEBS at rest,10,2,fine-tuned,240,78,0.9577
+CEBS at rest,10,2,fine-tuned,280,78,0.8967
+CEBS at rest,10,2,fine-tuned,320,78,2.708
+CEBS at rest,10,2,fine-tuned,360,78,4.494
+CEBS at rest,10,2,fine-tuned,400,78,2.255
+CEBS at rest,10,2,fine-tuned,440,78,1.282
+CEBS at rest,10,2,fine-tuned,480,78,0.3577
+CEBS at rest,10,2,fine-tuned,520,78,0.21
+CEBS at rest,10,2,fine-tuned,560,78,0.2966
+CEBS at rest,10,2,reads the clip,-200,78,0.0246
+CEBS at rest,10,2,reads the clip,-160,78,0.1299
+CEBS at rest,10,2,reads the clip,-120,78,0.1239
+CEBS at rest,10,2,reads the clip,-80,78,0.4363
+CEBS at rest,10,2,reads the clip,-40,78,0.7439
+CEBS at rest,10,2,reads the clip,0,78,9.013
+CEBS at rest,10,2,reads the clip,40,78,4.082
+CEBS at rest,10,2,reads the clip,80,78,0.7667
+CEBS at rest,10,2,reads the clip,120,78,0.4197
+CEBS at rest,10,2,reads the clip,160,78,1.469
+CEBS at rest,10,2,reads the clip,200,78,1.184
+CEBS at rest,10,2,reads the clip,240,78,0.3132
+CEBS at rest,10,2,reads the clip,280,78,0.1268
+CEBS at rest,10,2,reads the clip,320,78,0.3161
+CEBS at rest,10,2,reads the clip,360,78,0.4477
+CEBS at rest,10,2,reads the clip,400,78,0.1315
+CEBS at rest,10,2,reads the clip,440,78,0.3457
+CEBS at rest,10,2,reads the clip,480,78,0.06726
+CEBS at rest,10,2,reads the clip,520,78,0.02343
+CEBS at rest,10,2,reads the clip,560,78,0.04328
+CEBS at rest,6,0,no clip,-200,79,1.366
+CEBS at rest,6,0,no clip,-160,79,2.464
+CEBS at rest,6,0,no clip,-120,79,7.641
+CEBS at rest,6,0,no clip,-80,79,12.11
+CEBS at rest,6,0,no clip,-40,79,67.8
+CEBS at rest,6,0,no clip,0,79,68.64
+CEBS at rest,6,0,no clip,40,79,66.09
+CEBS at rest,6,0,no clip,80,79,16.98
+CEBS at rest,6,0,no clip,120,79,9.265
+CEBS at rest,6,0,no clip,160,79,5.982
+CEBS at rest,6,0,no clip,200,79,4.477
+CEBS at rest,6,0,no clip,240,79,5.216
+CEBS at rest,6,0,no clip,280,79,7.266
+CEBS at rest,6,0,no clip,320,79,6.61
+CEBS at rest,6,0,no clip,360,79,3.843
+CEBS at rest,6,0,no clip,400,79,4.756
+CEBS at rest,6,0,no clip,440,79,1.649
+CEBS at rest,6,0,no clip,480,79,0.9345
+CEBS at rest,6,0,no clip,520,79,0.8178
+CEBS at rest,6,0,no clip,560,79,0.4705
+CEBS at rest,6,0,fine-tuned,-200,79,6.003
+CEBS at rest,6,0,fine-tuned,-160,79,0.97
+CEBS at rest,6,0,fine-tuned,-120,79,4.772
+CEBS at rest,6,0,fine-tuned,-80,79,4.499
+CEBS at rest,6,0,fine-tuned,-40,79,29.48
+CEBS at rest,6,0,fine-tuned,0,79,44.56
+CEBS at rest,6,0,fine-tuned,40,79,34.82
+CEBS at rest,6,0,fine-tuned,80,79,11.68
+CEBS at rest,6,0,fine-tuned,120,79,5.385
+CEBS at rest,6,0,fine-tuned,160,79,3.136
+CEBS at rest,6,0,fine-tuned,200,79,2.7
+CEBS at rest,6,0,fine-tuned,240,79,1.835
+CEBS at rest,6,0,fine-tuned,280,79,1.417
+CEBS at rest,6,0,fine-tuned,320,79,5.838
+CEBS at rest,6,0,fine-tuned,360,79,2.977
+CEBS at rest,6,0,fine-tuned,400,79,1.852
+CEBS at rest,6,0,fine-tuned,440,79,0.6601
+CEBS at rest,6,0,fine-tuned,480,79,0.6164
+CEBS at rest,6,0,fine-tuned,520,79,0.4209
+CEBS at rest,6,0,fine-tuned,560,79,0.3579
+CEBS at rest,6,0,reads the clip,-200,79,0.1482
+CEBS at rest,6,0,reads the clip,-160,79,0.4193
+CEBS at rest,6,0,reads the clip,-120,79,2.533
+CEBS at rest,6,0,reads the clip,-80,79,5.736
+CEBS at rest,6,0,reads the clip,-40,79,17.45
+CEBS at rest,6,0,reads the clip,0,79,24.66
+CEBS at rest,6,0,reads the clip,40,79,4.818
+CEBS at rest,6,0,reads the clip,80,79,5.661
+CEBS at rest,6,0,reads the clip,120,79,0.896
+CEBS at rest,6,0,reads the clip,160,79,1.215
+CEBS at rest,6,0,reads the clip,200,79,0.6816
+CEBS at rest,6,0,reads the clip,240,79,0.2197
+CEBS at rest,6,0,reads the clip,280,79,0.1812
+CEBS at rest,6,0,reads the clip,320,79,0.5679
+CEBS at rest,6,0,reads the clip,360,79,0.4244
+CEBS at rest,6,0,reads the clip,400,79,0.2477
+CEBS at rest,6,0,reads the clip,440,79,0.07753
+CEBS at rest,6,0,reads the clip,480,79,0.1061
+CEBS at rest,6,0,reads the clip,520,79,0.0501
+CEBS at rest,6,0,reads the clip,560,79,0.04282
+CEBS at rest,6,1,no clip,-200,79,1.325
+CEBS at rest,6,1,no clip,-160,79,2.149
+CEBS at rest,6,1,no clip,-120,79,4.297
+CEBS at rest,6,1,no clip,-80,79,10.05
+CEBS at rest,6,1,no clip,-40,79,110.7
+CEBS at rest,6,1,no clip,0,79,162.7
+CEBS at rest,6,1,no clip,40,79,25.45
+CEBS at rest,6,1,no clip,80,79,21.11
+CEBS at rest,6,1,no clip,120,79,9.576
+CEBS at rest,6,1,no clip,160,79,6.368
+CEBS at rest,6,1,no clip,200,79,3.252
+CEBS at rest,6,1,no clip,240,79,7.53
+CEBS at rest,6,1,no clip,280,79,7.733
+CEBS at rest,6,1,no clip,320,79,16.48
+CEBS at rest,6,1,no clip,360,79,6.522
+CEBS at rest,6,1,no clip,400,79,8.271
+CEBS at rest,6,1,no clip,440,79,2.158
+CEBS at rest,6,1,no clip,480,79,1.043
+CEBS at rest,6,1,no clip,520,79,0.7442
+CEBS at rest,6,1,no clip,560,79,0.602
+CEBS at rest,6,1,fine-tuned,-200,79,2.087
+CEBS at rest,6,1,fine-tuned,-160,79,1.893
+CEBS at rest,6,1,fine-tuned,-120,79,2.855
+CEBS at rest,6,1,fine-tuned,-80,79,3.673
+CEBS at rest,6,1,fine-tuned,-40,79,14.82
+CEBS at rest,6,1,fine-tuned,0,79,45.41
+CEBS at rest,6,1,fine-tuned,40,79,15.03
+CEBS at rest,6,1,fine-tuned,80,79,12.03
+CEBS at rest,6,1,fine-tuned,120,79,6.013
+CEBS at rest,6,1,fine-tuned,160,79,3.828
+CEBS at rest,6,1,fine-tuned,200,79,2.382
+CEBS at rest,6,1,fine-tuned,240,79,3.886
+CEBS at rest,6,1,fine-tuned,280,79,1.482
+CEBS at rest,6,1,fine-tuned,320,79,3.874
+CEBS at rest,6,1,fine-tuned,360,79,2.337
+CEBS at rest,6,1,fine-tuned,400,79,1.773
+CEBS at rest,6,1,fine-tuned,440,79,0.924
+CEBS at rest,6,1,fine-tuned,480,79,0.4591
+CEBS at rest,6,1,fine-tuned,520,79,0.5183
+CEBS at rest,6,1,fine-tuned,560,79,0.5208
+CEBS at rest,6,1,reads the clip,-200,79,0.4154
+CEBS at rest,6,1,reads the clip,-160,79,0.4986
+CEBS at rest,6,1,reads the clip,-120,79,1.569
+CEBS at rest,6,1,reads the clip,-80,79,4.898
+CEBS at rest,6,1,reads the clip,-40,79,13.34
+CEBS at rest,6,1,reads the clip,0,79,18.96
+CEBS at rest,6,1,reads the clip,40,79,6.037
+CEBS at rest,6,1,reads the clip,80,79,3.886
+CEBS at rest,6,1,reads the clip,120,79,2.102
+CEBS at rest,6,1,reads the clip,160,79,0.8685
+CEBS at rest,6,1,reads the clip,200,79,0.7983
+CEBS at rest,6,1,reads the clip,240,79,0.2804
+CEBS at rest,6,1,reads the clip,280,79,0.3009
+CEBS at rest,6,1,reads the clip,320,79,0.5574
+CEBS at rest,6,1,reads the clip,360,79,0.4567
+CEBS at rest,6,1,reads the clip,400,79,0.507
+CEBS at rest,6,1,reads the clip,440,79,0.188
+CEBS at rest,6,1,reads the clip,480,79,0.1023
+CEBS at rest,6,1,reads the clip,520,79,0.07859
+CEBS at rest,6,1,reads the clip,560,79,0.06003
+CEBS at rest,6,2,no clip,-200,79,1.42
+CEBS at rest,6,2,no clip,-160,79,1.384
+CEBS at rest,6,2,no clip,-120,79,3.567
+CEBS at rest,6,2,no clip,-80,79,7.193
+CEBS at rest,6,2,no clip,-40,79,72.06
+CEBS at rest,6,2,no clip,0,79,62.55
+CEBS at rest,6,2,no clip,40,79,27.8
+CEBS at rest,6,2,no clip,80,79,11.43
+CEBS at rest,6,2,no clip,120,79,5.911
+CEBS at rest,6,2,no clip,160,79,6.149
+CEBS at rest,6,2,no clip,200,79,3.42
+CEBS at rest,6,2,no clip,240,79,8.031
+CEBS at rest,6,2,no clip,280,79,10.85
+CEBS at rest,6,2,no clip,320,79,13.34
+CEBS at rest,6,2,no clip,360,79,9.797
+CEBS at rest,6,2,no clip,400,79,13.41
+CEBS at rest,6,2,no clip,440,79,2.118
+CEBS at rest,6,2,no clip,480,79,0.9948
+CEBS at rest,6,2,no clip,520,79,0.6229
+CEBS at rest,6,2,no clip,560,79,0.4308
+CEBS at rest,6,2,fine-tuned,-200,79,1.897
+CEBS at rest,6,2,fine-tuned,-160,79,1.431
+CEBS at rest,6,2,fine-tuned,-120,79,1.603
+CEBS at rest,6,2,fine-tuned,-80,79,2.234
+CEBS at rest,6,2,fine-tuned,-40,79,27.04
+CEBS at rest,6,2,fine-tuned,0,79,28.78
+CEBS at rest,6,2,fine-tuned,40,79,17.4
+CEBS at rest,6,2,fine-tuned,80,79,5.917
+CEBS at rest,6,2,fine-tuned,120,79,2.911
+CEBS at rest,6,2,fine-tuned,160,79,3.455
+CEBS at rest,6,2,fine-tuned,200,79,1.956
+CEBS at rest,6,2,fine-tuned,240,79,1.494
+CEBS at rest,6,2,fine-tuned,280,79,1.178
+CEBS at rest,6,2,fine-tuned,320,79,4.995
+CEBS at rest,6,2,fine-tuned,360,79,2.151
+CEBS at rest,6,2,fine-tuned,400,79,1.847
+CEBS at rest,6,2,fine-tuned,440,79,0.5994
+CEBS at rest,6,2,fine-tuned,480,79,0.678
+CEBS at rest,6,2,fine-tuned,520,79,0.4915
+CEBS at rest,6,2,fine-tuned,560,79,0.4613
+CEBS at rest,6,2,reads the clip,-200,79,0.2492
+CEBS at rest,6,2,reads the clip,-160,79,0.2619
+CEBS at rest,6,2,reads the clip,-120,79,1.774
+CEBS at rest,6,2,reads the clip,-80,79,6.635
+CEBS at rest,6,2,reads the clip,-40,79,20.26
+CEBS at rest,6,2,reads the clip,0,79,30.65
+CEBS at rest,6,2,reads the clip,40,79,5.935
+CEBS at rest,6,2,reads the clip,80,79,4.324
+CEBS at rest,6,2,reads the clip,120,79,1.613
+CEBS at rest,6,2,reads the clip,160,79,1.535
+CEBS at rest,6,2,reads the clip,200,79,0.5698
+CEBS at rest,6,2,reads the clip,240,79,0.3036
+CEBS at rest,6,2,reads the clip,280,79,0.2713
+CEBS at rest,6,2,reads the clip,320,79,0.5271
+CEBS at rest,6,2,reads the clip,360,79,0.6246
+CEBS at rest,6,2,reads the clip,400,79,0.3647
+CEBS at rest,6,2,reads the clip,440,79,0.08871
+CEBS at rest,6,2,reads the clip,480,79,0.09004
+CEBS at rest,6,2,reads the clip,520,79,0.05772
+CEBS at rest,6,2,reads the clip,560,79,0.03978
+CEBS at rest,12,0,no clip,-200,106,0.723
+CEBS at rest,12,0,no clip,-160,106,0.3171
+CEBS at rest,12,0,no clip,-120,106,1.062
+CEBS at rest,12,0,no clip,-80,106,4.559
+CEBS at rest,12,0,no clip,-40,106,15.64
+CEBS at rest,12,0,no clip,0,106,54.65
+CEBS at rest,12,0,no clip,40,106,13.27
+CEBS at rest,12,0,no clip,80,106,13.76
+CEBS at rest,12,0,no clip,120,106,1.47
+CEBS at rest,12,0,no clip,160,106,0.9996
+CEBS at rest,12,0,no clip,200,106,0.9859
+CEBS at rest,12,0,no clip,240,106,0.9649
+CEBS at rest,12,0,no clip,280,106,3.57
+CEBS at rest,12,0,no clip,320,106,7.887
+CEBS at rest,12,0,no clip,360,106,3.619
+CEBS at rest,12,0,no clip,400,106,2.703
+CEBS at rest,12,0,no clip,440,106,0.3241
+CEBS at rest,12,0,no clip,480,106,0.2414
+CEBS at rest,12,0,no clip,520,106,0.1936
+CEBS at rest,12,0,no clip,560,106,0.1595
+CEBS at rest,12,0,fine-tuned,-200,106,0.06889
+CEBS at rest,12,0,fine-tuned,-160,106,0.1073
+CEBS at rest,12,0,fine-tuned,-120,106,0.4634
+CEBS at rest,12,0,fine-tuned,-80,106,0.904
+CEBS at rest,12,0,fine-tuned,-40,106,5.43
+CEBS at rest,12,0,fine-tuned,0,106,8.92
+CEBS at rest,12,0,fine-tuned,40,106,8.596
+CEBS at rest,12,0,fine-tuned,80,106,8.764
+CEBS at rest,12,0,fine-tuned,120,106,0.5171
+CEBS at rest,12,0,fine-tuned,160,106,0.5639
+CEBS at rest,12,0,fine-tuned,200,106,0.4035
+CEBS at rest,12,0,fine-tuned,240,106,0.3004
+CEBS at rest,12,0,fine-tuned,280,106,2.99
+CEBS at rest,12,0,fine-tuned,320,106,4.426
+CEBS at rest,12,0,fine-tuned,360,106,0.9542
+CEBS at rest,12,0,fine-tuned,400,106,0.5512
+CEBS at rest,12,0,fine-tuned,440,106,0.2071
+CEBS at rest,12,0,fine-tuned,480,106,0.1651
+CEBS at rest,12,0,fine-tuned,520,106,0.106
+CEBS at rest,12,0,fine-tuned,560,106,0.0763
+CEBS at rest,12,0,reads the clip,-200,106,0.05096
+CEBS at rest,12,0,reads the clip,-160,106,0.04554
+CEBS at rest,12,0,reads the clip,-120,106,0.08561
+CEBS at rest,12,0,reads the clip,-80,106,0.6192
+CEBS at rest,12,0,reads the clip,-40,106,1.315
+CEBS at rest,12,0,reads the clip,0,106,2.898
+CEBS at rest,12,0,reads the clip,40,106,3.001
+CEBS at rest,12,0,reads the clip,80,106,2.647
+CEBS at rest,12,0,reads the clip,120,106,0.6279
+CEBS at rest,12,0,reads the clip,160,106,0.4369
+CEBS at rest,12,0,reads the clip,200,106,0.5613
+CEBS at rest,12,0,reads the clip,240,106,0.6778
+CEBS at rest,12,0,reads the clip,280,106,0.6149
+CEBS at rest,12,0,reads the clip,320,106,0.9957
+CEBS at rest,12,0,reads the clip,360,106,1.027
+CEBS at rest,12,0,reads the clip,400,106,0.2851
+CEBS at rest,12,0,reads the clip,440,106,0.0807
+CEBS at rest,12,0,reads the clip,480,106,0.08363
+CEBS at rest,12,0,reads the clip,520,106,0.0685
+CEBS at rest,12,0,reads the clip,560,106,0.05904
+CEBS at rest,12,1,no clip,-200,106,0.8899
+CEBS at rest,12,1,no clip,-160,106,0.9105
+CEBS at rest,12,1,no clip,-120,106,1.339
+CEBS at rest,12,1,no clip,-80,106,7.024
+CEBS at rest,12,1,no clip,-40,106,19.58
+CEBS at rest,12,1,no clip,0,106,99.51
+CEBS at rest,12,1,no clip,40,106,19.93
+CEBS at rest,12,1,no clip,80,106,20.24
+CEBS at rest,12,1,no clip,120,106,4.333
+CEBS at rest,12,1,no clip,160,106,10.65
+CEBS at rest,12,1,no clip,200,106,1.477
+CEBS at rest,12,1,no clip,240,106,4.714
+CEBS at rest,12,1,no clip,280,106,4.795
+CEBS at rest,12,1,no clip,320,106,7.436
+CEBS at rest,12,1,no clip,360,106,3.698
+CEBS at rest,12,1,no clip,400,106,1.516
+CEBS at rest,12,1,no clip,440,106,0.7433
+CEBS at rest,12,1,no clip,480,106,2.194
+CEBS at rest,12,1,no clip,520,106,1.052
+CEBS at rest,12,1,no clip,560,106,0.2462
+CEBS at rest,12,1,fine-tuned,-200,106,0.4656
+CEBS at rest,12,1,fine-tuned,-160,106,0.5096
+CEBS at rest,12,1,fine-tuned,-120,106,0.4701
+CEBS at rest,12,1,fine-tuned,-80,106,0.983
+CEBS at rest,12,1,fine-tuned,-40,106,4.891
+CEBS at rest,12,1,fine-tuned,0,106,23.01
+CEBS at rest,12,1,fine-tuned,40,106,7.531
+CEBS at rest,12,1,fine-tuned,80,106,3.79
+CEBS at rest,12,1,fine-tuned,120,106,0.6288
+CEBS at rest,12,1,fine-tuned,160,106,0.5873
+CEBS at rest,12,1,fine-tuned,200,106,0.584
+CEBS at rest,12,1,fine-tuned,240,106,0.9173
+CEBS at rest,12,1,fine-tuned,280,106,3.215
+CEBS at rest,12,1,fine-tuned,320,106,2.37
+CEBS at rest,12,1,fine-tuned,360,106,1.103
+CEBS at rest,12,1,fine-tuned,400,106,0.4264
+CEBS at rest,12,1,fine-tuned,440,106,0.1956
+CEBS at rest,12,1,fine-tuned,480,106,0.2037
+CEBS at rest,12,1,fine-tuned,520,106,0.2882
+CEBS at rest,12,1,fine-tuned,560,106,0.06945
+CEBS at rest,12,1,reads the clip,-200,106,0.05298
+CEBS at rest,12,1,reads the clip,-160,106,0.02801
+CEBS at rest,12,1,reads the clip,-120,106,0.1257
+CEBS at rest,12,1,reads the clip,-80,106,0.6136
+CEBS at rest,12,1,reads the clip,-40,106,2.634
+CEBS at rest,12,1,reads the clip,0,106,3.102
+CEBS at rest,12,1,reads the clip,40,106,3.565
+CEBS at rest,12,1,reads the clip,80,106,2.192
+CEBS at rest,12,1,reads the clip,120,106,1.078
+CEBS at rest,12,1,reads the clip,160,106,0.7102
+CEBS at rest,12,1,reads the clip,200,106,0.1576
+CEBS at rest,12,1,reads the clip,240,106,0.1512
+CEBS at rest,12,1,reads the clip,280,106,1.455
+CEBS at rest,12,1,reads the clip,320,106,2.244
+CEBS at rest,12,1,reads the clip,360,106,0.5848
+CEBS at rest,12,1,reads the clip,400,106,0.1627
+CEBS at rest,12,1,reads the clip,440,106,0.03043
+CEBS at rest,12,1,reads the clip,480,106,0.0565
+CEBS at rest,12,1,reads the clip,520,106,0.03741
+CEBS at rest,12,1,reads the clip,560,106,0.03712
+CEBS at rest,12,2,no clip,-200,106,0.2432
+CEBS at rest,12,2,no clip,-160,106,0.3204
+CEBS at rest,12,2,no clip,-120,106,1.042
+CEBS at rest,12,2,no clip,-80,106,10.72
+CEBS at rest,12,2,no clip,-40,106,11.8
+CEBS at rest,12,2,no clip,0,106,88.31
+CEBS at rest,12,2,no clip,40,106,19.32
+CEBS at rest,12,2,no clip,80,106,6.887
+CEBS at rest,12,2,no clip,120,106,3.172
+CEBS at rest,12,2,no clip,160,106,4.615
+CEBS at rest,12,2,no clip,200,106,1.566
+CEBS at rest,12,2,no clip,240,106,2.507
+CEBS at rest,12,2,no clip,280,106,4.297
+CEBS at rest,12,2,no clip,320,106,6.287
+CEBS at rest,12,2,no clip,360,106,3.877
+CEBS at rest,12,2,no clip,400,106,1.657
+CEBS at rest,12,2,no clip,440,106,1.054
+CEBS at rest,12,2,no clip,480,106,0.2828
+CEBS at rest,12,2,no clip,520,106,0.1245
+CEBS at rest,12,2,no clip,560,106,0.2766
+CEBS at rest,12,2,fine-tuned,-200,106,0.3564
+CEBS at rest,12,2,fine-tuned,-160,106,0.1694
+CEBS at rest,12,2,fine-tuned,-120,106,0.2214
+CEBS at rest,12,2,fine-tuned,-80,106,0.892
+CEBS at rest,12,2,fine-tuned,-40,106,3.16
+CEBS at rest,12,2,fine-tuned,0,106,8.443
+CEBS at rest,12,2,fine-tuned,40,106,8.841
+CEBS at rest,12,2,fine-tuned,80,106,4.47
+CEBS at rest,12,2,fine-tuned,120,106,1.106
+CEBS at rest,12,2,fine-tuned,160,106,0.9269
+CEBS at rest,12,2,fine-tuned,200,106,1.247
+CEBS at rest,12,2,fine-tuned,240,106,0.6257
+CEBS at rest,12,2,fine-tuned,280,106,4.056
+CEBS at rest,12,2,fine-tuned,320,106,5.964
+CEBS at rest,12,2,fine-tuned,360,106,1.625
+CEBS at rest,12,2,fine-tuned,400,106,1.305
+CEBS at rest,12,2,fine-tuned,440,106,0.1319
+CEBS at rest,12,2,fine-tuned,480,106,0.1859
+CEBS at rest,12,2,fine-tuned,520,106,0.09436
+CEBS at rest,12,2,fine-tuned,560,106,0.1133
+CEBS at rest,12,2,reads the clip,-200,106,0.05639
+CEBS at rest,12,2,reads the clip,-160,106,0.02128
+CEBS at rest,12,2,reads the clip,-120,106,0.0407
+CEBS at rest,12,2,reads the clip,-80,106,0.1993
+CEBS at rest,12,2,reads the clip,-40,106,1.225
+CEBS at rest,12,2,reads the clip,0,106,8.707
+CEBS at rest,12,2,reads the clip,40,106,3.305
+CEBS at rest,12,2,reads the clip,80,106,3.911
+CEBS at rest,12,2,reads the clip,120,106,0.994
+CEBS at rest,12,2,reads the clip,160,106,0.5594
+CEBS at rest,12,2,reads the clip,200,106,0.2019
+CEBS at rest,12,2,reads the clip,240,106,0.2443
+CEBS at rest,12,2,reads the clip,280,106,1.569
+CEBS at rest,12,2,reads the clip,320,106,2.202
+CEBS at rest,12,2,reads the clip,360,106,2.505
+CEBS at rest,12,2,reads the clip,400,106,0.1598
+CEBS at rest,12,2,reads the clip,440,106,0.2127
+CEBS at rest,12,2,reads the clip,480,106,0.2482
+CEBS at rest,12,2,reads the clip,520,106,0.08089
+CEBS at rest,12,2,reads the clip,560,106,0.03661
+CEBS at rest,14,0,no clip,-200,89,1.588
+CEBS at rest,14,0,no clip,-160,89,2.312
+CEBS at rest,14,0,no clip,-120,89,8.036
+CEBS at rest,14,0,no clip,-80,89,13.25
+CEBS at rest,14,0,no clip,-40,89,14.11
+CEBS at rest,14,0,no clip,0,89,39.49
+CEBS at rest,14,0,no clip,40,89,58.58
+CEBS at rest,14,0,no clip,80,89,16.74
+CEBS at rest,14,0,no clip,120,89,12.81
+CEBS at rest,14,0,no clip,160,89,6.945
+CEBS at rest,14,0,no clip,200,89,5.073
+CEBS at rest,14,0,no clip,240,89,2.16
+CEBS at rest,14,0,no clip,280,89,2.007
+CEBS at rest,14,0,no clip,320,89,12.72
+CEBS at rest,14,0,no clip,360,89,14.26
+CEBS at rest,14,0,no clip,400,89,3.928
+CEBS at rest,14,0,no clip,440,89,4.083
+CEBS at rest,14,0,no clip,480,89,3.183
+CEBS at rest,14,0,no clip,520,89,0.9569
+CEBS at rest,14,0,no clip,560,89,1.054
+CEBS at rest,14,0,fine-tuned,-200,89,1.606
+CEBS at rest,14,0,fine-tuned,-160,89,2.136
+CEBS at rest,14,0,fine-tuned,-120,89,2.496
+CEBS at rest,14,0,fine-tuned,-80,89,9.429
+CEBS at rest,14,0,fine-tuned,-40,89,13.5
+CEBS at rest,14,0,fine-tuned,0,89,46.28
+CEBS at rest,14,0,fine-tuned,40,89,63.98
+CEBS at rest,14,0,fine-tuned,80,89,6.936
+CEBS at rest,14,0,fine-tuned,120,89,4.004
+CEBS at rest,14,0,fine-tuned,160,89,4.907
+CEBS at rest,14,0,fine-tuned,200,89,1.257
+CEBS at rest,14,0,fine-tuned,240,89,1.861
+CEBS at rest,14,0,fine-tuned,280,89,1.882
+CEBS at rest,14,0,fine-tuned,320,89,3.925
+CEBS at rest,14,0,fine-tuned,360,89,6.665
+CEBS at rest,14,0,fine-tuned,400,89,2.113
+CEBS at rest,14,0,fine-tuned,440,89,1.829
+CEBS at rest,14,0,fine-tuned,480,89,0.9306
+CEBS at rest,14,0,fine-tuned,520,89,0.4883
+CEBS at rest,14,0,fine-tuned,560,89,0.5625
+CEBS at rest,14,0,reads the clip,-200,89,0.1172
+CEBS at rest,14,0,reads the clip,-160,89,0.4159
+CEBS at rest,14,0,reads the clip,-120,89,0.5413
+CEBS at rest,14,0,reads the clip,-80,89,3.681
+CEBS at rest,14,0,reads the clip,-40,89,10.15
+CEBS at rest,14,0,reads the clip,0,89,13.24
+CEBS at rest,14,0,reads the clip,40,89,10.9
+CEBS at rest,14,0,reads the clip,80,89,3.48
+CEBS at rest,14,0,reads the clip,120,89,5.445
+CEBS at rest,14,0,reads the clip,160,89,2.201
+CEBS at rest,14,0,reads the clip,200,89,0.5317
+CEBS at rest,14,0,reads the clip,240,89,0.5463
+CEBS at rest,14,0,reads the clip,280,89,0.3711
+CEBS at rest,14,0,reads the clip,320,89,3.041
+CEBS at rest,14,0,reads the clip,360,89,4.166
+CEBS at rest,14,0,reads the clip,400,89,0.5168
+CEBS at rest,14,0,reads the clip,440,89,0.8757
+CEBS at rest,14,0,reads the clip,480,89,0.3151
+CEBS at rest,14,0,reads the clip,520,89,0.4142
+CEBS at rest,14,0,reads the clip,560,89,0.4146
+CEBS at rest,14,1,no clip,-200,89,1.277
+CEBS at rest,14,1,no clip,-160,89,1.29
+CEBS at rest,14,1,no clip,-120,89,1.706
+CEBS at rest,14,1,no clip,-80,89,7.259
+CEBS at rest,14,1,no clip,-40,89,9.764
+CEBS at rest,14,1,no clip,0,89,21.52
+CEBS at rest,14,1,no clip,40,89,28.31
+CEBS at rest,14,1,no clip,80,89,11.63
+CEBS at rest,14,1,no clip,120,89,17.28
+CEBS at rest,14,1,no clip,160,89,4.177
+CEBS at rest,14,1,no clip,200,89,7.076
+CEBS at rest,14,1,no clip,240,89,5.109
+CEBS at rest,14,1,no clip,280,89,7.39
+CEBS at rest,14,1,no clip,320,89,31.9
+CEBS at rest,14,1,no clip,360,89,13.09
+CEBS at rest,14,1,no clip,400,89,3.624
+CEBS at rest,14,1,no clip,440,89,3.553
+CEBS at rest,14,1,no clip,480,89,1.629
+CEBS at rest,14,1,no clip,520,89,0.6511
+CEBS at rest,14,1,no clip,560,89,1.021
+CEBS at rest,14,1,fine-tuned,-200,89,1.797
+CEBS at rest,14,1,fine-tuned,-160,89,1.802
+CEBS at rest,14,1,fine-tuned,-120,89,2.052
+CEBS at rest,14,1,fine-tuned,-80,89,4.734
+CEBS at rest,14,1,fine-tuned,-40,89,5.722
+CEBS at rest,14,1,fine-tuned,0,89,22.11
+CEBS at rest,14,1,fine-tuned,40,89,22.93
+CEBS at rest,14,1,fine-tuned,80,89,9.333
+CEBS at rest,14,1,fine-tuned,120,89,4.896
+CEBS at rest,14,1,fine-tuned,160,89,2.44
+CEBS at rest,14,1,fine-tuned,200,89,1.873
+CEBS at rest,14,1,fine-tuned,240,89,1.802
+CEBS at rest,14,1,fine-tuned,280,89,2.079
+CEBS at rest,14,1,fine-tuned,320,89,7.37
+CEBS at rest,14,1,fine-tuned,360,89,9.25
+CEBS at rest,14,1,fine-tuned,400,89,1.515
+CEBS at rest,14,1,fine-tuned,440,89,1.55
+CEBS at rest,14,1,fine-tuned,480,89,1.248
+CEBS at rest,14,1,fine-tuned,520,89,0.6256
+CEBS at rest,14,1,fine-tuned,560,89,0.7827
+CEBS at rest,14,1,reads the clip,-200,89,0.09598
+CEBS at rest,14,1,reads the clip,-160,89,0.2087
+CEBS at rest,14,1,reads the clip,-120,89,0.5263
+CEBS at rest,14,1,reads the clip,-80,89,3.276
+CEBS at rest,14,1,reads the clip,-40,89,6.862
+CEBS at rest,14,1,reads the clip,0,89,10.28
+CEBS at rest,14,1,reads the clip,40,89,12
+CEBS at rest,14,1,reads the clip,80,89,2.95
+CEBS at rest,14,1,reads the clip,120,89,6.543
+CEBS at rest,14,1,reads the clip,160,89,2.122
+CEBS at rest,14,1,reads the clip,200,89,0.6966
+CEBS at rest,14,1,reads the clip,240,89,0.4799
+CEBS at rest,14,1,reads the clip,280,89,0.6523
+CEBS at rest,14,1,reads the clip,320,89,1.388
+CEBS at rest,14,1,reads the clip,360,89,3.63
+CEBS at rest,14,1,reads the clip,400,89,0.3824
+CEBS at rest,14,1,reads the clip,440,89,0.732
+CEBS at rest,14,1,reads the clip,480,89,0.2176
+CEBS at rest,14,1,reads the clip,520,89,0.5333
+CEBS at rest,14,1,reads the clip,560,89,0.3497
+CEBS at rest,14,2,no clip,-200,89,1.5
+CEBS at rest,14,2,no clip,-160,89,0.9644
+CEBS at rest,14,2,no clip,-120,89,4.423
+CEBS at rest,14,2,no clip,-80,89,17.2
+CEBS at rest,14,2,no clip,-40,89,26.29
+CEBS at rest,14,2,no clip,0,89,35.96
+CEBS at rest,14,2,no clip,40,89,64.72
+CEBS at rest,14,2,no clip,80,89,26.63
+CEBS at rest,14,2,no clip,120,89,9.002
+CEBS at rest,14,2,no clip,160,89,6.058
+CEBS at rest,14,2,no clip,200,89,5.914
+CEBS at rest,14,2,no clip,240,89,1.925
+CEBS at rest,14,2,no clip,280,89,3.379
+CEBS at rest,14,2,no clip,320,89,11.97
+CEBS at rest,14,2,no clip,360,89,20.93
+CEBS at rest,14,2,no clip,400,89,6.4
+CEBS at rest,14,2,no clip,440,89,3.757
+CEBS at rest,14,2,no clip,480,89,4.996
+CEBS at rest,14,2,no clip,520,89,1.843
+CEBS at rest,14,2,no clip,560,89,1.137
+CEBS at rest,14,2,fine-tuned,-200,89,0.9602
+CEBS at rest,14,2,fine-tuned,-160,89,0.623
+CEBS at rest,14,2,fine-tuned,-120,89,2.481
+CEBS at rest,14,2,fine-tuned,-80,89,7.298
+CEBS at rest,14,2,fine-tuned,-40,89,15.3
+CEBS at rest,14,2,fine-tuned,0,89,43.65
+CEBS at rest,14,2,fine-tuned,40,89,29.37
+CEBS at rest,14,2,fine-tuned,80,89,7.77
+CEBS at rest,14,2,fine-tuned,120,89,13.76
+CEBS at rest,14,2,fine-tuned,160,89,3.094
+CEBS at rest,14,2,fine-tuned,200,89,4.009
+CEBS at rest,14,2,fine-tuned,240,89,3.402
+CEBS at rest,14,2,fine-tuned,280,89,3.711
+CEBS at rest,14,2,fine-tuned,320,89,6.484
+CEBS at rest,14,2,fine-tuned,360,89,6.668
+CEBS at rest,14,2,fine-tuned,400,89,1.923
+CEBS at rest,14,2,fine-tuned,440,89,2.632
+CEBS at rest,14,2,fine-tuned,480,89,1.042
+CEBS at rest,14,2,fine-tuned,520,89,0.6068
+CEBS at rest,14,2,fine-tuned,560,89,0.8615
+CEBS at rest,14,2,reads the clip,-200,89,0.1258
+CEBS at rest,14,2,reads the clip,-160,89,0.1787
+CEBS at rest,14,2,reads the clip,-120,89,0.2018
+CEBS at rest,14,2,reads the clip,-80,89,2.943
+CEBS at rest,14,2,reads the clip,-40,89,5.746
+CEBS at rest,14,2,reads the clip,0,89,15.53
+CEBS at rest,14,2,reads the clip,40,89,12.1
+CEBS at rest,14,2,reads the clip,80,89,4.398
+CEBS at rest,14,2,reads the clip,120,89,5.411
+CEBS at rest,14,2,reads the clip,160,89,1.18
+CEBS at rest,14,2,reads the clip,200,89,1.546
+CEBS at rest,14,2,reads the clip,240,89,1.34
+CEBS at rest,14,2,reads the clip,280,89,0.605
+CEBS at rest,14,2,reads the clip,320,89,1.411
+CEBS at rest,14,2,reads the clip,360,89,6.203
+CEBS at rest,14,2,reads the clip,400,89,0.4112
+CEBS at rest,14,2,reads the clip,440,89,0.8847
+CEBS at rest,14,2,reads the clip,480,89,0.5467
+CEBS at rest,14,2,reads the clip,520,89,0.3676
+CEBS at rest,14,2,reads the clip,560,89,0.4224
+CEBS at rest,15,0,no clip,-200,86,0.2623
+CEBS at rest,15,0,no clip,-160,86,0.2283
+CEBS at rest,15,0,no clip,-120,86,0.4185
+CEBS at rest,15,0,no clip,-80,86,2.419
+CEBS at rest,15,0,no clip,-40,86,13.35
+CEBS at rest,15,0,no clip,0,86,96.79
+CEBS at rest,15,0,no clip,40,86,51.7
+CEBS at rest,15,0,no clip,80,86,17.69
+CEBS at rest,15,0,no clip,120,86,7.226
+CEBS at rest,15,0,no clip,160,86,2.264
+CEBS at rest,15,0,no clip,200,86,1.504
+CEBS at rest,15,0,no clip,240,86,1.428
+CEBS at rest,15,0,no clip,280,86,3.003
+CEBS at rest,15,0,no clip,320,86,6.412
+CEBS at rest,15,0,no clip,360,86,13.98
+CEBS at rest,15,0,no clip,400,86,3.352
+CEBS at rest,15,0,no clip,440,86,0.8504
+CEBS at rest,15,0,no clip,480,86,0.4248
+CEBS at rest,15,0,no clip,520,86,0.3642
+CEBS at rest,15,0,no clip,560,86,0.1716
+CEBS at rest,15,0,fine-tuned,-200,86,0.1689
+CEBS at rest,15,0,fine-tuned,-160,86,0.1958
+CEBS at rest,15,0,fine-tuned,-120,86,0.2841
+CEBS at rest,15,0,fine-tuned,-80,86,0.6461
+CEBS at rest,15,0,fine-tuned,-40,86,3.914
+CEBS at rest,15,0,fine-tuned,0,86,4.679
+CEBS at rest,15,0,fine-tuned,40,86,4.279
+CEBS at rest,15,0,fine-tuned,80,86,3.264
+CEBS at rest,15,0,fine-tuned,120,86,2.098
+CEBS at rest,15,0,fine-tuned,160,86,0.7578
+CEBS at rest,15,0,fine-tuned,200,86,2.475
+CEBS at rest,15,0,fine-tuned,240,86,1.477
+CEBS at rest,15,0,fine-tuned,280,86,1.339
+CEBS at rest,15,0,fine-tuned,320,86,4.152
+CEBS at rest,15,0,fine-tuned,360,86,4.409
+CEBS at rest,15,0,fine-tuned,400,86,0.9124
+CEBS at rest,15,0,fine-tuned,440,86,0.4459
+CEBS at rest,15,0,fine-tuned,480,86,0.2592
+CEBS at rest,15,0,fine-tuned,520,86,0.2737
+CEBS at rest,15,0,fine-tuned,560,86,0.2436
+CEBS at rest,15,0,reads the clip,-200,86,0.0186
+CEBS at rest,15,0,reads the clip,-160,86,0.02839
+CEBS at rest,15,0,reads the clip,-120,86,0.1602
+CEBS at rest,15,0,reads the clip,-80,86,0.5411
+CEBS at rest,15,0,reads the clip,-40,86,1.056
+CEBS at rest,15,0,reads the clip,0,86,3.661
+CEBS at rest,15,0,reads the clip,40,86,4.145
+CEBS at rest,15,0,reads the clip,80,86,2.29
+CEBS at rest,15,0,reads the clip,120,86,0.6998
+CEBS at rest,15,0,reads the clip,160,86,0.1478
+CEBS at rest,15,0,reads the clip,200,86,0.4277
+CEBS at rest,15,0,reads the clip,240,86,0.127
+CEBS at rest,15,0,reads the clip,280,86,0.09373
+CEBS at rest,15,0,reads the clip,320,86,0.5747
+CEBS at rest,15,0,reads the clip,360,86,1.865
+CEBS at rest,15,0,reads the clip,400,86,0.3115
+CEBS at rest,15,0,reads the clip,440,86,0.04046
+CEBS at rest,15,0,reads the clip,480,86,0.02306
+CEBS at rest,15,0,reads the clip,520,86,0.07742
+CEBS at rest,15,0,reads the clip,560,86,0.01874
+CEBS at rest,15,1,no clip,-200,86,0.2268
+CEBS at rest,15,1,no clip,-160,86,0.2278
+CEBS at rest,15,1,no clip,-120,86,0.6229
+CEBS at rest,15,1,no clip,-80,86,1.653
+CEBS at rest,15,1,no clip,-40,86,6.672
+CEBS at rest,15,1,no clip,0,86,92.78
+CEBS at rest,15,1,no clip,40,86,43.8
+CEBS at rest,15,1,no clip,80,86,19.71
+CEBS at rest,15,1,no clip,120,86,3.165
+CEBS at rest,15,1,no clip,160,86,2.352
+CEBS at rest,15,1,no clip,200,86,1.86
+CEBS at rest,15,1,no clip,240,86,2.476
+CEBS at rest,15,1,no clip,280,86,3.062
+CEBS at rest,15,1,no clip,320,86,10.96
+CEBS at rest,15,1,no clip,360,86,15.29
+CEBS at rest,15,1,no clip,400,86,2.312
+CEBS at rest,15,1,no clip,440,86,0.5832
+CEBS at rest,15,1,no clip,480,86,0.7398
+CEBS at rest,15,1,no clip,520,86,0.8011
+CEBS at rest,15,1,no clip,560,86,0.1805
+CEBS at rest,15,1,fine-tuned,-200,86,0.1754
+CEBS at rest,15,1,fine-tuned,-160,86,0.1892
+CEBS at rest,15,1,fine-tuned,-120,86,0.2311
+CEBS at rest,15,1,fine-tuned,-80,86,1.302
+CEBS at rest,15,1,fine-tuned,-40,86,5.223
+CEBS at rest,15,1,fine-tuned,0,86,5.38
+CEBS at rest,15,1,fine-tuned,40,86,6.305
+CEBS at rest,15,1,fine-tuned,80,86,4.234
+CEBS at rest,15,1,fine-tuned,120,86,2.308
+CEBS at rest,15,1,fine-tuned,160,86,2.86
+CEBS at rest,15,1,fine-tuned,200,86,1.625
+CEBS at rest,15,1,fine-tuned,240,86,1.135
+CEBS at rest,15,1,fine-tuned,280,86,2.066
+CEBS at rest,15,1,fine-tuned,320,86,4.409
+CEBS at rest,15,1,fine-tuned,360,86,2.776
+CEBS at rest,15,1,fine-tuned,400,86,1.038
+CEBS at rest,15,1,fine-tuned,440,86,0.2728
+CEBS at rest,15,1,fine-tuned,480,86,0.3676
+CEBS at rest,15,1,fine-tuned,520,86,0.4721
+CEBS at rest,15,1,fine-tuned,560,86,0.118
+CEBS at rest,15,1,reads the clip,-200,86,0.0321
+CEBS at rest,15,1,reads the clip,-160,86,0.03275
+CEBS at rest,15,1,reads the clip,-120,86,0.09448
+CEBS at rest,15,1,reads the clip,-80,86,0.8742
+CEBS at rest,15,1,reads the clip,-40,86,1.767
+CEBS at rest,15,1,reads the clip,0,86,5.156
+CEBS at rest,15,1,reads the clip,40,86,6.351
+CEBS at rest,15,1,reads the clip,80,86,0.9386
+CEBS at rest,15,1,reads the clip,120,86,0.7869
+CEBS at rest,15,1,reads the clip,160,86,0.2896
+CEBS at rest,15,1,reads the clip,200,86,0.3075
+CEBS at rest,15,1,reads the clip,240,86,0.07346
+CEBS at rest,15,1,reads the clip,280,86,0.1968
+CEBS at rest,15,1,reads the clip,320,86,0.6159
+CEBS at rest,15,1,reads the clip,360,86,2.879
+CEBS at rest,15,1,reads the clip,400,86,0.5309
+CEBS at rest,15,1,reads the clip,440,86,0.1094
+CEBS at rest,15,1,reads the clip,480,86,0.1614
+CEBS at rest,15,1,reads the clip,520,86,0.1062
+CEBS at rest,15,1,reads the clip,560,86,0.02292
+CEBS at rest,15,2,no clip,-200,86,0.0838
+CEBS at rest,15,2,no clip,-160,86,0.1277
+CEBS at rest,15,2,no clip,-120,86,0.65
+CEBS at rest,15,2,no clip,-80,86,1.619
+CEBS at rest,15,2,no clip,-40,86,14.95
+CEBS at rest,15,2,no clip,0,86,102.1
+CEBS at rest,15,2,no clip,40,86,46.23
+CEBS at rest,15,2,no clip,80,86,25.99
+CEBS at rest,15,2,no clip,120,86,13.71
+CEBS at rest,15,2,no clip,160,86,1.671
+CEBS at rest,15,2,no clip,200,86,2.751
+CEBS at rest,15,2,no clip,240,86,2.607
+CEBS at rest,15,2,no clip,280,86,4.032
+CEBS at rest,15,2,no clip,320,86,9.174
+CEBS at rest,15,2,no clip,360,86,11.24
+CEBS at rest,15,2,no clip,400,86,2.784
+CEBS at rest,15,2,no clip,440,86,0.5979
+CEBS at rest,15,2,no clip,480,86,0.3409
+CEBS at rest,15,2,no clip,520,86,0.2794
+CEBS at rest,15,2,no clip,560,86,0.1524
+CEBS at rest,15,2,fine-tuned,-200,86,0.1694
+CEBS at rest,15,2,fine-tuned,-160,86,0.1283
+CEBS at rest,15,2,fine-tuned,-120,86,0.1847
+CEBS at rest,15,2,fine-tuned,-80,86,0.822
+CEBS at rest,15,2,fine-tuned,-40,86,3.899
+CEBS at rest,15,2,fine-tuned,0,86,7.033
+CEBS at rest,15,2,fine-tuned,40,86,5.098
+CEBS at rest,15,2,fine-tuned,80,86,2.183
+CEBS at rest,15,2,fine-tuned,120,86,1.146
+CEBS at rest,15,2,fine-tuned,160,86,0.6421
+CEBS at rest,15,2,fine-tuned,200,86,0.9708
+CEBS at rest,15,2,fine-tuned,240,86,0.8723
+CEBS at rest,15,2,fine-tuned,280,86,1.272
+CEBS at rest,15,2,fine-tuned,320,86,1.904
+CEBS at rest,15,2,fine-tuned,360,86,2.974
+CEBS at rest,15,2,fine-tuned,400,86,0.7008
+CEBS at rest,15,2,fine-tuned,440,86,0.1514
+CEBS at rest,15,2,fine-tuned,480,86,0.1571
+CEBS at rest,15,2,fine-tuned,520,86,0.09839
+CEBS at rest,15,2,fine-tuned,560,86,0.1007
+CEBS at rest,15,2,reads the clip,-200,86,0.05016
+CEBS at rest,15,2,reads the clip,-160,86,0.03327
+CEBS at rest,15,2,reads the clip,-120,86,0.05337
+CEBS at rest,15,2,reads the clip,-80,86,0.3984
+CEBS at rest,15,2,reads the clip,-40,86,1.566
+CEBS at rest,15,2,reads the clip,0,86,5.537
+CEBS at rest,15,2,reads the clip,40,86,6.785
+CEBS at rest,15,2,reads the clip,80,86,0.8205
+CEBS at rest,15,2,reads the clip,120,86,0.6417
+CEBS at rest,15,2,reads the clip,160,86,0.1909
+CEBS at rest,15,2,reads the clip,200,86,0.7989
+CEBS at rest,15,2,reads the clip,240,86,0.1796
+CEBS at rest,15,2,reads the clip,280,86,0.1746
+CEBS at rest,15,2,reads the clip,320,86,0.5566
+CEBS at rest,15,2,reads the clip,360,86,2.668
+CEBS at rest,15,2,reads the clip,400,86,1.24
+CEBS at rest,15,2,reads the clip,440,86,0.1113
+CEBS at rest,15,2,reads the clip,480,86,0.192
+CEBS at rest,15,2,reads the clip,520,86,0.1841
+CEBS at rest,15,2,reads the clip,560,86,0.02631
+CEBS at rest,1,0,no clip,-200,83,10.39
+CEBS at rest,1,0,no clip,-160,83,11.59
+CEBS at rest,1,0,no clip,-120,83,31.2
+CEBS at rest,1,0,no clip,-80,83,192.5
+CEBS at rest,1,0,no clip,-40,83,403.6
+CEBS at rest,1,0,no clip,0,83,164.8
+CEBS at rest,1,0,no clip,40,83,167.1
+CEBS at rest,1,0,no clip,80,83,63.94
+CEBS at rest,1,0,no clip,120,83,35.86
+CEBS at rest,1,0,no clip,160,83,73.83
+CEBS at rest,1,0,no clip,200,83,22.55
+CEBS at rest,1,0,no clip,240,83,23.42
+CEBS at rest,1,0,no clip,280,83,23.26
+CEBS at rest,1,0,no clip,320,83,24.43
+CEBS at rest,1,0,no clip,360,83,31.39
+CEBS at rest,1,0,no clip,400,83,22
+CEBS at rest,1,0,no clip,440,83,17.04
+CEBS at rest,1,0,no clip,480,83,6.778
+CEBS at rest,1,0,no clip,520,83,4.455
+CEBS at rest,1,0,no clip,560,83,4.082
+CEBS at rest,1,0,fine-tuned,-200,83,4.673
+CEBS at rest,1,0,fine-tuned,-160,83,6.162
+CEBS at rest,1,0,fine-tuned,-120,83,7.243
+CEBS at rest,1,0,fine-tuned,-80,83,12.79
+CEBS at rest,1,0,fine-tuned,-40,83,38.08
+CEBS at rest,1,0,fine-tuned,0,83,63.43
+CEBS at rest,1,0,fine-tuned,40,83,17.32
+CEBS at rest,1,0,fine-tuned,80,83,30.53
+CEBS at rest,1,0,fine-tuned,120,83,17.99
+CEBS at rest,1,0,fine-tuned,160,83,18.43
+CEBS at rest,1,0,fine-tuned,200,83,8.1
+CEBS at rest,1,0,fine-tuned,240,83,9.577
+CEBS at rest,1,0,fine-tuned,280,83,8.679
+CEBS at rest,1,0,fine-tuned,320,83,14.58
+CEBS at rest,1,0,fine-tuned,360,83,5.709
+CEBS at rest,1,0,fine-tuned,400,83,12.05
+CEBS at rest,1,0,fine-tuned,440,83,7.771
+CEBS at rest,1,0,fine-tuned,480,83,2.447
+CEBS at rest,1,0,fine-tuned,520,83,2.476
+CEBS at rest,1,0,fine-tuned,560,83,2.946
+CEBS at rest,1,0,reads the clip,-200,83,0.2521
+CEBS at rest,1,0,reads the clip,-160,83,0.3691
+CEBS at rest,1,0,reads the clip,-120,83,1.032
+CEBS at rest,1,0,reads the clip,-80,83,9.395
+CEBS at rest,1,0,reads the clip,-40,83,28.68
+CEBS at rest,1,0,reads the clip,0,83,19.68
+CEBS at rest,1,0,reads the clip,40,83,14.59
+CEBS at rest,1,0,reads the clip,80,83,10.21
+CEBS at rest,1,0,reads the clip,120,83,7.658
+CEBS at rest,1,0,reads the clip,160,83,3.935
+CEBS at rest,1,0,reads the clip,200,83,2.118
+CEBS at rest,1,0,reads the clip,240,83,1.047
+CEBS at rest,1,0,reads the clip,280,83,0.5588
+CEBS at rest,1,0,reads the clip,320,83,0.9741
+CEBS at rest,1,0,reads the clip,360,83,1.341
+CEBS at rest,1,0,reads the clip,400,83,2.175
+CEBS at rest,1,0,reads the clip,440,83,1.856
+CEBS at rest,1,0,reads the clip,480,83,0.6295
+CEBS at rest,1,0,reads the clip,520,83,0.7177
+CEBS at rest,1,0,reads the clip,560,83,0.3939
+CEBS at rest,1,1,no clip,-200,83,18.84
+CEBS at rest,1,1,no clip,-160,83,21.98
+CEBS at rest,1,1,no clip,-120,83,31.73
+CEBS at rest,1,1,no clip,-80,83,106.2
+CEBS at rest,1,1,no clip,-40,83,185.5
+CEBS at rest,1,1,no clip,0,83,103.7
+CEBS at rest,1,1,no clip,40,83,103.2
+CEBS at rest,1,1,no clip,80,83,77.76
+CEBS at rest,1,1,no clip,120,83,53.98
+CEBS at rest,1,1,no clip,160,83,100.6
+CEBS at rest,1,1,no clip,200,83,43.3
+CEBS at rest,1,1,no clip,240,83,43.91
+CEBS at rest,1,1,no clip,280,83,46.31
+CEBS at rest,1,1,no clip,320,83,37.93
+CEBS at rest,1,1,no clip,360,83,33.41
+CEBS at rest,1,1,no clip,400,83,53.54
+CEBS at rest,1,1,no clip,440,83,39.27
+CEBS at rest,1,1,no clip,480,83,22.05
+CEBS at rest,1,1,no clip,520,83,11.81
+CEBS at rest,1,1,no clip,560,83,10.5
+CEBS at rest,1,1,fine-tuned,-200,83,3.173
+CEBS at rest,1,1,fine-tuned,-160,83,3.737
+CEBS at rest,1,1,fine-tuned,-120,83,8.709
+CEBS at rest,1,1,fine-tuned,-80,83,17.8
+CEBS at rest,1,1,fine-tuned,-40,83,49.65
+CEBS at rest,1,1,fine-tuned,0,83,87.63
+CEBS at rest,1,1,fine-tuned,40,83,33.16
+CEBS at rest,1,1,fine-tuned,80,83,20.78
+CEBS at rest,1,1,fine-tuned,120,83,25.86
+CEBS at rest,1,1,fine-tuned,160,83,16.25
+CEBS at rest,1,1,fine-tuned,200,83,5.852
+CEBS at rest,1,1,fine-tuned,240,83,5.265
+CEBS at rest,1,1,fine-tuned,280,83,7.598
+CEBS at rest,1,1,fine-tuned,320,83,9.073
+CEBS at rest,1,1,fine-tuned,360,83,4.876
+CEBS at rest,1,1,fine-tuned,400,83,7.849
+CEBS at rest,1,1,fine-tuned,440,83,4
+CEBS at rest,1,1,fine-tuned,480,83,2.102
+CEBS at rest,1,1,fine-tuned,520,83,2.515
+CEBS at rest,1,1,fine-tuned,560,83,2.677
+CEBS at rest,1,1,reads the clip,-200,83,0.2921
+CEBS at rest,1,1,reads the clip,-160,83,0.4059
+CEBS at rest,1,1,reads the clip,-120,83,0.9662
+CEBS at rest,1,1,reads the clip,-80,83,11.78
+CEBS at rest,1,1,reads the clip,-40,83,20.8
+CEBS at rest,1,1,reads the clip,0,83,16.64
+CEBS at rest,1,1,reads the clip,40,83,7.452
+CEBS at rest,1,1,reads the clip,80,83,8.358
+CEBS at rest,1,1,reads the clip,120,83,4.039
+CEBS at rest,1,1,reads the clip,160,83,2.74
+CEBS at rest,1,1,reads the clip,200,83,1.238
+CEBS at rest,1,1,reads the clip,240,83,0.3046
+CEBS at rest,1,1,reads the clip,280,83,0.5538
+CEBS at rest,1,1,reads the clip,320,83,0.6222
+CEBS at rest,1,1,reads the clip,360,83,1.116
+CEBS at rest,1,1,reads the clip,400,83,0.5921
+CEBS at rest,1,1,reads the clip,440,83,0.5854
+CEBS at rest,1,1,reads the clip,480,83,0.387
+CEBS at rest,1,1,reads the clip,520,83,0.188
+CEBS at rest,1,1,reads the clip,560,83,0.1372
+CEBS at rest,1,2,no clip,-200,83,4.316
+CEBS at rest,1,2,no clip,-160,83,5.233
+CEBS at rest,1,2,no clip,-120,83,25.44
+CEBS at rest,1,2,no clip,-80,83,93.8
+CEBS at rest,1,2,no clip,-40,83,182.3
+CEBS at rest,1,2,no clip,0,83,67.02
+CEBS at rest,1,2,no clip,40,83,160.5
+CEBS at rest,1,2,no clip,80,83,50.86
+CEBS at rest,1,2,no clip,120,83,22.03
+CEBS at rest,1,2,no clip,160,83,41.21
+CEBS at rest,1,2,no clip,200,83,12.7
+CEBS at rest,1,2,no clip,240,83,4.462
+CEBS at rest,1,2,no clip,280,83,6.327
+CEBS at rest,1,2,no clip,320,83,8.777
+CEBS at rest,1,2,no clip,360,83,12.53
+CEBS at rest,1,2,no clip,400,83,8.456
+CEBS at rest,1,2,no clip,440,83,6.359
+CEBS at rest,1,2,no clip,480,83,2.829
+CEBS at rest,1,2,no clip,520,83,1.528
+CEBS at rest,1,2,no clip,560,83,1.385
+CEBS at rest,1,2,fine-tuned,-200,83,15.58
+CEBS at rest,1,2,fine-tuned,-160,83,7.994
+CEBS at rest,1,2,fine-tuned,-120,83,31.46
+CEBS at rest,1,2,fine-tuned,-80,83,33.14
+CEBS at rest,1,2,fine-tuned,-40,83,76.49
+CEBS at rest,1,2,fine-tuned,0,83,52.69
+CEBS at rest,1,2,fine-tuned,40,83,56.85
+CEBS at rest,1,2,fine-tuned,80,83,27.63
+CEBS at rest,1,2,fine-tuned,120,83,30.97
+CEBS at rest,1,2,fine-tuned,160,83,17.31
+CEBS at rest,1,2,fine-tuned,200,83,10.9
+CEBS at rest,1,2,fine-tuned,240,83,11.52
+CEBS at rest,1,2,fine-tuned,280,83,7.994
+CEBS at rest,1,2,fine-tuned,320,83,14.09
+CEBS at rest,1,2,fine-tuned,360,83,11.83
+CEBS at rest,1,2,fine-tuned,400,83,7.728
+CEBS at rest,1,2,fine-tuned,440,83,5.814
+CEBS at rest,1,2,fine-tuned,480,83,2.805
+CEBS at rest,1,2,fine-tuned,520,83,1.28
+CEBS at rest,1,2,fine-tuned,560,83,1.453
+CEBS at rest,1,2,reads the clip,-200,83,0.4076
+CEBS at rest,1,2,reads the clip,-160,83,0.5303
+CEBS at rest,1,2,reads the clip,-120,83,1.485
+CEBS at rest,1,2,reads the clip,-80,83,12.43
+CEBS at rest,1,2,reads the clip,-40,83,25.87
+CEBS at rest,1,2,reads the clip,0,83,16.2
+CEBS at rest,1,2,reads the clip,40,83,13.85
+CEBS at rest,1,2,reads the clip,80,83,8.621
+CEBS at rest,1,2,reads the clip,120,83,3.764
+CEBS at rest,1,2,reads the clip,160,83,2.885
+CEBS at rest,1,2,reads the clip,200,83,1.431
+CEBS at rest,1,2,reads the clip,240,83,0.5293
+CEBS at rest,1,2,reads the clip,280,83,0.4637
+CEBS at rest,1,2,reads the clip,320,83,0.7851
+CEBS at rest,1,2,reads the clip,360,83,1.372
+CEBS at rest,1,2,reads the clip,400,83,1.161
+CEBS at rest,1,2,reads the clip,440,83,0.8077
+CEBS at rest,1,2,reads the clip,480,83,0.3521
+CEBS at rest,1,2,reads the clip,520,83,0.3724
+CEBS at rest,1,2,reads the clip,560,83,0.197
+CEBS at rest,13,0,no clip,-200,96,0.8346
+CEBS at rest,13,0,no clip,-160,96,0.8232
+CEBS at rest,13,0,no clip,-120,96,1.012
+CEBS at rest,13,0,no clip,-80,96,7.136
+CEBS at rest,13,0,no clip,-40,96,18.89
+CEBS at rest,13,0,no clip,0,96,142.7
+CEBS at rest,13,0,no clip,40,96,87.5
+CEBS at rest,13,0,no clip,80,96,9.675
+CEBS at rest,13,0,no clip,120,96,2.533
+CEBS at rest,13,0,no clip,160,96,7.085
+CEBS at rest,13,0,no clip,200,96,2.81
+CEBS at rest,13,0,no clip,240,96,3.333
+CEBS at rest,13,0,no clip,280,96,1.163
+CEBS at rest,13,0,no clip,320,96,6.405
+CEBS at rest,13,0,no clip,360,96,8.918
+CEBS at rest,13,0,no clip,400,96,2.066
+CEBS at rest,13,0,no clip,440,96,0.4255
+CEBS at rest,13,0,no clip,480,96,0.6894
+CEBS at rest,13,0,no clip,520,96,0.1746
+CEBS at rest,13,0,no clip,560,96,0.1573
+CEBS at rest,13,0,fine-tuned,-200,96,0.8054
+CEBS at rest,13,0,fine-tuned,-160,96,1.339
+CEBS at rest,13,0,fine-tuned,-120,96,1.744
+CEBS at rest,13,0,fine-tuned,-80,96,1.817
+CEBS at rest,13,0,fine-tuned,-40,96,5.93
+CEBS at rest,13,0,fine-tuned,0,96,51.25
+CEBS at rest,13,0,fine-tuned,40,96,32.11
+CEBS at rest,13,0,fine-tuned,80,96,5.378
+CEBS at rest,13,0,fine-tuned,120,96,1.906
+CEBS at rest,13,0,fine-tuned,160,96,1.262
+CEBS at rest,13,0,fine-tuned,200,96,0.5019
+CEBS at rest,13,0,fine-tuned,240,96,0.5677
+CEBS at rest,13,0,fine-tuned,280,96,0.6128
+CEBS at rest,13,0,fine-tuned,320,96,0.6706
+CEBS at rest,13,0,fine-tuned,360,96,1.857
+CEBS at rest,13,0,fine-tuned,400,96,0.5625
+CEBS at rest,13,0,fine-tuned,440,96,0.1757
+CEBS at rest,13,0,fine-tuned,480,96,0.1995
+CEBS at rest,13,0,fine-tuned,520,96,0.1154
+CEBS at rest,13,0,fine-tuned,560,96,0.1165
+CEBS at rest,13,0,reads the clip,-200,96,0.07722
+CEBS at rest,13,0,reads the clip,-160,96,0.05844
+CEBS at rest,13,0,reads the clip,-120,96,0.1718
+CEBS at rest,13,0,reads the clip,-80,96,1.498
+CEBS at rest,13,0,reads the clip,-40,96,2.082
+CEBS at rest,13,0,reads the clip,0,96,6.638
+CEBS at rest,13,0,reads the clip,40,96,5.108
+CEBS at rest,13,0,reads the clip,80,96,1.605
+CEBS at rest,13,0,reads the clip,120,96,0.7796
+CEBS at rest,13,0,reads the clip,160,96,1.643
+CEBS at rest,13,0,reads the clip,200,96,0.3369
+CEBS at rest,13,0,reads the clip,240,96,0.3687
+CEBS at rest,13,0,reads the clip,280,96,0.12
+CEBS at rest,13,0,reads the clip,320,96,0.3116
+CEBS at rest,13,0,reads the clip,360,96,0.6289
+CEBS at rest,13,0,reads the clip,400,96,0.3129
+CEBS at rest,13,0,reads the clip,440,96,0.1808
+CEBS at rest,13,0,reads the clip,480,96,0.2161
+CEBS at rest,13,0,reads the clip,520,96,0.04608
+CEBS at rest,13,0,reads the clip,560,96,0.02129
+CEBS at rest,13,1,no clip,-200,96,2.708
+CEBS at rest,13,1,no clip,-160,96,2.899
+CEBS at rest,13,1,no clip,-120,96,2.617
+CEBS at rest,13,1,no clip,-80,96,10.95
+CEBS at rest,13,1,no clip,-40,96,18.11
+CEBS at rest,13,1,no clip,0,96,162.1
+CEBS at rest,13,1,no clip,40,96,167.6
+CEBS at rest,13,1,no clip,80,96,18.43
+CEBS at rest,13,1,no clip,120,96,12.47
+CEBS at rest,13,1,no clip,160,96,9.377
+CEBS at rest,13,1,no clip,200,96,3.838
+CEBS at rest,13,1,no clip,240,96,3.425
+CEBS at rest,13,1,no clip,280,96,3.008
+CEBS at rest,13,1,no clip,320,96,6.268
+CEBS at rest,13,1,no clip,360,96,19.27
+CEBS at rest,13,1,no clip,400,96,5.377
+CEBS at rest,13,1,no clip,440,96,1.906
+CEBS at rest,13,1,no clip,480,96,1.433
+CEBS at rest,13,1,no clip,520,96,1.427
+CEBS at rest,13,1,no clip,560,96,0.7569
+CEBS at rest,13,1,fine-tuned,-200,96,0.455
+CEBS at rest,13,1,fine-tuned,-160,96,0.3868
+CEBS at rest,13,1,fine-tuned,-120,96,0.955
+CEBS at rest,13,1,fine-tuned,-80,96,2.926
+CEBS at rest,13,1,fine-tuned,-40,96,4.561
+CEBS at rest,13,1,fine-tuned,0,96,39.05
+CEBS at rest,13,1,fine-tuned,40,96,34.22
+CEBS at rest,13,1,fine-tuned,80,96,17.23
+CEBS at rest,13,1,fine-tuned,120,96,1.757
+CEBS at rest,13,1,fine-tuned,160,96,1.797
+CEBS at rest,13,1,fine-tuned,200,96,1.326
+CEBS at rest,13,1,fine-tuned,240,96,2.211
+CEBS at rest,13,1,fine-tuned,280,96,1.916
+CEBS at rest,13,1,fine-tuned,320,96,1.527
+CEBS at rest,13,1,fine-tuned,360,96,7.407
+CEBS at rest,13,1,fine-tuned,400,96,2.931
+CEBS at rest,13,1,fine-tuned,440,96,0.5047
+CEBS at rest,13,1,fine-tuned,480,96,0.4909
+CEBS at rest,13,1,fine-tuned,520,96,0.3574
+CEBS at rest,13,1,fine-tuned,560,96,0.4166
+CEBS at rest,13,1,reads the clip,-200,96,0.1164
+CEBS at rest,13,1,reads the clip,-160,96,0.3629
+CEBS at rest,13,1,reads the clip,-120,96,0.8222
+CEBS at rest,13,1,reads the clip,-80,96,1.579
+CEBS at rest,13,1,reads the clip,-40,96,1.785
+CEBS at rest,13,1,reads the clip,0,96,8.536
+CEBS at rest,13,1,reads the clip,40,96,6.92
+CEBS at rest,13,1,reads the clip,80,96,1.799
+CEBS at rest,13,1,reads the clip,120,96,1.026
+CEBS at rest,13,1,reads the clip,160,96,1.553
+CEBS at rest,13,1,reads the clip,200,96,0.5487
+CEBS at rest,13,1,reads the clip,240,96,0.7401
+CEBS at rest,13,1,reads the clip,280,96,0.1312
+CEBS at rest,13,1,reads the clip,320,96,0.5477
+CEBS at rest,13,1,reads the clip,360,96,0.9056
+CEBS at rest,13,1,reads the clip,400,96,0.5154
+CEBS at rest,13,1,reads the clip,440,96,0.22
+CEBS at rest,13,1,reads the clip,480,96,0.1509
+CEBS at rest,13,1,reads the clip,520,96,0.05075
+CEBS at rest,13,1,reads the clip,560,96,0.02733
+CEBS at rest,13,2,no clip,-200,96,0.7969
+CEBS at rest,13,2,no clip,-160,96,0.7534
+CEBS at rest,13,2,no clip,-120,96,2.78
+CEBS at rest,13,2,no clip,-80,96,8.38
+CEBS at rest,13,2,no clip,-40,96,19.93
+CEBS at rest,13,2,no clip,0,96,243.7
+CEBS at rest,13,2,no clip,40,96,228.6
+CEBS at rest,13,2,no clip,80,96,11.94
+CEBS at rest,13,2,no clip,120,96,3.628
+CEBS at rest,13,2,no clip,160,96,8.85
+CEBS at rest,13,2,no clip,200,96,1.4
+CEBS at rest,13,2,no clip,240,96,1.232
+CEBS at rest,13,2,no clip,280,96,1.816
+CEBS at rest,13,2,no clip,320,96,9.88
+CEBS at rest,13,2,no clip,360,96,6.524
+CEBS at rest,13,2,no clip,400,96,1.83
+CEBS at rest,13,2,no clip,440,96,1.593
+CEBS at rest,13,2,no clip,480,96,0.9363
+CEBS at rest,13,2,no clip,520,96,0.317
+CEBS at rest,13,2,no clip,560,96,0.3527
+CEBS at rest,13,2,fine-tuned,-200,96,0.2093
+CEBS at rest,13,2,fine-tuned,-160,96,0.8884
+CEBS at rest,13,2,fine-tuned,-120,96,2.541
+CEBS at rest,13,2,fine-tuned,-80,96,1.534
+CEBS at rest,13,2,fine-tuned,-40,96,8.956
+CEBS at rest,13,2,fine-tuned,0,96,28.66
+CEBS at rest,13,2,fine-tuned,40,96,7.106
+CEBS at rest,13,2,fine-tuned,80,96,3.365
+CEBS at rest,13,2,fine-tuned,120,96,1.759
+CEBS at rest,13,2,fine-tuned,160,96,1.758
+CEBS at rest,13,2,fine-tuned,200,96,0.9605
+CEBS at rest,13,2,fine-tuned,240,96,2.344
+CEBS at rest,13,2,fine-tuned,280,96,0.4395
+CEBS at rest,13,2,fine-tuned,320,96,1.319
+CEBS at rest,13,2,fine-tuned,360,96,2.757
+CEBS at rest,13,2,fine-tuned,400,96,0.4267
+CEBS at rest,13,2,fine-tuned,440,96,0.2109
+CEBS at rest,13,2,fine-tuned,480,96,0.1946
+CEBS at rest,13,2,fine-tuned,520,96,0.06124
+CEBS at rest,13,2,fine-tuned,560,96,0.09462
+CEBS at rest,13,2,reads the clip,-200,96,0.09522
+CEBS at rest,13,2,reads the clip,-160,96,0.1095
+CEBS at rest,13,2,reads the clip,-120,96,0.3447
+CEBS at rest,13,2,reads the clip,-80,96,1.08
+CEBS at rest,13,2,reads the clip,-40,96,3.43
+CEBS at rest,13,2,reads the clip,0,96,9.548
+CEBS at rest,13,2,reads the clip,40,96,8.118
+CEBS at rest,13,2,reads the clip,80,96,2.031
+CEBS at rest,13,2,reads the clip,120,96,1.544
+CEBS at rest,13,2,reads the clip,160,96,1.122
+CEBS at rest,13,2,reads the clip,200,96,0.5735
+CEBS at rest,13,2,reads the clip,240,96,0.2855
+CEBS at rest,13,2,reads the clip,280,96,0.2015
+CEBS at rest,13,2,reads the clip,320,96,0.356
+CEBS at rest,13,2,reads the clip,360,96,0.8657
+CEBS at rest,13,2,reads the clip,400,96,0.3135
+CEBS at rest,13,2,reads the clip,440,96,0.2294
+CEBS at rest,13,2,reads the clip,480,96,0.2107
+CEBS at rest,13,2,reads the clip,520,96,0.04458
+CEBS at rest,13,2,reads the clip,560,96,0.02312
+CEBS at rest,18,0,no clip,-200,111,7.003
+CEBS at rest,18,0,no clip,-160,111,5.347
+CEBS at rest,18,0,no clip,-120,111,20.46
+CEBS at rest,18,0,no clip,-80,111,22.5
+CEBS at rest,18,0,no clip,-40,111,40.98
+CEBS at rest,18,0,no clip,0,111,99.85
+CEBS at rest,18,0,no clip,40,111,88.54
+CEBS at rest,18,0,no clip,80,111,55.38
+CEBS at rest,18,0,no clip,120,111,13.93
+CEBS at rest,18,0,no clip,160,111,11.95
+CEBS at rest,18,0,no clip,200,111,6.959
+CEBS at rest,18,0,no clip,240,111,6.161
+CEBS at rest,18,0,no clip,280,111,20.81
+CEBS at rest,18,0,no clip,320,111,39.26
+CEBS at rest,18,0,no clip,360,111,18.02
+CEBS at rest,18,0,no clip,400,111,12.95
+CEBS at rest,18,0,no clip,440,111,10.38
+CEBS at rest,18,0,no clip,480,111,6.202
+CEBS at rest,18,0,no clip,520,111,4.875
+CEBS at rest,18,0,no clip,560,111,5.036
+CEBS at rest,18,0,fine-tuned,-200,111,8.194
+CEBS at rest,18,0,fine-tuned,-160,111,6.471
+CEBS at rest,18,0,fine-tuned,-120,111,10.21
+CEBS at rest,18,0,fine-tuned,-80,111,10.48
+CEBS at rest,18,0,fine-tuned,-40,111,19.02
+CEBS at rest,18,0,fine-tuned,0,111,61.42
+CEBS at rest,18,0,fine-tuned,40,111,38.8
+CEBS at rest,18,0,fine-tuned,80,111,17.42
+CEBS at rest,18,0,fine-tuned,120,111,11.02
+CEBS at rest,18,0,fine-tuned,160,111,7.18
+CEBS at rest,18,0,fine-tuned,200,111,6.863
+CEBS at rest,18,0,fine-tuned,240,111,4.089
+CEBS at rest,18,0,fine-tuned,280,111,9.704
+CEBS at rest,18,0,fine-tuned,320,111,24.34
+CEBS at rest,18,0,fine-tuned,360,111,11.05
+CEBS at rest,18,0,fine-tuned,400,111,4.672
+CEBS at rest,18,0,fine-tuned,440,111,4.576
+CEBS at rest,18,0,fine-tuned,480,111,1.933
+CEBS at rest,18,0,fine-tuned,520,111,1.921
+CEBS at rest,18,0,fine-tuned,560,111,2.986
+CEBS at rest,18,0,reads the clip,-200,111,14.04
+CEBS at rest,18,0,reads the clip,-160,111,7.423
+CEBS at rest,18,0,reads the clip,-120,111,33.16
+CEBS at rest,18,0,reads the clip,-80,111,57.65
+CEBS at rest,18,0,reads the clip,-40,111,28.85
+CEBS at rest,18,0,reads the clip,0,111,114.2
+CEBS at rest,18,0,reads the clip,40,111,66.52
+CEBS at rest,18,0,reads the clip,80,111,22.29
+CEBS at rest,18,0,reads the clip,120,111,41.63
+CEBS at rest,18,0,reads the clip,160,111,8.368
+CEBS at rest,18,0,reads the clip,200,111,4.131
+CEBS at rest,18,0,reads the clip,240,111,2.154
+CEBS at rest,18,0,reads the clip,280,111,4.292
+CEBS at rest,18,0,reads the clip,320,111,43.77
+CEBS at rest,18,0,reads the clip,360,111,23.73
+CEBS at rest,18,0,reads the clip,400,111,22.61
+CEBS at rest,18,0,reads the clip,440,111,10.7
+CEBS at rest,18,0,reads the clip,480,111,4.785
+CEBS at rest,18,0,reads the clip,520,111,3.751
+CEBS at rest,18,0,reads the clip,560,111,4.758
+CEBS at rest,18,1,no clip,-200,111,13.05
+CEBS at rest,18,1,no clip,-160,111,15.79
+CEBS at rest,18,1,no clip,-120,111,44.16
+CEBS at rest,18,1,no clip,-80,111,26.93
+CEBS at rest,18,1,no clip,-40,111,47.26
+CEBS at rest,18,1,no clip,0,111,132.7
+CEBS at rest,18,1,no clip,40,111,104.3
+CEBS at rest,18,1,no clip,80,111,47.82
+CEBS at rest,18,1,no clip,120,111,47.2
+CEBS at rest,18,1,no clip,160,111,29.22
+CEBS at rest,18,1,no clip,200,111,13.24
+CEBS at rest,18,1,no clip,240,111,15.47
+CEBS at rest,18,1,no clip,280,111,26.48
+CEBS at rest,18,1,no clip,320,111,69.72
+CEBS at rest,18,1,no clip,360,111,37.57
+CEBS at rest,18,1,no clip,400,111,29.78
+CEBS at rest,18,1,no clip,440,111,22.03
+CEBS at rest,18,1,no clip,480,111,9.096
+CEBS at rest,18,1,no clip,520,111,7.73
+CEBS at rest,18,1,no clip,560,111,9.475
+CEBS at rest,18,1,fine-tuned,-200,111,4.62
+CEBS at rest,18,1,fine-tuned,-160,111,4.592
+CEBS at rest,18,1,fine-tuned,-120,111,7.489
+CEBS at rest,18,1,fine-tuned,-80,111,8.943
+CEBS at rest,18,1,fine-tuned,-40,111,17
+CEBS at rest,18,1,fine-tuned,0,111,38.81
+CEBS at rest,18,1,fine-tuned,40,111,25.31
+CEBS at rest,18,1,fine-tuned,80,111,12.21
+CEBS at rest,18,1,fine-tuned,120,111,12.91
+CEBS at rest,18,1,fine-tuned,160,111,8.496
+CEBS at rest,18,1,fine-tuned,200,111,4.816
+CEBS at rest,18,1,fine-tuned,240,111,2.63
+CEBS at rest,18,1,fine-tuned,280,111,4.631
+CEBS at rest,18,1,fine-tuned,320,111,14.53
+CEBS at rest,18,1,fine-tuned,360,111,7.984
+CEBS at rest,18,1,fine-tuned,400,111,3.463
+CEBS at rest,18,1,fine-tuned,440,111,2.145
+CEBS at rest,18,1,fine-tuned,480,111,2.278
+CEBS at rest,18,1,fine-tuned,520,111,1.682
+CEBS at rest,18,1,fine-tuned,560,111,1.41
+CEBS at rest,18,1,reads the clip,-200,111,13.24
+CEBS at rest,18,1,reads the clip,-160,111,5.697
+CEBS at rest,18,1,reads the clip,-120,111,23.47
+CEBS at rest,18,1,reads the clip,-80,111,46.9
+CEBS at rest,18,1,reads the clip,-40,111,25.47
+CEBS at rest,18,1,reads the clip,0,111,94.93
+CEBS at rest,18,1,reads the clip,40,111,62.2
+CEBS at rest,18,1,reads the clip,80,111,23.37
+CEBS at rest,18,1,reads the clip,120,111,30.02
+CEBS at rest,18,1,reads the clip,160,111,5.675
+CEBS at rest,18,1,reads the clip,200,111,3.789
+CEBS at rest,18,1,reads the clip,240,111,2.367
+CEBS at rest,18,1,reads the clip,280,111,6.072
+CEBS at rest,18,1,reads the clip,320,111,38.14
+CEBS at rest,18,1,reads the clip,360,111,25.91
+CEBS at rest,18,1,reads the clip,400,111,13.91
+CEBS at rest,18,1,reads the clip,440,111,7.802
+CEBS at rest,18,1,reads the clip,480,111,3.096
+CEBS at rest,18,1,reads the clip,520,111,2.603
+CEBS at rest,18,1,reads the clip,560,111,4.918
+CEBS at rest,18,2,no clip,-200,111,8.404
+CEBS at rest,18,2,no clip,-160,111,7.569
+CEBS at rest,18,2,no clip,-120,111,12.67
+CEBS at rest,18,2,no clip,-80,111,17.17
+CEBS at rest,18,2,no clip,-40,111,31.88
+CEBS at rest,18,2,no clip,0,111,90.99
+CEBS at rest,18,2,no clip,40,111,80.52
+CEBS at rest,18,2,no clip,80,111,20.19
+CEBS at rest,18,2,no clip,120,111,22.49
+CEBS at rest,18,2,no clip,160,111,8.31
+CEBS at rest,18,2,no clip,200,111,4.811
+CEBS at rest,18,2,no clip,240,111,6.83
+CEBS at rest,18,2,no clip,280,111,29.09
+CEBS at rest,18,2,no clip,320,111,38.26
+CEBS at rest,18,2,no clip,360,111,35.7
+CEBS at rest,18,2,no clip,400,111,12.91
+CEBS at rest,18,2,no clip,440,111,15.29
+CEBS at rest,18,2,no clip,480,111,5.414
+CEBS at rest,18,2,no clip,520,111,6.584
+CEBS at rest,18,2,no clip,560,111,5.832
+CEBS at rest,18,2,fine-tuned,-200,111,3.272
+CEBS at rest,18,2,fine-tuned,-160,111,2.103
+CEBS at rest,18,2,fine-tuned,-120,111,6.651
+CEBS at rest,18,2,fine-tuned,-80,111,12.94
+CEBS at rest,18,2,fine-tuned,-40,111,24.61
+CEBS at rest,18,2,fine-tuned,0,111,38.54
+CEBS at rest,18,2,fine-tuned,40,111,77.98
+CEBS at rest,18,2,fine-tuned,80,111,10.91
+CEBS at rest,18,2,fine-tuned,120,111,12.57
+CEBS at rest,18,2,fine-tuned,160,111,9.591
+CEBS at rest,18,2,fine-tuned,200,111,3.601
+CEBS at rest,18,2,fine-tuned,240,111,3.426
+CEBS at rest,18,2,fine-tuned,280,111,6.444
+CEBS at rest,18,2,fine-tuned,320,111,14.74
+CEBS at rest,18,2,fine-tuned,360,111,10.87
+CEBS at rest,18,2,fine-tuned,400,111,4.048
+CEBS at rest,18,2,fine-tuned,440,111,6.026
+CEBS at rest,18,2,fine-tuned,480,111,1.357
+CEBS at rest,18,2,fine-tuned,520,111,1.365
+CEBS at rest,18,2,fine-tuned,560,111,1.491
+CEBS at rest,18,2,reads the clip,-200,111,19.55
+CEBS at rest,18,2,reads the clip,-160,111,8.226
+CEBS at rest,18,2,reads the clip,-120,111,21.93
+CEBS at rest,18,2,reads the clip,-80,111,51.31
+CEBS at rest,18,2,reads the clip,-40,111,31.23
+CEBS at rest,18,2,reads the clip,0,111,92.98
+CEBS at rest,18,2,reads the clip,40,111,43.84
+CEBS at rest,18,2,reads the clip,80,111,19.52
+CEBS at rest,18,2,reads the clip,120,111,32.18
+CEBS at rest,18,2,reads the clip,160,111,6.377
+CEBS at rest,18,2,reads the clip,200,111,2.891
+CEBS at rest,18,2,reads the clip,240,111,2.963
+CEBS at rest,18,2,reads the clip,280,111,5.514
+CEBS at rest,18,2,reads the clip,320,111,50.98
+CEBS at rest,18,2,reads the clip,360,111,24.25
+CEBS at rest,18,2,reads the clip,400,111,20.59
+CEBS at rest,18,2,reads the clip,440,111,8.79
+CEBS at rest,18,2,reads the clip,480,111,5.053
+CEBS at rest,18,2,reads the clip,520,111,3.954
+CEBS at rest,18,2,reads the clip,560,111,7.043
+CEBS at rest,19,0,no clip,-200,83,0.4786
+CEBS at rest,19,0,no clip,-160,83,0.8373
+CEBS at rest,19,0,no clip,-120,83,3.092
+CEBS at rest,19,0,no clip,-80,83,7.324
+CEBS at rest,19,0,no clip,-40,83,7.016
+CEBS at rest,19,0,no clip,0,83,37.19
+CEBS at rest,19,0,no clip,40,83,16.63
+CEBS at rest,19,0,no clip,80,83,12.1
+CEBS at rest,19,0,no clip,120,83,5.922
+CEBS at rest,19,0,no clip,160,83,6.537
+CEBS at rest,19,0,no clip,200,83,1.725
+CEBS at rest,19,0,no clip,240,83,2.998
+CEBS at rest,19,0,no clip,280,83,6.409
+CEBS at rest,19,0,no clip,320,83,2.009
+CEBS at rest,19,0,no clip,360,83,5.34
+CEBS at rest,19,0,no clip,400,83,6.013
+CEBS at rest,19,0,no clip,440,83,1.301
+CEBS at rest,19,0,no clip,480,83,1.228
+CEBS at rest,19,0,no clip,520,83,0.6212
+CEBS at rest,19,0,no clip,560,83,0.2188
+CEBS at rest,19,0,fine-tuned,-200,83,0.233
+CEBS at rest,19,0,fine-tuned,-160,83,0.4403
+CEBS at rest,19,0,fine-tuned,-120,83,1.011
+CEBS at rest,19,0,fine-tuned,-80,83,5.11
+CEBS at rest,19,0,fine-tuned,-40,83,6.81
+CEBS at rest,19,0,fine-tuned,0,83,31.9
+CEBS at rest,19,0,fine-tuned,40,83,23.49
+CEBS at rest,19,0,fine-tuned,80,83,4.744
+CEBS at rest,19,0,fine-tuned,120,83,5.816
+CEBS at rest,19,0,fine-tuned,160,83,4.137
+CEBS at rest,19,0,fine-tuned,200,83,1.295
+CEBS at rest,19,0,fine-tuned,240,83,11.98
+CEBS at rest,19,0,fine-tuned,280,83,3.84
+CEBS at rest,19,0,fine-tuned,320,83,3.67
+CEBS at rest,19,0,fine-tuned,360,83,8.973
+CEBS at rest,19,0,fine-tuned,400,83,4.201
+CEBS at rest,19,0,fine-tuned,440,83,0.4697
+CEBS at rest,19,0,fine-tuned,480,83,0.3173
+CEBS at rest,19,0,fine-tuned,520,83,0.4697
+CEBS at rest,19,0,fine-tuned,560,83,0.2295
+CEBS at rest,19,0,reads the clip,-200,83,0.03986
+CEBS at rest,19,0,reads the clip,-160,83,0.0709
+CEBS at rest,19,0,reads the clip,-120,83,0.1932
+CEBS at rest,19,0,reads the clip,-80,83,0.4175
+CEBS at rest,19,0,reads the clip,-40,83,2.911
+CEBS at rest,19,0,reads the clip,0,83,16.76
+CEBS at rest,19,0,reads the clip,40,83,8.979
+CEBS at rest,19,0,reads the clip,80,83,3.129
+CEBS at rest,19,0,reads the clip,120,83,5.302
+CEBS at rest,19,0,reads the clip,160,83,0.6899
+CEBS at rest,19,0,reads the clip,200,83,1.218
+CEBS at rest,19,0,reads the clip,240,83,1.378
+CEBS at rest,19,0,reads the clip,280,83,3.005
+CEBS at rest,19,0,reads the clip,320,83,1.801
+CEBS at rest,19,0,reads the clip,360,83,1.157
+CEBS at rest,19,0,reads the clip,400,83,0.6845
+CEBS at rest,19,0,reads the clip,440,83,1.946
+CEBS at rest,19,0,reads the clip,480,83,0.5275
+CEBS at rest,19,0,reads the clip,520,83,0.1301
+CEBS at rest,19,0,reads the clip,560,83,0.02731
+CEBS at rest,19,1,no clip,-200,83,0.7573
+CEBS at rest,19,1,no clip,-160,83,1.441
+CEBS at rest,19,1,no clip,-120,83,2.193
+CEBS at rest,19,1,no clip,-80,83,16.87
+CEBS at rest,19,1,no clip,-40,83,13.16
+CEBS at rest,19,1,no clip,0,83,34.56
+CEBS at rest,19,1,no clip,40,83,27.07
+CEBS at rest,19,1,no clip,80,83,24.57
+CEBS at rest,19,1,no clip,120,83,8.004
+CEBS at rest,19,1,no clip,160,83,7.124
+CEBS at rest,19,1,no clip,200,83,3.027
+CEBS at rest,19,1,no clip,240,83,3.661
+CEBS at rest,19,1,no clip,280,83,7.407
+CEBS at rest,19,1,no clip,320,83,6.791
+CEBS at rest,19,1,no clip,360,83,14.98
+CEBS at rest,19,1,no clip,400,83,6.61
+CEBS at rest,19,1,no clip,440,83,5.408
+CEBS at rest,19,1,no clip,480,83,3.938
+CEBS at rest,19,1,no clip,520,83,2.055
+CEBS at rest,19,1,no clip,560,83,0.7122
+CEBS at rest,19,1,fine-tuned,-200,83,0.2562
+CEBS at rest,19,1,fine-tuned,-160,83,0.7172
+CEBS at rest,19,1,fine-tuned,-120,83,1.542
+CEBS at rest,19,1,fine-tuned,-80,83,3.638
+CEBS at rest,19,1,fine-tuned,-40,83,5.349
+CEBS at rest,19,1,fine-tuned,0,83,11.4
+CEBS at rest,19,1,fine-tuned,40,83,12.43
+CEBS at rest,19,1,fine-tuned,80,83,8.922
+CEBS at rest,19,1,fine-tuned,120,83,6.655
+CEBS at rest,19,1,fine-tuned,160,83,5.002
+CEBS at rest,19,1,fine-tuned,200,83,2.311
+CEBS at rest,19,1,fine-tuned,240,83,2.844
+CEBS at rest,19,1,fine-tuned,280,83,3.33
+CEBS at rest,19,1,fine-tuned,320,83,10.05
+CEBS at rest,19,1,fine-tuned,360,83,8.066
+CEBS at rest,19,1,fine-tuned,400,83,7.013
+CEBS at rest,19,1,fine-tuned,440,83,1.268
+CEBS at rest,19,1,fine-tuned,480,83,0.6802
+CEBS at rest,19,1,fine-tuned,520,83,0.6321
+CEBS at rest,19,1,fine-tuned,560,83,0.3603
+CEBS at rest,19,1,reads the clip,-200,83,0.03885
+CEBS at rest,19,1,reads the clip,-160,83,0.07971
+CEBS at rest,19,1,reads the clip,-120,83,0.2253
+CEBS at rest,19,1,reads the clip,-80,83,0.5794
+CEBS at rest,19,1,reads the clip,-40,83,0.5278
+CEBS at rest,19,1,reads the clip,0,83,14.99
+CEBS at rest,19,1,reads the clip,40,83,14.37
+CEBS at rest,19,1,reads the clip,80,83,1.066
+CEBS at rest,19,1,reads the clip,120,83,1.741
+CEBS at rest,19,1,reads the clip,160,83,0.657
+CEBS at rest,19,1,reads the clip,200,83,1.058
+CEBS at rest,19,1,reads the clip,240,83,2.409
+CEBS at rest,19,1,reads the clip,280,83,2.853
+CEBS at rest,19,1,reads the clip,320,83,4.751
+CEBS at rest,19,1,reads the clip,360,83,1.29
+CEBS at rest,19,1,reads the clip,400,83,0.6823
+CEBS at rest,19,1,reads the clip,440,83,1.543
+CEBS at rest,19,1,reads the clip,480,83,0.1788
+CEBS at rest,19,1,reads the clip,520,83,0.09336
+CEBS at rest,19,1,reads the clip,560,83,0.05404
+CEBS at rest,19,2,no clip,-200,83,0.2246
+CEBS at rest,19,2,no clip,-160,83,0.3155
+CEBS at rest,19,2,no clip,-120,83,3.091
+CEBS at rest,19,2,no clip,-80,83,18.7
+CEBS at rest,19,2,no clip,-40,83,13.81
+CEBS at rest,19,2,no clip,0,83,74.98
+CEBS at rest,19,2,no clip,40,83,57.72
+CEBS at rest,19,2,no clip,80,83,38.37
+CEBS at rest,19,2,no clip,120,83,8.995
+CEBS at rest,19,2,no clip,160,83,9.375
+CEBS at rest,19,2,no clip,200,83,5.27
+CEBS at rest,19,2,no clip,240,83,1.862
+CEBS at rest,19,2,no clip,280,83,4.455
+CEBS at rest,19,2,no clip,320,83,5.903
+CEBS at rest,19,2,no clip,360,83,5.647
+CEBS at rest,19,2,no clip,400,83,3.602
+CEBS at rest,19,2,no clip,440,83,1.42
+CEBS at rest,19,2,no clip,480,83,1.515
+CEBS at rest,19,2,no clip,520,83,0.4574
+CEBS at rest,19,2,no clip,560,83,0.1931
+CEBS at rest,19,2,fine-tuned,-200,83,0.2012
+CEBS at rest,19,2,fine-tuned,-160,83,0.4637
+CEBS at rest,19,2,fine-tuned,-120,83,2.509
+CEBS at rest,19,2,fine-tuned,-80,83,6.261
+CEBS at rest,19,2,fine-tuned,-40,83,5.917
+CEBS at rest,19,2,fine-tuned,0,83,27.75
+CEBS at rest,19,2,fine-tuned,40,83,20.87
+CEBS at rest,19,2,fine-tuned,80,83,30.05
+CEBS at rest,19,2,fine-tuned,120,83,5.668
+CEBS at rest,19,2,fine-tuned,160,83,9.412
+CEBS at rest,19,2,fine-tuned,200,83,12.84
+CEBS at rest,19,2,fine-tuned,240,83,6.085
+CEBS at rest,19,2,fine-tuned,280,83,2.038
+CEBS at rest,19,2,fine-tuned,320,83,2.764
+CEBS at rest,19,2,fine-tuned,360,83,2.7
+CEBS at rest,19,2,fine-tuned,400,83,3.67
+CEBS at rest,19,2,fine-tuned,440,83,1.282
+CEBS at rest,19,2,fine-tuned,480,83,0.6007
+CEBS at rest,19,2,fine-tuned,520,83,0.6833
+CEBS at rest,19,2,fine-tuned,560,83,0.3097
+CEBS at rest,19,2,reads the clip,-200,83,0.05416
+CEBS at rest,19,2,reads the clip,-160,83,0.08713
+CEBS at rest,19,2,reads the clip,-120,83,0.1843
+CEBS at rest,19,2,reads the clip,-80,83,0.8758
+CEBS at rest,19,2,reads the clip,-40,83,0.7536
+CEBS at rest,19,2,reads the clip,0,83,9.165
+CEBS at rest,19,2,reads the clip,40,83,8.999
+CEBS at rest,19,2,reads the clip,80,83,2.231
+CEBS at rest,19,2,reads the clip,120,83,3.211
+CEBS at rest,19,2,reads the clip,160,83,1.718
+CEBS at rest,19,2,reads the clip,200,83,1.479
+CEBS at rest,19,2,reads the clip,240,83,2.544
+CEBS at rest,19,2,reads the clip,280,83,0.529
+CEBS at rest,19,2,reads the clip,320,83,4.731
+CEBS at rest,19,2,reads the clip,360,83,0.9721
+CEBS at rest,19,2,reads the clip,400,83,0.5749
+CEBS at rest,19,2,reads the clip,440,83,1.133
+CEBS at rest,19,2,reads the clip,480,83,0.1707
+CEBS at rest,19,2,reads the clip,520,83,0.07049
+CEBS at rest,19,2,reads the clip,560,83,0.03216
+CEBS at rest,4,0,no clip,-200,93,0.2093
+CEBS at rest,4,0,no clip,-160,93,0.2236
+CEBS at rest,4,0,no clip,-120,93,1.557
+CEBS at rest,4,0,no clip,-80,93,11.16
+CEBS at rest,4,0,no clip,-40,93,11.39
+CEBS at rest,4,0,no clip,0,93,61.66
+CEBS at rest,4,0,no clip,40,93,48.55
+CEBS at rest,4,0,no clip,80,93,39.71
+CEBS at rest,4,0,no clip,120,93,5.308
+CEBS at rest,4,0,no clip,160,93,1.671
+CEBS at rest,4,0,no clip,200,93,0.5155
+CEBS at rest,4,0,no clip,240,93,0.3495
+CEBS at rest,4,0,no clip,280,93,0.3123
+CEBS at rest,4,0,no clip,320,93,2.327
+CEBS at rest,4,0,no clip,360,93,1.389
+CEBS at rest,4,0,no clip,400,93,0.4659
+CEBS at rest,4,0,no clip,440,93,0.7311
+CEBS at rest,4,0,no clip,480,93,1.019
+CEBS at rest,4,0,no clip,520,93,0.2232
+CEBS at rest,4,0,no clip,560,93,1.637
+CEBS at rest,4,0,fine-tuned,-200,93,0.6086
+CEBS at rest,4,0,fine-tuned,-160,93,0.3879
+CEBS at rest,4,0,fine-tuned,-120,93,1.583
+CEBS at rest,4,0,fine-tuned,-80,93,5.818
+CEBS at rest,4,0,fine-tuned,-40,93,5.909
+CEBS at rest,4,0,fine-tuned,0,93,23.97
+CEBS at rest,4,0,fine-tuned,40,93,26.68
+CEBS at rest,4,0,fine-tuned,80,93,4.954
+CEBS at rest,4,0,fine-tuned,120,93,2.453
+CEBS at rest,4,0,fine-tuned,160,93,2.143
+CEBS at rest,4,0,fine-tuned,200,93,0.4761
+CEBS at rest,4,0,fine-tuned,240,93,0.3503
+CEBS at rest,4,0,fine-tuned,280,93,0.5341
+CEBS at rest,4,0,fine-tuned,320,93,4.535
+CEBS at rest,4,0,fine-tuned,360,93,3.818
+CEBS at rest,4,0,fine-tuned,400,93,0.5648
+CEBS at rest,4,0,fine-tuned,440,93,0.5788
+CEBS at rest,4,0,fine-tuned,480,93,0.3939
+CEBS at rest,4,0,fine-tuned,520,93,0.1829
+CEBS at rest,4,0,fine-tuned,560,93,0.7238
+CEBS at rest,4,0,reads the clip,-200,93,0.06818
+CEBS at rest,4,0,reads the clip,-160,93,0.09247
+CEBS at rest,4,0,reads the clip,-120,93,0.1655
+CEBS at rest,4,0,reads the clip,-80,93,0.2216
+CEBS at rest,4,0,reads the clip,-40,93,3.514
+CEBS at rest,4,0,reads the clip,0,93,11.55
+CEBS at rest,4,0,reads the clip,40,93,11.7
+CEBS at rest,4,0,reads the clip,80,93,2.3
+CEBS at rest,4,0,reads the clip,120,93,0.4402
+CEBS at rest,4,0,reads the clip,160,93,0.301
+CEBS at rest,4,0,reads the clip,200,93,0.2218
+CEBS at rest,4,0,reads the clip,240,93,0.06427
+CEBS at rest,4,0,reads the clip,280,93,0.05512
+CEBS at rest,4,0,reads the clip,320,93,0.5376
+CEBS at rest,4,0,reads the clip,360,93,1.148
+CEBS at rest,4,0,reads the clip,400,93,0.1107
+CEBS at rest,4,0,reads the clip,440,93,0.05736
+CEBS at rest,4,0,reads the clip,480,93,0.07809
+CEBS at rest,4,0,reads the clip,520,93,0.03234
+CEBS at rest,4,0,reads the clip,560,93,0.09595
+CEBS at rest,4,1,no clip,-200,93,0.8196
+CEBS at rest,4,1,no clip,-160,93,0.477
+CEBS at rest,4,1,no clip,-120,93,2.381
+CEBS at rest,4,1,no clip,-80,93,6.718
+CEBS at rest,4,1,no clip,-40,93,18.29
+CEBS at rest,4,1,no clip,0,93,205
+CEBS at rest,4,1,no clip,40,93,69.55
+CEBS at rest,4,1,no clip,80,93,37.14
+CEBS at rest,4,1,no clip,120,93,6.769
+CEBS at rest,4,1,no clip,160,93,5.26
+CEBS at rest,4,1,no clip,200,93,2.083
+CEBS at rest,4,1,no clip,240,93,0.5972
+CEBS at rest,4,1,no clip,280,93,0.6266
+CEBS at rest,4,1,no clip,320,93,4.728
+CEBS at rest,4,1,no clip,360,93,4.935
+CEBS at rest,4,1,no clip,400,93,1.354
+CEBS at rest,4,1,no clip,440,93,2.027
+CEBS at rest,4,1,no clip,480,93,1.545
+CEBS at rest,4,1,no clip,520,93,0.4087
+CEBS at rest,4,1,no clip,560,93,6.269
+CEBS at rest,4,1,fine-tuned,-200,93,0.3088
+CEBS at rest,4,1,fine-tuned,-160,93,0.6235
+CEBS at rest,4,1,fine-tuned,-120,93,1.214
+CEBS at rest,4,1,fine-tuned,-80,93,5.887
+CEBS at rest,4,1,fine-tuned,-40,93,6.221
+CEBS at rest,4,1,fine-tuned,0,93,39.49
+CEBS at rest,4,1,fine-tuned,40,93,30.8
+CEBS at rest,4,1,fine-tuned,80,93,5.009
+CEBS at rest,4,1,fine-tuned,120,93,3.761
+CEBS at rest,4,1,fine-tuned,160,93,1.731
+CEBS at rest,4,1,fine-tuned,200,93,0.6326
+CEBS at rest,4,1,fine-tuned,240,93,0.6844
+CEBS at rest,4,1,fine-tuned,280,93,0.4411
+CEBS at rest,4,1,fine-tuned,320,93,4.592
+CEBS at rest,4,1,fine-tuned,360,93,2.547
+CEBS at rest,4,1,fine-tuned,400,93,0.9265
+CEBS at rest,4,1,fine-tuned,440,93,0.4349
+CEBS at rest,4,1,fine-tuned,480,93,0.3016
+CEBS at rest,4,1,fine-tuned,520,93,0.2426
+CEBS at rest,4,1,fine-tuned,560,93,1.445
+CEBS at rest,4,1,reads the clip,-200,93,0.05006
+CEBS at rest,4,1,reads the clip,-160,93,0.03517
+CEBS at rest,4,1,reads the clip,-120,93,0.07044
+CEBS at rest,4,1,reads the clip,-80,93,0.5122
+CEBS at rest,4,1,reads the clip,-40,93,2.341
+CEBS at rest,4,1,reads the clip,0,93,20.77
+CEBS at rest,4,1,reads the clip,40,93,15.28
+CEBS at rest,4,1,reads the clip,80,93,1.094
+CEBS at rest,4,1,reads the clip,120,93,0.888
+CEBS at rest,4,1,reads the clip,160,93,0.1472
+CEBS at rest,4,1,reads the clip,200,93,0.0972
+CEBS at rest,4,1,reads the clip,240,93,0.09663
+CEBS at rest,4,1,reads the clip,280,93,0.06044
+CEBS at rest,4,1,reads the clip,320,93,0.7643
+CEBS at rest,4,1,reads the clip,360,93,0.6719
+CEBS at rest,4,1,reads the clip,400,93,0.1922
+CEBS at rest,4,1,reads the clip,440,93,0.07486
+CEBS at rest,4,1,reads the clip,480,93,0.02911
+CEBS at rest,4,1,reads the clip,520,93,0.01483
+CEBS at rest,4,1,reads the clip,560,93,0.09797
+CEBS at rest,4,2,no clip,-200,93,0.3987
+CEBS at rest,4,2,no clip,-160,93,0.4208
+CEBS at rest,4,2,no clip,-120,93,3.192
+CEBS at rest,4,2,no clip,-80,93,8.058
+CEBS at rest,4,2,no clip,-40,93,14.68
+CEBS at rest,4,2,no clip,0,93,32.65
+CEBS at rest,4,2,no clip,40,93,98.65
+CEBS at rest,4,2,no clip,80,93,24.57
+CEBS at rest,4,2,no clip,120,93,8.97
+CEBS at rest,4,2,no clip,160,93,4.556
+CEBS at rest,4,2,no clip,200,93,0.8414
+CEBS at rest,4,2,no clip,240,93,0.454
+CEBS at rest,4,2,no clip,280,93,0.6259
+CEBS at rest,4,2,no clip,320,93,4.626
+CEBS at rest,4,2,no clip,360,93,3.95
+CEBS at rest,4,2,no clip,400,93,0.9553
+CEBS at rest,4,2,no clip,440,93,0.8792
+CEBS at rest,4,2,no clip,480,93,0.9824
+CEBS at rest,4,2,no clip,520,93,0.2831
+CEBS at rest,4,2,no clip,560,93,2.695
+CEBS at rest,4,2,fine-tuned,-200,93,0.3579
+CEBS at rest,4,2,fine-tuned,-160,93,0.5023
+CEBS at rest,4,2,fine-tuned,-120,93,2.132
+CEBS at rest,4,2,fine-tuned,-80,93,4.978
+CEBS at rest,4,2,fine-tuned,-40,93,3.917
+CEBS at rest,4,2,fine-tuned,0,93,21.08
+CEBS at rest,4,2,fine-tuned,40,93,9.25
+CEBS at rest,4,2,fine-tuned,80,93,5.673
+CEBS at rest,4,2,fine-tuned,120,93,1.621
+CEBS at rest,4,2,fine-tuned,160,93,1.228
+CEBS at rest,4,2,fine-tuned,200,93,0.3049
+CEBS at rest,4,2,fine-tuned,240,93,0.2168
+CEBS at rest,4,2,fine-tuned,280,93,0.2414
+CEBS at rest,4,2,fine-tuned,320,93,3.177
+CEBS at rest,4,2,fine-tuned,360,93,3.198
+CEBS at rest,4,2,fine-tuned,400,93,0.3801
+CEBS at rest,4,2,fine-tuned,440,93,0.8111
+CEBS at rest,4,2,fine-tuned,480,93,0.2098
+CEBS at rest,4,2,fine-tuned,520,93,0.1342
+CEBS at rest,4,2,fine-tuned,560,93,0.7909
+CEBS at rest,4,2,reads the clip,-200,93,0.0794
+CEBS at rest,4,2,reads the clip,-160,93,0.08865
+CEBS at rest,4,2,reads the clip,-120,93,0.0674
+CEBS at rest,4,2,reads the clip,-80,93,0.311
+CEBS at rest,4,2,reads the clip,-40,93,2.492
+CEBS at rest,4,2,reads the clip,0,93,18.04
+CEBS at rest,4,2,reads the clip,40,93,12.84
+CEBS at rest,4,2,reads the clip,80,93,1.083
+CEBS at rest,4,2,reads the clip,120,93,0.4149
+CEBS at rest,4,2,reads the clip,160,93,0.3647
+CEBS at rest,4,2,reads the clip,200,93,0.1388
+CEBS at rest,4,2,reads the clip,240,93,0.05787
+CEBS at rest,4,2,reads the clip,280,93,0.04056
+CEBS at rest,4,2,reads the clip,320,93,0.2312
+CEBS at rest,4,2,reads the clip,360,93,0.7988
+CEBS at rest,4,2,reads the clip,400,93,0.07576
+CEBS at rest,4,2,reads the clip,440,93,0.1396
+CEBS at rest,4,2,reads the clip,480,93,0.1091
+CEBS at rest,4,2,reads the clip,520,93,0.02445
+CEBS at rest,4,2,reads the clip,560,93,0.06825
+CEBS at rest,7,0,no clip,-200,73,0.1613
+CEBS at rest,7,0,no clip,-160,73,0.229
+CEBS at rest,7,0,no clip,-120,73,0.5964
+CEBS at rest,7,0,no clip,-80,73,3.183
+CEBS at rest,7,0,no clip,-40,73,108.4
+CEBS at rest,7,0,no clip,0,73,109.4
+CEBS at rest,7,0,no clip,40,73,139.9
+CEBS at rest,7,0,no clip,80,73,15.95
+CEBS at rest,7,0,no clip,120,73,16.79
+CEBS at rest,7,0,no clip,160,73,3.433
+CEBS at rest,7,0,no clip,200,73,4.207
+CEBS at rest,7,0,no clip,240,73,1.988
+CEBS at rest,7,0,no clip,280,73,0.3928
+CEBS at rest,7,0,no clip,320,73,0.6142
+CEBS at rest,7,0,no clip,360,73,3.64
+CEBS at rest,7,0,no clip,400,73,3.952
+CEBS at rest,7,0,no clip,440,73,1.598
+CEBS at rest,7,0,no clip,480,73,0.9283
+CEBS at rest,7,0,no clip,520,73,1.212
+CEBS at rest,7,0,no clip,560,73,0.398
+CEBS at rest,7,0,fine-tuned,-200,73,4.201
+CEBS at rest,7,0,fine-tuned,-160,73,2.173
+CEBS at rest,7,0,fine-tuned,-120,73,4.541
+CEBS at rest,7,0,fine-tuned,-80,73,24.24
+CEBS at rest,7,0,fine-tuned,-40,73,81.24
+CEBS at rest,7,0,fine-tuned,0,73,33.59
+CEBS at rest,7,0,fine-tuned,40,73,40.29
+CEBS at rest,7,0,fine-tuned,80,73,17.09
+CEBS at rest,7,0,fine-tuned,120,73,8.786
+CEBS at rest,7,0,fine-tuned,160,73,4.154
+CEBS at rest,7,0,fine-tuned,200,73,2.842
+CEBS at rest,7,0,fine-tuned,240,73,1.915
+CEBS at rest,7,0,fine-tuned,280,73,0.6704
+CEBS at rest,7,0,fine-tuned,320,73,0.8484
+CEBS at rest,7,0,fine-tuned,360,73,3.995
+CEBS at rest,7,0,fine-tuned,400,73,3.221
+CEBS at rest,7,0,fine-tuned,440,73,2.553
+CEBS at rest,7,0,fine-tuned,480,73,1.71
+CEBS at rest,7,0,fine-tuned,520,73,1.496
+CEBS at rest,7,0,fine-tuned,560,73,0.9076
+CEBS at rest,7,0,reads the clip,-200,73,0.08323
+CEBS at rest,7,0,reads the clip,-160,73,0.07558
+CEBS at rest,7,0,reads the clip,-120,73,0.2263
+CEBS at rest,7,0,reads the clip,-80,73,1.757
+CEBS at rest,7,0,reads the clip,-40,73,8.175
+CEBS at rest,7,0,reads the clip,0,73,23.43
+CEBS at rest,7,0,reads the clip,40,73,9.532
+CEBS at rest,7,0,reads the clip,80,73,11.42
+CEBS at rest,7,0,reads the clip,120,73,2.77
+CEBS at rest,7,0,reads the clip,160,73,4.58
+CEBS at rest,7,0,reads the clip,200,73,1.714
+CEBS at rest,7,0,reads the clip,240,73,0.6614
+CEBS at rest,7,0,reads the clip,280,73,0.2858
+CEBS at rest,7,0,reads the clip,320,73,0.3616
+CEBS at rest,7,0,reads the clip,360,73,0.8005
+CEBS at rest,7,0,reads the clip,400,73,0.3389
+CEBS at rest,7,0,reads the clip,440,73,0.287
+CEBS at rest,7,0,reads the clip,480,73,0.1325
+CEBS at rest,7,0,reads the clip,520,73,0.1439
+CEBS at rest,7,0,reads the clip,560,73,0.203
+CEBS at rest,7,1,no clip,-200,73,0.2987
+CEBS at rest,7,1,no clip,-160,73,0.382
+CEBS at rest,7,1,no clip,-120,73,0.9979
+CEBS at rest,7,1,no clip,-80,73,6.439
+CEBS at rest,7,1,no clip,-40,73,57.46
+CEBS at rest,7,1,no clip,0,73,202.6
+CEBS at rest,7,1,no clip,40,73,290.8
+CEBS at rest,7,1,no clip,80,73,74.89
+CEBS at rest,7,1,no clip,120,73,12.87
+CEBS at rest,7,1,no clip,160,73,11.13
+CEBS at rest,7,1,no clip,200,73,6.1
+CEBS at rest,7,1,no clip,240,73,11.3
+CEBS at rest,7,1,no clip,280,73,1.252
+CEBS at rest,7,1,no clip,320,73,1.025
+CEBS at rest,7,1,no clip,360,73,9.255
+CEBS at rest,7,1,no clip,400,73,4.347
+CEBS at rest,7,1,no clip,440,73,2.018
+CEBS at rest,7,1,no clip,480,73,1.199
+CEBS at rest,7,1,no clip,520,73,0.7174
+CEBS at rest,7,1,no clip,560,73,0.5768
+CEBS at rest,7,1,fine-tuned,-200,73,0.3715
+CEBS at rest,7,1,fine-tuned,-160,73,0.5322
+CEBS at rest,7,1,fine-tuned,-120,73,0.8376
+CEBS at rest,7,1,fine-tuned,-80,73,18
+CEBS at rest,7,1,fine-tuned,-40,73,90.68
+CEBS at rest,7,1,fine-tuned,0,73,40.16
+CEBS at rest,7,1,fine-tuned,40,73,32.5
+CEBS at rest,7,1,fine-tuned,80,73,18.15
+CEBS at rest,7,1,fine-tuned,120,73,7.56
+CEBS at rest,7,1,fine-tuned,160,73,5.888
+CEBS at rest,7,1,fine-tuned,200,73,2.904
+CEBS at rest,7,1,fine-tuned,240,73,2.372
+CEBS at rest,7,1,fine-tuned,280,73,0.8473
+CEBS at rest,7,1,fine-tuned,320,73,0.6862
+CEBS at rest,7,1,fine-tuned,360,73,4.863
+CEBS at rest,7,1,fine-tuned,400,73,3.574
+CEBS at rest,7,1,fine-tuned,440,73,0.7788
+CEBS at rest,7,1,fine-tuned,480,73,1.267
+CEBS at rest,7,1,fine-tuned,520,73,0.7946
+CEBS at rest,7,1,fine-tuned,560,73,0.4937
+CEBS at rest,7,1,reads the clip,-200,73,0.1865
+CEBS at rest,7,1,reads the clip,-160,73,0.1291
+CEBS at rest,7,1,reads the clip,-120,73,0.3881
+CEBS at rest,7,1,reads the clip,-80,73,8.897
+CEBS at rest,7,1,reads the clip,-40,73,18.04
+CEBS at rest,7,1,reads the clip,0,73,34.23
+CEBS at rest,7,1,reads the clip,40,73,30.75
+CEBS at rest,7,1,reads the clip,80,73,12.94
+CEBS at rest,7,1,reads the clip,120,73,3.943
+CEBS at rest,7,1,reads the clip,160,73,2.421
+CEBS at rest,7,1,reads the clip,200,73,2.396
+CEBS at rest,7,1,reads the clip,240,73,1.337
+CEBS at rest,7,1,reads the clip,280,73,0.3729
+CEBS at rest,7,1,reads the clip,320,73,0.388
+CEBS at rest,7,1,reads the clip,360,73,2.309
+CEBS at rest,7,1,reads the clip,400,73,1.236
+CEBS at rest,7,1,reads the clip,440,73,0.3381
+CEBS at rest,7,1,reads the clip,480,73,0.3261
+CEBS at rest,7,1,reads the clip,520,73,0.1838
+CEBS at rest,7,1,reads the clip,560,73,0.3375
+CEBS at rest,7,2,no clip,-200,73,0.5908
+CEBS at rest,7,2,no clip,-160,73,0.5178
+CEBS at rest,7,2,no clip,-120,73,2.036
+CEBS at rest,7,2,no clip,-80,73,16.05
+CEBS at rest,7,2,no clip,-40,73,134.8
+CEBS at rest,7,2,no clip,0,73,131.9
+CEBS at rest,7,2,no clip,40,73,241.7
+CEBS at rest,7,2,no clip,80,73,43.12
+CEBS at rest,7,2,no clip,120,73,15.65
+CEBS at rest,7,2,no clip,160,73,7.098
+CEBS at rest,7,2,no clip,200,73,14.37
+CEBS at rest,7,2,no clip,240,73,2.415
+CEBS at rest,7,2,no clip,280,73,1.284
+CEBS at rest,7,2,no clip,320,73,1.264
+CEBS at rest,7,2,no clip,360,73,3.056
+CEBS at rest,7,2,no clip,400,73,3.036
+CEBS at rest,7,2,no clip,440,73,1.738
+CEBS at rest,7,2,no clip,480,73,1.969
+CEBS at rest,7,2,no clip,520,73,0.8503
+CEBS at rest,7,2,no clip,560,73,1.087
+CEBS at rest,7,2,fine-tuned,-200,73,0.3096
+CEBS at rest,7,2,fine-tuned,-160,73,0.6757
+CEBS at rest,7,2,fine-tuned,-120,73,4.541
+CEBS at rest,7,2,fine-tuned,-80,73,17.03
+CEBS at rest,7,2,fine-tuned,-40,73,45.32
+CEBS at rest,7,2,fine-tuned,0,73,14.29
+CEBS at rest,7,2,fine-tuned,40,73,23.04
+CEBS at rest,7,2,fine-tuned,80,73,25.55
+CEBS at rest,7,2,fine-tuned,120,73,7.376
+CEBS at rest,7,2,fine-tuned,160,73,2.724
+CEBS at rest,7,2,fine-tuned,200,73,2.827
+CEBS at rest,7,2,fine-tuned,240,73,2.034
+CEBS at rest,7,2,fine-tuned,280,73,0.5364
+CEBS at rest,7,2,fine-tuned,320,73,0.4456
+CEBS at rest,7,2,fine-tuned,360,73,1.774
+CEBS at rest,7,2,fine-tuned,400,73,2.416
+CEBS at rest,7,2,fine-tuned,440,73,0.9526
+CEBS at rest,7,2,fine-tuned,480,73,1.47
+CEBS at rest,7,2,fine-tuned,520,73,0.8508
+CEBS at rest,7,2,fine-tuned,560,73,0.6293
+CEBS at rest,7,2,reads the clip,-200,73,0.1214
+CEBS at rest,7,2,reads the clip,-160,73,0.05949
+CEBS at rest,7,2,reads the clip,-120,73,0.1153
+CEBS at rest,7,2,reads the clip,-80,73,1.789
+CEBS at rest,7,2,reads the clip,-40,73,7.712
+CEBS at rest,7,2,reads the clip,0,73,14.82
+CEBS at rest,7,2,reads the clip,40,73,8.882
+CEBS at rest,7,2,reads the clip,80,73,14.71
+CEBS at rest,7,2,reads the clip,120,73,2.313
+CEBS at rest,7,2,reads the clip,160,73,5.393
+CEBS at rest,7,2,reads the clip,200,73,2.711
+CEBS at rest,7,2,reads the clip,240,73,1.022
+CEBS at rest,7,2,reads the clip,280,73,0.3336
+CEBS at rest,7,2,reads the clip,320,73,0.3125
+CEBS at rest,7,2,reads the clip,360,73,0.9775
+CEBS at rest,7,2,reads the clip,400,73,0.5896
+CEBS at rest,7,2,reads the clip,440,73,0.2144
+CEBS at rest,7,2,reads the clip,480,73,0.1905
+CEBS at rest,7,2,reads the clip,520,73,0.2187
+CEBS at rest,7,2,reads the clip,560,73,0.1439
+CEBS at rest,11,0,no clip,-200,94,0.1797
+CEBS at rest,11,0,no clip,-160,94,0.2412
+CEBS at rest,11,0,no clip,-120,94,2.016
+CEBS at rest,11,0,no clip,-80,94,8.892
+CEBS at rest,11,0,no clip,-40,94,43.19
+CEBS at rest,11,0,no clip,0,94,32.24
+CEBS at rest,11,0,no clip,40,94,29.08
+CEBS at rest,11,0,no clip,80,94,14.72
+CEBS at rest,11,0,no clip,120,94,6.544
+CEBS at rest,11,0,no clip,160,94,1.16
+CEBS at rest,11,0,no clip,200,94,1.781
+CEBS at rest,11,0,no clip,240,94,1.73
+CEBS at rest,11,0,no clip,280,94,1.001
+CEBS at rest,11,0,no clip,320,94,2.717
+CEBS at rest,11,0,no clip,360,94,6.923
+CEBS at rest,11,0,no clip,400,94,1.405
+CEBS at rest,11,0,no clip,440,94,0.6996
+CEBS at rest,11,0,no clip,480,94,0.4312
+CEBS at rest,11,0,no clip,520,94,0.1319
+CEBS at rest,11,0,no clip,560,94,0.2147
+CEBS at rest,11,0,fine-tuned,-200,94,0.1125
+CEBS at rest,11,0,fine-tuned,-160,94,0.09983
+CEBS at rest,11,0,fine-tuned,-120,94,0.5157
+CEBS at rest,11,0,fine-tuned,-80,94,1.227
+CEBS at rest,11,0,fine-tuned,-40,94,8.971
+CEBS at rest,11,0,fine-tuned,0,94,12.29
+CEBS at rest,11,0,fine-tuned,40,94,4.997
+CEBS at rest,11,0,fine-tuned,80,94,2.23
+CEBS at rest,11,0,fine-tuned,120,94,3.964
+CEBS at rest,11,0,fine-tuned,160,94,0.9962
+CEBS at rest,11,0,fine-tuned,200,94,4.787
+CEBS at rest,11,0,fine-tuned,240,94,1.778
+CEBS at rest,11,0,fine-tuned,280,94,0.3659
+CEBS at rest,11,0,fine-tuned,320,94,2.61
+CEBS at rest,11,0,fine-tuned,360,94,1.762
+CEBS at rest,11,0,fine-tuned,400,94,0.7215
+CEBS at rest,11,0,fine-tuned,440,94,0.6683
+CEBS at rest,11,0,fine-tuned,480,94,0.313
+CEBS at rest,11,0,fine-tuned,520,94,0.2338
+CEBS at rest,11,0,fine-tuned,560,94,0.1286
+CEBS at rest,11,0,reads the clip,-200,94,0.03118
+CEBS at rest,11,0,reads the clip,-160,94,0.04218
+CEBS at rest,11,0,reads the clip,-120,94,0.04254
+CEBS at rest,11,0,reads the clip,-80,94,0.5477
+CEBS at rest,11,0,reads the clip,-40,94,1.317
+CEBS at rest,11,0,reads the clip,0,94,13.99
+CEBS at rest,11,0,reads the clip,40,94,5.718
+CEBS at rest,11,0,reads the clip,80,94,2.026
+CEBS at rest,11,0,reads the clip,120,94,5.362
+CEBS at rest,11,0,reads the clip,160,94,0.4751
+CEBS at rest,11,0,reads the clip,200,94,0.2431
+CEBS at rest,11,0,reads the clip,240,94,0.3555
+CEBS at rest,11,0,reads the clip,280,94,0.2372
+CEBS at rest,11,0,reads the clip,320,94,1.068
+CEBS at rest,11,0,reads the clip,360,94,0.3841
+CEBS at rest,11,0,reads the clip,400,94,0.7422
+CEBS at rest,11,0,reads the clip,440,94,0.3183
+CEBS at rest,11,0,reads the clip,480,94,0.1447
+CEBS at rest,11,0,reads the clip,520,94,0.03679
+CEBS at rest,11,0,reads the clip,560,94,0.04737
+CEBS at rest,11,1,no clip,-200,94,0.1048
+CEBS at rest,11,1,no clip,-160,94,0.1317
+CEBS at rest,11,1,no clip,-120,94,0.518
+CEBS at rest,11,1,no clip,-80,94,2.12
+CEBS at rest,11,1,no clip,-40,94,24.25
+CEBS at rest,11,1,no clip,0,94,27.96
+CEBS at rest,11,1,no clip,40,94,24.77
+CEBS at rest,11,1,no clip,80,94,9.002
+CEBS at rest,11,1,no clip,120,94,10.95
+CEBS at rest,11,1,no clip,160,94,1.596
+CEBS at rest,11,1,no clip,200,94,4.61
+CEBS at rest,11,1,no clip,240,94,1.18
+CEBS at rest,11,1,no clip,280,94,1.4
+CEBS at rest,11,1,no clip,320,94,3.091
+CEBS at rest,11,1,no clip,360,94,5.702
+CEBS at rest,11,1,no clip,400,94,1.53
+CEBS at rest,11,1,no clip,440,94,0.6319
+CEBS at rest,11,1,no clip,480,94,0.3125
+CEBS at rest,11,1,no clip,520,94,0.1196
+CEBS at rest,11,1,no clip,560,94,0.2983
+CEBS at rest,11,1,fine-tuned,-200,94,0.07071
+CEBS at rest,11,1,fine-tuned,-160,94,0.05092
+CEBS at rest,11,1,fine-tuned,-120,94,0.2079
+CEBS at rest,11,1,fine-tuned,-80,94,0.8061
+CEBS at rest,11,1,fine-tuned,-40,94,4.5
+CEBS at rest,11,1,fine-tuned,0,94,19.3
+CEBS at rest,11,1,fine-tuned,40,94,9.976
+CEBS at rest,11,1,fine-tuned,80,94,3.143
+CEBS at rest,11,1,fine-tuned,120,94,1.383
+CEBS at rest,11,1,fine-tuned,160,94,0.2971
+CEBS at rest,11,1,fine-tuned,200,94,0.7486
+CEBS at rest,11,1,fine-tuned,240,94,1.706
+CEBS at rest,11,1,fine-tuned,280,94,0.6184
+CEBS at rest,11,1,fine-tuned,320,94,2.386
+CEBS at rest,11,1,fine-tuned,360,94,2.983
+CEBS at rest,11,1,fine-tuned,400,94,1.231
+CEBS at rest,11,1,fine-tuned,440,94,0.7902
+CEBS at rest,11,1,fine-tuned,480,94,0.8718
+CEBS at rest,11,1,fine-tuned,520,94,0.1861
+CEBS at rest,11,1,fine-tuned,560,94,0.2528
+CEBS at rest,11,1,reads the clip,-200,94,0.02798
+CEBS at rest,11,1,reads the clip,-160,94,0.02977
+CEBS at rest,11,1,reads the clip,-120,94,0.0781
+CEBS at rest,11,1,reads the clip,-80,94,0.4702
+CEBS at rest,11,1,reads the clip,-40,94,1.262
+CEBS at rest,11,1,reads the clip,0,94,8.708
+CEBS at rest,11,1,reads the clip,40,94,4.229
+CEBS at rest,11,1,reads the clip,80,94,1.112
+CEBS at rest,11,1,reads the clip,120,94,1.768
+CEBS at rest,11,1,reads the clip,160,94,0.2571
+CEBS at rest,11,1,reads the clip,200,94,0.2776
+CEBS at rest,11,1,reads the clip,240,94,0.577
+CEBS at rest,11,1,reads the clip,280,94,0.2216
+CEBS at rest,11,1,reads the clip,320,94,2.162
+CEBS at rest,11,1,reads the clip,360,94,0.9625
+CEBS at rest,11,1,reads the clip,400,94,0.6845
+CEBS at rest,11,1,reads the clip,440,94,0.1237
+CEBS at rest,11,1,reads the clip,480,94,0.1316
+CEBS at rest,11,1,reads the clip,520,94,0.0794
+CEBS at rest,11,1,reads the clip,560,94,0.09912
+CEBS at rest,11,2,no clip,-200,94,0.3204
+CEBS at rest,11,2,no clip,-160,94,0.4841
+CEBS at rest,11,2,no clip,-120,94,2.624
+CEBS at rest,11,2,no clip,-80,94,15.12
+CEBS at rest,11,2,no clip,-40,94,33.92
+CEBS at rest,11,2,no clip,0,94,42.74
+CEBS at rest,11,2,no clip,40,94,60.7
+CEBS at rest,11,2,no clip,80,94,7.118
+CEBS at rest,11,2,no clip,120,94,23.52
+CEBS at rest,11,2,no clip,160,94,1.86
+CEBS at rest,11,2,no clip,200,94,4.359
+CEBS at rest,11,2,no clip,240,94,2.615
+CEBS at rest,11,2,no clip,280,94,1.275
+CEBS at rest,11,2,no clip,320,94,9.485
+CEBS at rest,11,2,no clip,360,94,4.928
+CEBS at rest,11,2,no clip,400,94,5.433
+CEBS at rest,11,2,no clip,440,94,2.288
+CEBS at rest,11,2,no clip,480,94,0.9777
+CEBS at rest,11,2,no clip,520,94,0.1808
+CEBS at rest,11,2,no clip,560,94,0.2401
+CEBS at rest,11,2,fine-tuned,-200,94,0.1177
+CEBS at rest,11,2,fine-tuned,-160,94,0.2273
+CEBS at rest,11,2,fine-tuned,-120,94,0.6895
+CEBS at rest,11,2,fine-tuned,-80,94,1.125
+CEBS at rest,11,2,fine-tuned,-40,94,6.112
+CEBS at rest,11,2,fine-tuned,0,94,24.62
+CEBS at rest,11,2,fine-tuned,40,94,6.524
+CEBS at rest,11,2,fine-tuned,80,94,3.298
+CEBS at rest,11,2,fine-tuned,120,94,7.178
+CEBS at rest,11,2,fine-tuned,160,94,0.7482
+CEBS at rest,11,2,fine-tuned,200,94,1.245
+CEBS at rest,11,2,fine-tuned,240,94,1.45
+CEBS at rest,11,2,fine-tuned,280,94,0.5593
+CEBS at rest,11,2,fine-tuned,320,94,1.8
+CEBS at rest,11,2,fine-tuned,360,94,1.619
+CEBS at rest,11,2,fine-tuned,400,94,1.732
+CEBS at rest,11,2,fine-tuned,440,94,0.5597
+CEBS at rest,11,2,fine-tuned,480,94,0.4172
+CEBS at rest,11,2,fine-tuned,520,94,0.2213
+CEBS at rest,11,2,fine-tuned,560,94,0.4248
+CEBS at rest,11,2,reads the clip,-200,94,0.04456
+CEBS at rest,11,2,reads the clip,-160,94,0.02512
+CEBS at rest,11,2,reads the clip,-120,94,0.1127
+CEBS at rest,11,2,reads the clip,-80,94,0.5051
+CEBS at rest,11,2,reads the clip,-40,94,3.824
+CEBS at rest,11,2,reads the clip,0,94,18.97
+CEBS at rest,11,2,reads the clip,40,94,5.213
+CEBS at rest,11,2,reads the clip,80,94,2.889
+CEBS at rest,11,2,reads the clip,120,94,3.411
+CEBS at rest,11,2,reads the clip,160,94,0.3521
+CEBS at rest,11,2,reads the clip,200,94,1.096
+CEBS at rest,11,2,reads the clip,240,94,0.3298
+CEBS at rest,11,2,reads the clip,280,94,0.375
+CEBS at rest,11,2,reads the clip,320,94,0.9101
+CEBS at rest,11,2,reads the clip,360,94,0.7485
+CEBS at rest,11,2,reads the clip,400,94,0.6117
+CEBS at rest,11,2,reads the clip,440,94,0.3136
+CEBS at rest,11,2,reads the clip,480,94,0.124
+CEBS at rest,11,2,reads the clip,520,94,0.05993
+CEBS at rest,11,2,reads the clip,560,94,0.07102
+CEBS at rest,20,0,no clip,-200,89,1.103
+CEBS at rest,20,0,no clip,-160,89,1.442
+CEBS at rest,20,0,no clip,-120,89,2.543
+CEBS at rest,20,0,no clip,-80,89,12.81
+CEBS at rest,20,0,no clip,-40,89,43.7
+CEBS at rest,20,0,no clip,0,89,129.9
+CEBS at rest,20,0,no clip,40,89,97.73
+CEBS at rest,20,0,no clip,80,89,45.09
+CEBS at rest,20,0,no clip,120,89,19.83
+CEBS at rest,20,0,no clip,160,89,8.382
+CEBS at rest,20,0,no clip,200,89,4.635
+CEBS at rest,20,0,no clip,240,89,3.672
+CEBS at rest,20,0,no clip,280,89,4.597
+CEBS at rest,20,0,no clip,320,89,11.05
+CEBS at rest,20,0,no clip,360,89,5.491
+CEBS at rest,20,0,no clip,400,89,6.558
+CEBS at rest,20,0,no clip,440,89,7.008
+CEBS at rest,20,0,no clip,480,89,2.33
+CEBS at rest,20,0,no clip,520,89,5.008
+CEBS at rest,20,0,no clip,560,89,1.652
+CEBS at rest,20,0,fine-tuned,-200,89,0.3362
+CEBS at rest,20,0,fine-tuned,-160,89,0.5166
+CEBS at rest,20,0,fine-tuned,-120,89,0.7803
+CEBS at rest,20,0,fine-tuned,-80,89,4.876
+CEBS at rest,20,0,fine-tuned,-40,89,7.179
+CEBS at rest,20,0,fine-tuned,0,89,15.31
+CEBS at rest,20,0,fine-tuned,40,89,51.32
+CEBS at rest,20,0,fine-tuned,80,89,13.29
+CEBS at rest,20,0,fine-tuned,120,89,3.183
+CEBS at rest,20,0,fine-tuned,160,89,1.129
+CEBS at rest,20,0,fine-tuned,200,89,0.6923
+CEBS at rest,20,0,fine-tuned,240,89,1.04
+CEBS at rest,20,0,fine-tuned,280,89,3.449
+CEBS at rest,20,0,fine-tuned,320,89,1.428
+CEBS at rest,20,0,fine-tuned,360,89,4.643
+CEBS at rest,20,0,fine-tuned,400,89,1.456
+CEBS at rest,20,0,fine-tuned,440,89,1.009
+CEBS at rest,20,0,fine-tuned,480,89,0.4041
+CEBS at rest,20,0,fine-tuned,520,89,0.6693
+CEBS at rest,20,0,fine-tuned,560,89,0.4222
+CEBS at rest,20,0,reads the clip,-200,89,0.7058
+CEBS at rest,20,0,reads the clip,-160,89,0.2714
+CEBS at rest,20,0,reads the clip,-120,89,0.525
+CEBS at rest,20,0,reads the clip,-80,89,1.163
+CEBS at rest,20,0,reads the clip,-40,89,3.775
+CEBS at rest,20,0,reads the clip,0,89,8.275
+CEBS at rest,20,0,reads the clip,40,89,12.65
+CEBS at rest,20,0,reads the clip,80,89,14.93
+CEBS at rest,20,0,reads the clip,120,89,3.333
+CEBS at rest,20,0,reads the clip,160,89,1.234
+CEBS at rest,20,0,reads the clip,200,89,1.374
+CEBS at rest,20,0,reads the clip,240,89,0.7758
+CEBS at rest,20,0,reads the clip,280,89,1.347
+CEBS at rest,20,0,reads the clip,320,89,0.7133
+CEBS at rest,20,0,reads the clip,360,89,5.632
+CEBS at rest,20,0,reads the clip,400,89,2.459
+CEBS at rest,20,0,reads the clip,440,89,6.717
+CEBS at rest,20,0,reads the clip,480,89,4.496
+CEBS at rest,20,0,reads the clip,520,89,3.51
+CEBS at rest,20,0,reads the clip,560,89,0.8335
+CEBS at rest,20,1,no clip,-200,89,2.087
+CEBS at rest,20,1,no clip,-160,89,2.436
+CEBS at rest,20,1,no clip,-120,89,7.329
+CEBS at rest,20,1,no clip,-80,89,8.723
+CEBS at rest,20,1,no clip,-40,89,42.01
+CEBS at rest,20,1,no clip,0,89,103.2
+CEBS at rest,20,1,no clip,40,89,171.4
+CEBS at rest,20,1,no clip,80,89,57.62
+CEBS at rest,20,1,no clip,120,89,10.65
+CEBS at rest,20,1,no clip,160,89,6.827
+CEBS at rest,20,1,no clip,200,89,5.848
+CEBS at rest,20,1,no clip,240,89,3.521
+CEBS at rest,20,1,no clip,280,89,9.027
+CEBS at rest,20,1,no clip,320,89,12.71
+CEBS at rest,20,1,no clip,360,89,13.93
+CEBS at rest,20,1,no clip,400,89,13.05
+CEBS at rest,20,1,no clip,440,89,10.17
+CEBS at rest,20,1,no clip,480,89,4.784
+CEBS at rest,20,1,no clip,520,89,4.352
+CEBS at rest,20,1,no clip,560,89,4.156
+CEBS at rest,20,1,fine-tuned,-200,89,0.4851
+CEBS at rest,20,1,fine-tuned,-160,89,0.4829
+CEBS at rest,20,1,fine-tuned,-120,89,1.722
+CEBS at rest,20,1,fine-tuned,-80,89,3.154
+CEBS at rest,20,1,fine-tuned,-40,89,7.435
+CEBS at rest,20,1,fine-tuned,0,89,27.18
+CEBS at rest,20,1,fine-tuned,40,89,48.09
+CEBS at rest,20,1,fine-tuned,80,89,22.92
+CEBS at rest,20,1,fine-tuned,120,89,6.611
+CEBS at rest,20,1,fine-tuned,160,89,5.123
+CEBS at rest,20,1,fine-tuned,200,89,2.061
+CEBS at rest,20,1,fine-tuned,240,89,1.501
+CEBS at rest,20,1,fine-tuned,280,89,1.615
+CEBS at rest,20,1,fine-tuned,320,89,2.07
+CEBS at rest,20,1,fine-tuned,360,89,2.322
+CEBS at rest,20,1,fine-tuned,400,89,1.788
+CEBS at rest,20,1,fine-tuned,440,89,2.015
+CEBS at rest,20,1,fine-tuned,480,89,0.5863
+CEBS at rest,20,1,fine-tuned,520,89,0.8307
+CEBS at rest,20,1,fine-tuned,560,89,0.5658
+CEBS at rest,20,1,reads the clip,-200,89,1.654
+CEBS at rest,20,1,reads the clip,-160,89,0.4433
+CEBS at rest,20,1,reads the clip,-120,89,0.8339
+CEBS at rest,20,1,reads the clip,-80,89,1.842
+CEBS at rest,20,1,reads the clip,-40,89,8.231
+CEBS at rest,20,1,reads the clip,0,89,14.85
+CEBS at rest,20,1,reads the clip,40,89,12.81
+CEBS at rest,20,1,reads the clip,80,89,18.64
+CEBS at rest,20,1,reads the clip,120,89,5.306
+CEBS at rest,20,1,reads the clip,160,89,1.419
+CEBS at rest,20,1,reads the clip,200,89,0.5068
+CEBS at rest,20,1,reads the clip,240,89,0.725
+CEBS at rest,20,1,reads the clip,280,89,0.5314
+CEBS at rest,20,1,reads the clip,320,89,0.9738
+CEBS at rest,20,1,reads the clip,360,89,7.105
+CEBS at rest,20,1,reads the clip,400,89,6.316
+CEBS at rest,20,1,reads the clip,440,89,12.9
+CEBS at rest,20,1,reads the clip,480,89,7.992
+CEBS at rest,20,1,reads the clip,520,89,4.786
+CEBS at rest,20,1,reads the clip,560,89,1.645
+CEBS at rest,20,2,no clip,-200,89,6.655
+CEBS at rest,20,2,no clip,-160,89,3.797
+CEBS at rest,20,2,no clip,-120,89,7.867
+CEBS at rest,20,2,no clip,-80,89,20.49
+CEBS at rest,20,2,no clip,-40,89,29.4
+CEBS at rest,20,2,no clip,0,89,299.4
+CEBS at rest,20,2,no clip,40,89,100.9
+CEBS at rest,20,2,no clip,80,89,91.22
+CEBS at rest,20,2,no clip,120,89,18.16
+CEBS at rest,20,2,no clip,160,89,18.08
+CEBS at rest,20,2,no clip,200,89,9.087
+CEBS at rest,20,2,no clip,240,89,7.634
+CEBS at rest,20,2,no clip,280,89,6.209
+CEBS at rest,20,2,no clip,320,89,27.13
+CEBS at rest,20,2,no clip,360,89,28.57
+CEBS at rest,20,2,no clip,400,89,24.54
+CEBS at rest,20,2,no clip,440,89,88.33
+CEBS at rest,20,2,no clip,480,89,40.77
+CEBS at rest,20,2,no clip,520,89,14.72
+CEBS at rest,20,2,no clip,560,89,18.63
+CEBS at rest,20,2,fine-tuned,-200,89,0.7385
+CEBS at rest,20,2,fine-tuned,-160,89,0.6008
+CEBS at rest,20,2,fine-tuned,-120,89,2.694
+CEBS at rest,20,2,fine-tuned,-80,89,3.931
+CEBS at rest,20,2,fine-tuned,-40,89,10.54
+CEBS at rest,20,2,fine-tuned,0,89,20.77
+CEBS at rest,20,2,fine-tuned,40,89,42.5
+CEBS at rest,20,2,fine-tuned,80,89,24.43
+CEBS at rest,20,2,fine-tuned,120,89,9.218
+CEBS at rest,20,2,fine-tuned,160,89,3.236
+CEBS at rest,20,2,fine-tuned,200,89,0.5256
+CEBS at rest,20,2,fine-tuned,240,89,0.5193
+CEBS at rest,20,2,fine-tuned,280,89,1.898
+CEBS at rest,20,2,fine-tuned,320,89,2.568
+CEBS at rest,20,2,fine-tuned,360,89,3.493
+CEBS at rest,20,2,fine-tuned,400,89,1.218
+CEBS at rest,20,2,fine-tuned,440,89,2.796
+CEBS at rest,20,2,fine-tuned,480,89,1.12
+CEBS at rest,20,2,fine-tuned,520,89,0.3599
+CEBS at rest,20,2,fine-tuned,560,89,0.2137
+CEBS at rest,20,2,reads the clip,-200,89,1.379
+CEBS at rest,20,2,reads the clip,-160,89,1.067
+CEBS at rest,20,2,reads the clip,-120,89,0.9416
+CEBS at rest,20,2,reads the clip,-80,89,3.064
+CEBS at rest,20,2,reads the clip,-40,89,7.812
+CEBS at rest,20,2,reads the clip,0,89,16.95
+CEBS at rest,20,2,reads the clip,40,89,15.16
+CEBS at rest,20,2,reads the clip,80,89,16.04
+CEBS at rest,20,2,reads the clip,120,89,2.164
+CEBS at rest,20,2,reads the clip,160,89,1.476
+CEBS at rest,20,2,reads the clip,200,89,0.378
+CEBS at rest,20,2,reads the clip,240,89,0.2483
+CEBS at rest,20,2,reads the clip,280,89,0.4634
+CEBS at rest,20,2,reads the clip,320,89,1.133
+CEBS at rest,20,2,reads the clip,360,89,3.876
+CEBS at rest,20,2,reads the clip,400,89,1.756
+CEBS at rest,20,2,reads the clip,440,89,3.795
+CEBS at rest,20,2,reads the clip,480,89,2.599
+CEBS at rest,20,2,reads the clip,520,89,1.866
+CEBS at rest,20,2,reads the clip,560,89,0.7019

@@ -1,0 +1,1135 @@
+data,subject,seed,model,region,beats,beat_r
+SensSmartTech at rest,12,0,reads the clip,nothing,35.33,0.9743
+SensSmartTech at rest,12,0,reads the clip,without the first group,35.33,-0.07655
+SensSmartTech at rest,12,0,reads the clip,without the second group,35.33,0.9741
+SensSmartTech at rest,12,0,reads the clip,without both,35.33,-0.03645
+SensSmartTech at rest,12,0,reads the clip,only the first group,35.33,0.9731
+SensSmartTech at rest,12,0,reads the clip,only the second group,35.33,-0.08924
+SensSmartTech at rest,12,0,reads the clip,only both,35.33,0.9734
+SensSmartTech after exercise,12,0,reads the clip,nothing,48.67,0.9284
+SensSmartTech after exercise,12,0,reads the clip,without the first group,48.67,-0.05074
+SensSmartTech after exercise,12,0,reads the clip,without the second group,48.67,0.896
+SensSmartTech after exercise,12,0,reads the clip,without both,48.67,-0.048
+SensSmartTech after exercise,12,0,reads the clip,only the first group,48.67,0.9255
+SensSmartTech after exercise,12,0,reads the clip,only the second group,48.67,-0.0171
+SensSmartTech after exercise,12,0,reads the clip,only both,48.67,0.9253
+SensSmartTech at rest,12,1,reads the clip,nothing,35.33,0.9763
+SensSmartTech at rest,12,1,reads the clip,without the first group,35.33,-0.07129
+SensSmartTech at rest,12,1,reads the clip,without the second group,35.33,0.9757
+SensSmartTech at rest,12,1,reads the clip,without both,35.33,-0.01608
+SensSmartTech at rest,12,1,reads the clip,only the first group,35.33,0.9735
+SensSmartTech at rest,12,1,reads the clip,only the second group,35.33,-0.08932
+SensSmartTech at rest,12,1,reads the clip,only both,35.33,0.974
+SensSmartTech after exercise,12,1,reads the clip,nothing,48.67,0.92
+SensSmartTech after exercise,12,1,reads the clip,without the first group,48.67,-0.002318
+SensSmartTech after exercise,12,1,reads the clip,without the second group,48.67,0.9028
+SensSmartTech after exercise,12,1,reads the clip,without both,48.67,-0.008622
+SensSmartTech after exercise,12,1,reads the clip,only the first group,48.67,0.9187
+SensSmartTech after exercise,12,1,reads the clip,only the second group,48.67,-0.02732
+SensSmartTech after exercise,12,1,reads the clip,only both,48.67,0.9188
+SensSmartTech at rest,12,2,reads the clip,nothing,35.33,0.9777
+SensSmartTech at rest,12,2,reads the clip,without the first group,35.33,-0.08001
+SensSmartTech at rest,12,2,reads the clip,without the second group,35.33,0.9773
+SensSmartTech at rest,12,2,reads the clip,without both,35.33,-0.00905
+SensSmartTech at rest,12,2,reads the clip,only the first group,35.33,0.9741
+SensSmartTech at rest,12,2,reads the clip,only the second group,35.33,-0.08816
+SensSmartTech at rest,12,2,reads the clip,only both,35.33,0.9747
+SensSmartTech after exercise,12,2,reads the clip,nothing,48.67,0.9223
+SensSmartTech after exercise,12,2,reads the clip,without the first group,48.67,-0.009553
+SensSmartTech after exercise,12,2,reads the clip,without the second group,48.67,0.9161
+SensSmartTech after exercise,12,2,reads the clip,without both,48.67,-0.009102
+SensSmartTech after exercise,12,2,reads the clip,only the first group,48.67,0.9185
+SensSmartTech after exercise,12,2,reads the clip,only the second group,48.67,-0.02363
+SensSmartTech after exercise,12,2,reads the clip,only both,48.67,0.9184
+SensSmartTech at rest,20,0,reads the clip,nothing,36.5,0.9278
+SensSmartTech at rest,20,0,reads the clip,without the first group,36.5,-0.02824
+SensSmartTech at rest,20,0,reads the clip,without the second group,36.5,0.9247
+SensSmartTech at rest,20,0,reads the clip,without both,36.5,-0.06508
+SensSmartTech at rest,20,0,reads the clip,only the first group,36.5,0.8974
+SensSmartTech at rest,20,0,reads the clip,only the second group,36.5,-0.04835
+SensSmartTech at rest,20,0,reads the clip,only both,36.5,0.9097
+SensSmartTech after exercise,20,0,reads the clip,nothing,43.62,0.3871
+SensSmartTech after exercise,20,0,reads the clip,without the first group,43.62,-0.004678
+SensSmartTech after exercise,20,0,reads the clip,without the second group,43.62,0.3865
+SensSmartTech after exercise,20,0,reads the clip,without both,43.62,0.00052
+SensSmartTech after exercise,20,0,reads the clip,only the first group,43.62,0.3478
+SensSmartTech after exercise,20,0,reads the clip,only the second group,43.62,-0.01966
+SensSmartTech after exercise,20,0,reads the clip,only both,43.62,0.3511
+SensSmartTech at rest,20,1,reads the clip,nothing,36.5,0.9519
+SensSmartTech at rest,20,1,reads the clip,without the first group,36.5,-0.0008982
+SensSmartTech at rest,20,1,reads the clip,without the second group,36.5,0.9495
+SensSmartTech at rest,20,1,reads the clip,without both,36.5,-0.03168
+SensSmartTech at rest,20,1,reads the clip,only the first group,36.5,0.9162
+SensSmartTech at rest,20,1,reads the clip,only the second group,36.5,-0.006369
+SensSmartTech at rest,20,1,reads the clip,only both,36.5,0.9186
+SensSmartTech after exercise,20,1,reads the clip,nothing,43.62,0.3242
+SensSmartTech after exercise,20,1,reads the clip,without the first group,43.62,0.001907
+SensSmartTech after exercise,20,1,reads the clip,without the second group,43.62,0.3213
+SensSmartTech after exercise,20,1,reads the clip,without both,43.62,-0.005627
+SensSmartTech after exercise,20,1,reads the clip,only the first group,43.62,0.2979
+SensSmartTech after exercise,20,1,reads the clip,only the second group,43.62,-0.01389
+SensSmartTech after exercise,20,1,reads the clip,only both,43.62,0.2941
+SensSmartTech at rest,20,2,reads the clip,nothing,36.5,0.9456
+SensSmartTech at rest,20,2,reads the clip,without the first group,36.5,-0.01826
+SensSmartTech at rest,20,2,reads the clip,without the second group,36.5,0.9404
+SensSmartTech at rest,20,2,reads the clip,without both,36.5,-0.02491
+SensSmartTech at rest,20,2,reads the clip,only the first group,36.5,0.9254
+SensSmartTech at rest,20,2,reads the clip,only the second group,36.5,-0.01107
+SensSmartTech at rest,20,2,reads the clip,only both,36.5,0.9269
+SensSmartTech after exercise,20,2,reads the clip,nothing,43.62,0.3106
+SensSmartTech after exercise,20,2,reads the clip,without the first group,43.62,-0.01286
+SensSmartTech after exercise,20,2,reads the clip,without the second group,43.62,0.3018
+SensSmartTech after exercise,20,2,reads the clip,without both,43.62,0.00554
+SensSmartTech after exercise,20,2,reads the clip,only the first group,43.62,0.2744
+SensSmartTech after exercise,20,2,reads the clip,only the second group,43.62,-0.03053
+SensSmartTech after exercise,20,2,reads the clip,only both,43.62,0.2761
+SensSmartTech at rest,28,0,reads the clip,nothing,33,0.8137
+SensSmartTech at rest,28,0,reads the clip,without the first group,33,-0.06189
+SensSmartTech at rest,28,0,reads the clip,without the second group,33,0.8265
+SensSmartTech at rest,28,0,reads the clip,without both,33,-0.08483
+SensSmartTech at rest,28,0,reads the clip,only the first group,33,0.7438
+SensSmartTech at rest,28,0,reads the clip,only the second group,33,-0.00254
+SensSmartTech at rest,28,0,reads the clip,only both,33,0.7689
+SensSmartTech after exercise,28,0,reads the clip,nothing,40.56,0.6479
+SensSmartTech after exercise,28,0,reads the clip,without the first group,40.56,-0.008515
+SensSmartTech after exercise,28,0,reads the clip,without the second group,40.56,0.6039
+SensSmartTech after exercise,28,0,reads the clip,without both,40.56,-0.02271
+SensSmartTech after exercise,28,0,reads the clip,only the first group,40.56,0.4467
+SensSmartTech after exercise,28,0,reads the clip,only the second group,40.56,0.006942
+SensSmartTech after exercise,28,0,reads the clip,only both,40.56,0.455
+SensSmartTech at rest,28,1,reads the clip,nothing,33,0.8582
+SensSmartTech at rest,28,1,reads the clip,without the first group,33,-0.05892
+SensSmartTech at rest,28,1,reads the clip,without the second group,33,0.8874
+SensSmartTech at rest,28,1,reads the clip,without both,33,-0.07714
+SensSmartTech at rest,28,1,reads the clip,only the first group,33,0.8142
+SensSmartTech at rest,28,1,reads the clip,only the second group,33,0.02517
+SensSmartTech at rest,28,1,reads the clip,only both,33,0.8369
+SensSmartTech after exercise,28,1,reads the clip,nothing,40.56,0.6045
+SensSmartTech after exercise,28,1,reads the clip,without the first group,40.56,-0.00667
+SensSmartTech after exercise,28,1,reads the clip,without the second group,40.56,0.5722
+SensSmartTech after exercise,28,1,reads the clip,without both,40.56,-0.01827
+SensSmartTech after exercise,28,1,reads the clip,only the first group,40.56,0.4561
+SensSmartTech after exercise,28,1,reads the clip,only the second group,40.56,-0.001602
+SensSmartTech after exercise,28,1,reads the clip,only both,40.56,0.4486
+SensSmartTech at rest,28,2,reads the clip,nothing,33,0.8963
+SensSmartTech at rest,28,2,reads the clip,without the first group,33,-0.03622
+SensSmartTech at rest,28,2,reads the clip,without the second group,33,0.911
+SensSmartTech at rest,28,2,reads the clip,without both,33,-0.05476
+SensSmartTech at rest,28,2,reads the clip,only the first group,33,0.8089
+SensSmartTech at rest,28,2,reads the clip,only the second group,33,0.02627
+SensSmartTech at rest,28,2,reads the clip,only both,33,0.8614
+SensSmartTech after exercise,28,2,reads the clip,nothing,40.56,0.5483
+SensSmartTech after exercise,28,2,reads the clip,without the first group,40.56,-0.01229
+SensSmartTech after exercise,28,2,reads the clip,without the second group,40.56,0.521
+SensSmartTech after exercise,28,2,reads the clip,without both,40.56,-0.01869
+SensSmartTech after exercise,28,2,reads the clip,only the first group,40.56,0.3288
+SensSmartTech after exercise,28,2,reads the clip,only the second group,40.56,-0.001559
+SensSmartTech after exercise,28,2,reads the clip,only both,40.56,0.3353
+SensSmartTech at rest,31,0,reads the clip,nothing,34.5,0.966
+SensSmartTech at rest,31,0,reads the clip,without the first group,34.5,-0.06784
+SensSmartTech at rest,31,0,reads the clip,without the second group,34.5,0.9655
+SensSmartTech at rest,31,0,reads the clip,without both,34.5,-0.03466
+SensSmartTech at rest,31,0,reads the clip,only the first group,34.5,0.9652
+SensSmartTech at rest,31,0,reads the clip,only the second group,34.5,-0.0447
+SensSmartTech at rest,31,0,reads the clip,only both,34.5,0.9663
+SensSmartTech after exercise,31,0,reads the clip,nothing,46.83,0.7655
+SensSmartTech after exercise,31,0,reads the clip,without the first group,46.83,-0.0609
+SensSmartTech after exercise,31,0,reads the clip,without the second group,46.83,0.7476
+SensSmartTech after exercise,31,0,reads the clip,without both,46.83,-0.07388
+SensSmartTech after exercise,31,0,reads the clip,only the first group,46.83,0.7449
+SensSmartTech after exercise,31,0,reads the clip,only the second group,46.83,-0.008195
+SensSmartTech after exercise,31,0,reads the clip,only both,46.83,0.7494
+SensSmartTech at rest,31,1,reads the clip,nothing,34.5,0.9668
+SensSmartTech at rest,31,1,reads the clip,without the first group,34.5,-0.07445
+SensSmartTech at rest,31,1,reads the clip,without the second group,34.5,0.9663
+SensSmartTech at rest,31,1,reads the clip,without both,34.5,-0.07018
+SensSmartTech at rest,31,1,reads the clip,only the first group,34.5,0.9662
+SensSmartTech at rest,31,1,reads the clip,only the second group,34.5,-0.01886
+SensSmartTech at rest,31,1,reads the clip,only both,34.5,0.9666
+SensSmartTech after exercise,31,1,reads the clip,nothing,46.83,0.787
+SensSmartTech after exercise,31,1,reads the clip,without the first group,46.83,-0.04334
+SensSmartTech after exercise,31,1,reads the clip,without the second group,46.83,0.7641
+SensSmartTech after exercise,31,1,reads the clip,without both,46.83,-0.06545
+SensSmartTech after exercise,31,1,reads the clip,only the first group,46.83,0.7684
+SensSmartTech after exercise,31,1,reads the clip,only the second group,46.83,0.00353
+SensSmartTech after exercise,31,1,reads the clip,only both,46.83,0.7734
+SensSmartTech at rest,31,2,reads the clip,nothing,34.5,0.9682
+SensSmartTech at rest,31,2,reads the clip,without the first group,34.5,-0.07417
+SensSmartTech at rest,31,2,reads the clip,without the second group,34.5,0.9692
+SensSmartTech at rest,31,2,reads the clip,without both,34.5,-0.04059
+SensSmartTech at rest,31,2,reads the clip,only the first group,34.5,0.9677
+SensSmartTech at rest,31,2,reads the clip,only the second group,34.5,-0.02967
+SensSmartTech at rest,31,2,reads the clip,only both,34.5,0.9675
+SensSmartTech after exercise,31,2,reads the clip,nothing,46.83,0.7916
+SensSmartTech after exercise,31,2,reads the clip,without the first group,46.83,-0.05393
+SensSmartTech after exercise,31,2,reads the clip,without the second group,46.83,0.7766
+SensSmartTech after exercise,31,2,reads the clip,without both,46.83,-0.07424
+SensSmartTech after exercise,31,2,reads the clip,only the first group,46.83,0.7609
+SensSmartTech after exercise,31,2,reads the clip,only the second group,46.83,0.001102
+SensSmartTech after exercise,31,2,reads the clip,only both,46.83,0.7643
+SensSmartTech at rest,19,0,reads the clip,nothing,42.5,0.9157
+SensSmartTech at rest,19,0,reads the clip,without the first group,42.5,-0.009624
+SensSmartTech at rest,19,0,reads the clip,without the second group,42.5,0.9135
+SensSmartTech at rest,19,0,reads the clip,without both,42.5,0.03159
+SensSmartTech at rest,19,0,reads the clip,only the first group,42.5,0.9099
+SensSmartTech at rest,19,0,reads the clip,only the second group,42.5,-0.04863
+SensSmartTech at rest,19,0,reads the clip,only both,42.5,0.9114
+SensSmartTech after exercise,19,0,reads the clip,nothing,44.88,0.8917
+SensSmartTech after exercise,19,0,reads the clip,without the first group,44.88,-0.07656
+SensSmartTech after exercise,19,0,reads the clip,without the second group,44.88,0.8893
+SensSmartTech after exercise,19,0,reads the clip,without both,44.88,-0.00693
+SensSmartTech after exercise,19,0,reads the clip,only the first group,44.88,0.885
+SensSmartTech after exercise,19,0,reads the clip,only the second group,44.88,-0.04138
+SensSmartTech after exercise,19,0,reads the clip,only both,44.88,0.8877
+SensSmartTech at rest,19,1,reads the clip,nothing,42.5,0.9113
+SensSmartTech at rest,19,1,reads the clip,without the first group,42.5,0.01183
+SensSmartTech at rest,19,1,reads the clip,without the second group,42.5,0.9106
+SensSmartTech at rest,19,1,reads the clip,without both,42.5,0.04624
+SensSmartTech at rest,19,1,reads the clip,only the first group,42.5,0.9084
+SensSmartTech at rest,19,1,reads the clip,only the second group,42.5,-0.03912
+SensSmartTech at rest,19,1,reads the clip,only both,42.5,0.9083
+SensSmartTech after exercise,19,1,reads the clip,nothing,44.88,0.9007
+SensSmartTech after exercise,19,1,reads the clip,without the first group,44.88,-0.02792
+SensSmartTech after exercise,19,1,reads the clip,without the second group,44.88,0.8992
+SensSmartTech after exercise,19,1,reads the clip,without both,44.88,-0.01168
+SensSmartTech after exercise,19,1,reads the clip,only the first group,44.88,0.8972
+SensSmartTech after exercise,19,1,reads the clip,only the second group,44.88,-0.01057
+SensSmartTech after exercise,19,1,reads the clip,only both,44.88,0.8976
+SensSmartTech at rest,19,2,reads the clip,nothing,42.5,0.9129
+SensSmartTech at rest,19,2,reads the clip,without the first group,42.5,0.009036
+SensSmartTech at rest,19,2,reads the clip,without the second group,42.5,0.9107
+SensSmartTech at rest,19,2,reads the clip,without both,42.5,0.05114
+SensSmartTech at rest,19,2,reads the clip,only the first group,42.5,0.9064
+SensSmartTech at rest,19,2,reads the clip,only the second group,42.5,-0.04112
+SensSmartTech at rest,19,2,reads the clip,only both,42.5,0.9065
+SensSmartTech after exercise,19,2,reads the clip,nothing,44.88,0.8996
+SensSmartTech after exercise,19,2,reads the clip,without the first group,44.88,-0.04733
+SensSmartTech after exercise,19,2,reads the clip,without the second group,44.88,0.8986
+SensSmartTech after exercise,19,2,reads the clip,without both,44.88,0.004303
+SensSmartTech after exercise,19,2,reads the clip,only the first group,44.88,0.8946
+SensSmartTech after exercise,19,2,reads the clip,only the second group,44.88,-0.02899
+SensSmartTech after exercise,19,2,reads the clip,only both,44.88,0.8953
+SensSmartTech at rest,9,0,reads the clip,nothing,30.5,0.946
+SensSmartTech at rest,9,0,reads the clip,without the first group,30.5,0.07073
+SensSmartTech at rest,9,0,reads the clip,without the second group,30.5,0.9426
+SensSmartTech at rest,9,0,reads the clip,without both,30.5,0.11
+SensSmartTech at rest,9,0,reads the clip,only the first group,30.5,0.9414
+SensSmartTech at rest,9,0,reads the clip,only the second group,30.5,-0.05012
+SensSmartTech at rest,9,0,reads the clip,only both,30.5,0.9466
+SensSmartTech after exercise,9,0,reads the clip,nothing,39,0.9101
+SensSmartTech after exercise,9,0,reads the clip,without the first group,39,-0.01369
+SensSmartTech after exercise,9,0,reads the clip,without the second group,39,0.913
+SensSmartTech after exercise,9,0,reads the clip,without both,39,-0.004946
+SensSmartTech after exercise,9,0,reads the clip,only the first group,39,0.9158
+SensSmartTech after exercise,9,0,reads the clip,only the second group,39,-0.00302
+SensSmartTech after exercise,9,0,reads the clip,only both,39,0.9148
+SensSmartTech at rest,9,1,reads the clip,nothing,30.5,0.9407
+SensSmartTech at rest,9,1,reads the clip,without the first group,30.5,0.05289
+SensSmartTech at rest,9,1,reads the clip,without the second group,30.5,0.9406
+SensSmartTech at rest,9,1,reads the clip,without both,30.5,0.08632
+SensSmartTech at rest,9,1,reads the clip,only the first group,30.5,0.9372
+SensSmartTech at rest,9,1,reads the clip,only the second group,30.5,-0.04309
+SensSmartTech at rest,9,1,reads the clip,only both,30.5,0.9354
+SensSmartTech after exercise,9,1,reads the clip,nothing,39,0.9131
+SensSmartTech after exercise,9,1,reads the clip,without the first group,39,-0.01029
+SensSmartTech after exercise,9,1,reads the clip,without the second group,39,0.9177
+SensSmartTech after exercise,9,1,reads the clip,without both,39,-0.01599
+SensSmartTech after exercise,9,1,reads the clip,only the first group,39,0.9194
+SensSmartTech after exercise,9,1,reads the clip,only the second group,39,0.004059
+SensSmartTech after exercise,9,1,reads the clip,only both,39,0.916
+SensSmartTech at rest,9,2,reads the clip,nothing,30.5,0.9417
+SensSmartTech at rest,9,2,reads the clip,without the first group,30.5,0.09624
+SensSmartTech at rest,9,2,reads the clip,without the second group,30.5,0.9412
+SensSmartTech at rest,9,2,reads the clip,without both,30.5,0.0778
+SensSmartTech at rest,9,2,reads the clip,only the first group,30.5,0.9392
+SensSmartTech at rest,9,2,reads the clip,only the second group,30.5,-0.01555
+SensSmartTech at rest,9,2,reads the clip,only both,30.5,0.9388
+SensSmartTech after exercise,9,2,reads the clip,nothing,39,0.9115
+SensSmartTech after exercise,9,2,reads the clip,without the first group,39,0.004193
+SensSmartTech after exercise,9,2,reads the clip,without the second group,39,0.914
+SensSmartTech after exercise,9,2,reads the clip,without both,39,-0.01131
+SensSmartTech after exercise,9,2,reads the clip,only the first group,39,0.9125
+SensSmartTech after exercise,9,2,reads the clip,only the second group,39,0.01719
+SensSmartTech after exercise,9,2,reads the clip,only both,39,0.9111
+SensSmartTech at rest,13,0,reads the clip,nothing,27.5,0.9708
+SensSmartTech at rest,13,0,reads the clip,without the first group,27.5,0.143
+SensSmartTech at rest,13,0,reads the clip,without the second group,27.5,0.9677
+SensSmartTech at rest,13,0,reads the clip,without both,27.5,0.09253
+SensSmartTech at rest,13,0,reads the clip,only the first group,27.5,0.947
+SensSmartTech at rest,13,0,reads the clip,only the second group,27.5,0.02895
+SensSmartTech at rest,13,0,reads the clip,only both,27.5,0.9578
+SensSmartTech after exercise,13,0,reads the clip,nothing,33,0.9018
+SensSmartTech after exercise,13,0,reads the clip,without the first group,33,0.11
+SensSmartTech after exercise,13,0,reads the clip,without the second group,33,0.8896
+SensSmartTech after exercise,13,0,reads the clip,without both,33,0.1475
+SensSmartTech after exercise,13,0,reads the clip,only the first group,33,0.8696
+SensSmartTech after exercise,13,0,reads the clip,only the second group,33,0.004651
+SensSmartTech after exercise,13,0,reads the clip,only both,33,0.8705
+SensSmartTech at rest,13,1,reads the clip,nothing,27.5,0.971
+SensSmartTech at rest,13,1,reads the clip,without the first group,27.5,0.06172
+SensSmartTech at rest,13,1,reads the clip,without the second group,27.5,0.9673
+SensSmartTech at rest,13,1,reads the clip,without both,27.5,0.04055
+SensSmartTech at rest,13,1,reads the clip,only the first group,27.5,0.9518
+SensSmartTech at rest,13,1,reads the clip,only the second group,27.5,0.04876
+SensSmartTech at rest,13,1,reads the clip,only both,27.5,0.9593
+SensSmartTech after exercise,13,1,reads the clip,nothing,33,0.9131
+SensSmartTech after exercise,13,1,reads the clip,without the first group,33,0.08554
+SensSmartTech after exercise,13,1,reads the clip,without the second group,33,0.9002
+SensSmartTech after exercise,13,1,reads the clip,without both,33,0.09163
+SensSmartTech after exercise,13,1,reads the clip,only the first group,33,0.883
+SensSmartTech after exercise,13,1,reads the clip,only the second group,33,0.002029
+SensSmartTech after exercise,13,1,reads the clip,only both,33,0.8856
+SensSmartTech at rest,13,2,reads the clip,nothing,27.5,0.9702
+SensSmartTech at rest,13,2,reads the clip,without the first group,27.5,0.1915
+SensSmartTech at rest,13,2,reads the clip,without the second group,27.5,0.9687
+SensSmartTech at rest,13,2,reads the clip,without both,27.5,0.06346
+SensSmartTech at rest,13,2,reads the clip,only the first group,27.5,0.9444
+SensSmartTech at rest,13,2,reads the clip,only the second group,27.5,0.1011
+SensSmartTech at rest,13,2,reads the clip,only both,27.5,0.9523
+SensSmartTech after exercise,13,2,reads the clip,nothing,33,0.8885
+SensSmartTech after exercise,13,2,reads the clip,without the first group,33,0.1006
+SensSmartTech after exercise,13,2,reads the clip,without the second group,33,0.8766
+SensSmartTech after exercise,13,2,reads the clip,without both,33,0.09896
+SensSmartTech after exercise,13,2,reads the clip,only the first group,33,0.8526
+SensSmartTech after exercise,13,2,reads the clip,only the second group,33,0.015
+SensSmartTech after exercise,13,2,reads the clip,only both,33,0.8548
+SensSmartTech at rest,27,0,reads the clip,nothing,33.5,0.9232
+SensSmartTech at rest,27,0,reads the clip,without the first group,33.5,0.05231
+SensSmartTech at rest,27,0,reads the clip,without the second group,33.5,0.9234
+SensSmartTech at rest,27,0,reads the clip,without both,33.5,-0.02782
+SensSmartTech at rest,27,0,reads the clip,only the first group,33.5,0.9163
+SensSmartTech at rest,27,0,reads the clip,only the second group,33.5,0.02322
+SensSmartTech at rest,27,0,reads the clip,only both,33.5,0.9173
+SensSmartTech after exercise,27,0,reads the clip,nothing,44.64,0.8697
+SensSmartTech after exercise,27,0,reads the clip,without the first group,44.64,-0.007293
+SensSmartTech after exercise,27,0,reads the clip,without the second group,44.64,0.8682
+SensSmartTech after exercise,27,0,reads the clip,without both,44.64,-0.04047
+SensSmartTech after exercise,27,0,reads the clip,only the first group,44.64,0.8655
+SensSmartTech after exercise,27,0,reads the clip,only the second group,44.64,0.009362
+SensSmartTech after exercise,27,0,reads the clip,only both,44.64,0.8644
+SensSmartTech at rest,27,1,reads the clip,nothing,33.5,0.9145
+SensSmartTech at rest,27,1,reads the clip,without the first group,33.5,0.04479
+SensSmartTech at rest,27,1,reads the clip,without the second group,33.5,0.9136
+SensSmartTech at rest,27,1,reads the clip,without both,33.5,-0.0597
+SensSmartTech at rest,27,1,reads the clip,only the first group,33.5,0.9038
+SensSmartTech at rest,27,1,reads the clip,only the second group,33.5,0.0003625
+SensSmartTech at rest,27,1,reads the clip,only both,33.5,0.9078
+SensSmartTech after exercise,27,1,reads the clip,nothing,44.64,0.8711
+SensSmartTech after exercise,27,1,reads the clip,without the first group,44.64,-0.02227
+SensSmartTech after exercise,27,1,reads the clip,without the second group,44.64,0.8697
+SensSmartTech after exercise,27,1,reads the clip,without both,44.64,-0.05632
+SensSmartTech after exercise,27,1,reads the clip,only the first group,44.64,0.8765
+SensSmartTech after exercise,27,1,reads the clip,only the second group,44.64,0.02691
+SensSmartTech after exercise,27,1,reads the clip,only both,44.64,0.8764
+SensSmartTech at rest,27,2,reads the clip,nothing,33.5,0.9223
+SensSmartTech at rest,27,2,reads the clip,without the first group,33.5,0.04264
+SensSmartTech at rest,27,2,reads the clip,without the second group,33.5,0.922
+SensSmartTech at rest,27,2,reads the clip,without both,33.5,-0.01981
+SensSmartTech at rest,27,2,reads the clip,only the first group,33.5,0.9175
+SensSmartTech at rest,27,2,reads the clip,only the second group,33.5,0.02328
+SensSmartTech at rest,27,2,reads the clip,only both,33.5,0.9183
+SensSmartTech after exercise,27,2,reads the clip,nothing,44.64,0.8568
+SensSmartTech after exercise,27,2,reads the clip,without the first group,44.64,-0.02869
+SensSmartTech after exercise,27,2,reads the clip,without the second group,44.64,0.8549
+SensSmartTech after exercise,27,2,reads the clip,without both,44.64,-0.06961
+SensSmartTech after exercise,27,2,reads the clip,only the first group,44.64,0.8609
+SensSmartTech after exercise,27,2,reads the clip,only the second group,44.64,-0.000407
+SensSmartTech after exercise,27,2,reads the clip,only both,44.64,0.8619
+SensSmartTech at rest,11,0,reads the clip,nothing,40.5,0.9604
+SensSmartTech at rest,11,0,reads the clip,without the first group,40.5,0.0207
+SensSmartTech at rest,11,0,reads the clip,without the second group,40.5,0.9609
+SensSmartTech at rest,11,0,reads the clip,without both,40.5,0.009634
+SensSmartTech at rest,11,0,reads the clip,only the first group,40.5,0.9601
+SensSmartTech at rest,11,0,reads the clip,only the second group,40.5,-0.04177
+SensSmartTech at rest,11,0,reads the clip,only both,40.5,0.9596
+SensSmartTech after exercise,11,0,reads the clip,nothing,44.43,0.9052
+SensSmartTech after exercise,11,0,reads the clip,without the first group,44.43,-0.008337
+SensSmartTech after exercise,11,0,reads the clip,without the second group,44.43,0.9062
+SensSmartTech after exercise,11,0,reads the clip,without both,44.43,-0.0246
+SensSmartTech after exercise,11,0,reads the clip,only the first group,44.43,0.905
+SensSmartTech after exercise,11,0,reads the clip,only the second group,44.43,-0.006564
+SensSmartTech after exercise,11,0,reads the clip,only both,44.43,0.9048
+SensSmartTech at rest,11,1,reads the clip,nothing,40.5,0.9582
+SensSmartTech at rest,11,1,reads the clip,without the first group,40.5,0.03612
+SensSmartTech at rest,11,1,reads the clip,without the second group,40.5,0.9565
+SensSmartTech at rest,11,1,reads the clip,without both,40.5,0.03566
+SensSmartTech at rest,11,1,reads the clip,only the first group,40.5,0.9552
+SensSmartTech at rest,11,1,reads the clip,only the second group,40.5,-0.03616
+SensSmartTech at rest,11,1,reads the clip,only both,40.5,0.9564
+SensSmartTech after exercise,11,1,reads the clip,nothing,44.43,0.9192
+SensSmartTech after exercise,11,1,reads the clip,without the first group,44.43,0.008907
+SensSmartTech after exercise,11,1,reads the clip,without the second group,44.43,0.9189
+SensSmartTech after exercise,11,1,reads the clip,without both,44.43,-0.01276
+SensSmartTech after exercise,11,1,reads the clip,only the first group,44.43,0.9192
+SensSmartTech after exercise,11,1,reads the clip,only the second group,44.43,-0.001805
+SensSmartTech after exercise,11,1,reads the clip,only both,44.43,0.9194
+SensSmartTech at rest,11,2,reads the clip,nothing,40.5,0.9547
+SensSmartTech at rest,11,2,reads the clip,without the first group,40.5,0.02605
+SensSmartTech at rest,11,2,reads the clip,without the second group,40.5,0.9535
+SensSmartTech at rest,11,2,reads the clip,without both,40.5,0.0164
+SensSmartTech at rest,11,2,reads the clip,only the first group,40.5,0.9527
+SensSmartTech at rest,11,2,reads the clip,only the second group,40.5,-0.02023
+SensSmartTech at rest,11,2,reads the clip,only both,40.5,0.9537
+SensSmartTech after exercise,11,2,reads the clip,nothing,44.43,0.9148
+SensSmartTech after exercise,11,2,reads the clip,without the first group,44.43,0.003553
+SensSmartTech after exercise,11,2,reads the clip,without the second group,44.43,0.9143
+SensSmartTech after exercise,11,2,reads the clip,without both,44.43,-0.0002231
+SensSmartTech after exercise,11,2,reads the clip,only the first group,44.43,0.9126
+SensSmartTech after exercise,11,2,reads the clip,only the second group,44.43,0.004957
+SensSmartTech after exercise,11,2,reads the clip,only both,44.43,0.9129
+SensSmartTech at rest,24,0,reads the clip,nothing,38.5,0.9207
+SensSmartTech at rest,24,0,reads the clip,without the first group,38.5,-0.148
+SensSmartTech at rest,24,0,reads the clip,without the second group,38.5,0.9189
+SensSmartTech at rest,24,0,reads the clip,without both,38.5,-0.1134
+SensSmartTech at rest,24,0,reads the clip,only the first group,38.5,0.9198
+SensSmartTech at rest,24,0,reads the clip,only the second group,38.5,-0.07397
+SensSmartTech at rest,24,0,reads the clip,only both,38.5,0.9245
+SensSmartTech after exercise,24,0,reads the clip,nothing,45.8,0.696
+SensSmartTech after exercise,24,0,reads the clip,without the first group,45.8,-0.006602
+SensSmartTech after exercise,24,0,reads the clip,without the second group,45.8,0.6892
+SensSmartTech after exercise,24,0,reads the clip,without both,45.8,-0.01783
+SensSmartTech after exercise,24,0,reads the clip,only the first group,45.8,0.6935
+SensSmartTech after exercise,24,0,reads the clip,only the second group,45.8,-0.003918
+SensSmartTech after exercise,24,0,reads the clip,only both,45.8,0.696
+SensSmartTech at rest,24,1,reads the clip,nothing,38.5,0.9318
+SensSmartTech at rest,24,1,reads the clip,without the first group,38.5,-0.1311
+SensSmartTech at rest,24,1,reads the clip,without the second group,38.5,0.9309
+SensSmartTech at rest,24,1,reads the clip,without both,38.5,-0.1134
+SensSmartTech at rest,24,1,reads the clip,only the first group,38.5,0.9275
+SensSmartTech at rest,24,1,reads the clip,only the second group,38.5,-0.05842
+SensSmartTech at rest,24,1,reads the clip,only both,38.5,0.9301
+SensSmartTech after exercise,24,1,reads the clip,nothing,45.8,0.7644
+SensSmartTech after exercise,24,1,reads the clip,without the first group,45.8,-0.00251
+SensSmartTech after exercise,24,1,reads the clip,without the second group,45.8,0.7613
+SensSmartTech after exercise,24,1,reads the clip,without both,45.8,-0.002545
+SensSmartTech after exercise,24,1,reads the clip,only the first group,45.8,0.7679
+SensSmartTech after exercise,24,1,reads the clip,only the second group,45.8,0.002254
+SensSmartTech after exercise,24,1,reads the clip,only both,45.8,0.7688
+SensSmartTech at rest,24,2,reads the clip,nothing,38.5,0.9272
+SensSmartTech at rest,24,2,reads the clip,without the first group,38.5,-0.1448
+SensSmartTech at rest,24,2,reads the clip,without the second group,38.5,0.9275
+SensSmartTech at rest,24,2,reads the clip,without both,38.5,-0.1176
+SensSmartTech at rest,24,2,reads the clip,only the first group,38.5,0.9317
+SensSmartTech at rest,24,2,reads the clip,only the second group,38.5,-0.06071
+SensSmartTech at rest,24,2,reads the clip,only both,38.5,0.9335
+SensSmartTech after exercise,24,2,reads the clip,nothing,45.8,0.7213
+SensSmartTech after exercise,24,2,reads the clip,without the first group,45.8,-0.0003064
+SensSmartTech after exercise,24,2,reads the clip,without the second group,45.8,0.7115
+SensSmartTech after exercise,24,2,reads the clip,without both,45.8,-0.01376
+SensSmartTech after exercise,24,2,reads the clip,only the first group,45.8,0.7285
+SensSmartTech after exercise,24,2,reads the clip,only the second group,45.8,-0.01528
+SensSmartTech after exercise,24,2,reads the clip,only both,45.8,0.7299
+SensSmartTech at rest,14,0,reads the clip,nothing,36.5,0.8458
+SensSmartTech at rest,14,0,reads the clip,without the first group,36.5,-0.02731
+SensSmartTech at rest,14,0,reads the clip,without the second group,36.5,0.8598
+SensSmartTech at rest,14,0,reads the clip,without both,36.5,0.0671
+SensSmartTech at rest,14,0,reads the clip,only the first group,36.5,0.8631
+SensSmartTech at rest,14,0,reads the clip,only the second group,36.5,-0.1558
+SensSmartTech at rest,14,0,reads the clip,only both,36.5,0.8467
+SensSmartTech after exercise,14,0,reads the clip,nothing,39,0.899
+SensSmartTech after exercise,14,0,reads the clip,without the first group,39,-0.1312
+SensSmartTech after exercise,14,0,reads the clip,without the second group,39,0.9049
+SensSmartTech after exercise,14,0,reads the clip,without both,39,0.09893
+SensSmartTech after exercise,14,0,reads the clip,only the first group,39,0.8976
+SensSmartTech after exercise,14,0,reads the clip,only the second group,39,-0.1339
+SensSmartTech after exercise,14,0,reads the clip,only both,39,0.8921
+SensSmartTech at rest,14,1,reads the clip,nothing,36.5,0.8374
+SensSmartTech at rest,14,1,reads the clip,without the first group,36.5,-0.1014
+SensSmartTech at rest,14,1,reads the clip,without the second group,36.5,0.849
+SensSmartTech at rest,14,1,reads the clip,without both,36.5,0.03212
+SensSmartTech at rest,14,1,reads the clip,only the first group,36.5,0.8651
+SensSmartTech at rest,14,1,reads the clip,only the second group,36.5,-0.1605
+SensSmartTech at rest,14,1,reads the clip,only both,36.5,0.8552
+SensSmartTech after exercise,14,1,reads the clip,nothing,39,0.9151
+SensSmartTech after exercise,14,1,reads the clip,without the first group,39,-0.1369
+SensSmartTech after exercise,14,1,reads the clip,without the second group,39,0.9208
+SensSmartTech after exercise,14,1,reads the clip,without both,39,0.06356
+SensSmartTech after exercise,14,1,reads the clip,only the first group,39,0.9183
+SensSmartTech after exercise,14,1,reads the clip,only the second group,39,-0.1365
+SensSmartTech after exercise,14,1,reads the clip,only both,39,0.9138
+SensSmartTech at rest,14,2,reads the clip,nothing,36.5,0.8323
+SensSmartTech at rest,14,2,reads the clip,without the first group,36.5,-0.07075
+SensSmartTech at rest,14,2,reads the clip,without the second group,36.5,0.8379
+SensSmartTech at rest,14,2,reads the clip,without both,36.5,0.006586
+SensSmartTech at rest,14,2,reads the clip,only the first group,36.5,0.8458
+SensSmartTech at rest,14,2,reads the clip,only the second group,36.5,-0.1292
+SensSmartTech at rest,14,2,reads the clip,only both,36.5,0.8347
+SensSmartTech after exercise,14,2,reads the clip,nothing,39,0.91
+SensSmartTech after exercise,14,2,reads the clip,without the first group,39,-0.1529
+SensSmartTech after exercise,14,2,reads the clip,without the second group,39,0.9119
+SensSmartTech after exercise,14,2,reads the clip,without both,39,0.03151
+SensSmartTech after exercise,14,2,reads the clip,only the first group,39,0.9092
+SensSmartTech after exercise,14,2,reads the clip,only the second group,39,-0.1253
+SensSmartTech after exercise,14,2,reads the clip,only both,39,0.9065
+SensSmartTech at rest,22,0,reads the clip,nothing,39.5,0.8097
+SensSmartTech at rest,22,0,reads the clip,without the first group,39.5,-0.05677
+SensSmartTech at rest,22,0,reads the clip,without the second group,39.5,0.8096
+SensSmartTech at rest,22,0,reads the clip,without both,39.5,-0.04889
+SensSmartTech at rest,22,0,reads the clip,only the first group,39.5,0.8072
+SensSmartTech at rest,22,0,reads the clip,only the second group,39.5,0.007776
+SensSmartTech at rest,22,0,reads the clip,only both,39.5,0.809
+SensSmartTech after exercise,22,0,reads the clip,nothing,36.62,0.5696
+SensSmartTech after exercise,22,0,reads the clip,without the first group,36.62,0.05506
+SensSmartTech after exercise,22,0,reads the clip,without the second group,36.62,0.4833
+SensSmartTech after exercise,22,0,reads the clip,without both,36.62,0.01567
+SensSmartTech after exercise,22,0,reads the clip,only the first group,36.62,0.4255
+SensSmartTech after exercise,22,0,reads the clip,only the second group,36.62,0.0326
+SensSmartTech after exercise,22,0,reads the clip,only both,36.62,0.4112
+SensSmartTech at rest,22,1,reads the clip,nothing,39.5,0.807
+SensSmartTech at rest,22,1,reads the clip,without the first group,39.5,-0.09559
+SensSmartTech at rest,22,1,reads the clip,without the second group,39.5,0.8079
+SensSmartTech at rest,22,1,reads the clip,without both,39.5,-0.1044
+SensSmartTech at rest,22,1,reads the clip,only the first group,39.5,0.8091
+SensSmartTech at rest,22,1,reads the clip,only the second group,39.5,-0.002677
+SensSmartTech at rest,22,1,reads the clip,only both,39.5,0.8095
+SensSmartTech after exercise,22,1,reads the clip,nothing,36.62,0.5711
+SensSmartTech after exercise,22,1,reads the clip,without the first group,36.62,0.06261
+SensSmartTech after exercise,22,1,reads the clip,without the second group,36.62,0.489
+SensSmartTech after exercise,22,1,reads the clip,without both,36.62,0.01284
+SensSmartTech after exercise,22,1,reads the clip,only the first group,36.62,0.4274
+SensSmartTech after exercise,22,1,reads the clip,only the second group,36.62,0.03947
+SensSmartTech after exercise,22,1,reads the clip,only both,36.62,0.4206
+SensSmartTech at rest,22,2,reads the clip,nothing,39.5,0.7964
+SensSmartTech at rest,22,2,reads the clip,without the first group,39.5,-0.07042
+SensSmartTech at rest,22,2,reads the clip,without the second group,39.5,0.7968
+SensSmartTech at rest,22,2,reads the clip,without both,39.5,-0.086
+SensSmartTech at rest,22,2,reads the clip,only the first group,39.5,0.7967
+SensSmartTech at rest,22,2,reads the clip,only the second group,39.5,0.01586
+SensSmartTech at rest,22,2,reads the clip,only both,39.5,0.7986
+SensSmartTech after exercise,22,2,reads the clip,nothing,36.62,0.5826
+SensSmartTech after exercise,22,2,reads the clip,without the first group,36.62,0.0694
+SensSmartTech after exercise,22,2,reads the clip,without the second group,36.62,0.5035
+SensSmartTech after exercise,22,2,reads the clip,without both,36.62,0.01254
+SensSmartTech after exercise,22,2,reads the clip,only the first group,36.62,0.4294
+SensSmartTech after exercise,22,2,reads the clip,only the second group,36.62,0.03154
+SensSmartTech after exercise,22,2,reads the clip,only both,36.62,0.4173
+SensSmartTech at rest,25,0,reads the clip,nothing,28.5,0.9158
+SensSmartTech at rest,25,0,reads the clip,without the first group,28.5,0.00945
+SensSmartTech at rest,25,0,reads the clip,without the second group,28.5,0.9138
+SensSmartTech at rest,25,0,reads the clip,without both,28.5,0.03385
+SensSmartTech at rest,25,0,reads the clip,only the first group,28.5,0.8888
+SensSmartTech at rest,25,0,reads the clip,only the second group,28.5,-0.00195
+SensSmartTech at rest,25,0,reads the clip,only both,28.5,0.9015
+SensSmartTech after exercise,25,0,reads the clip,nothing,35.6,0.8441
+SensSmartTech after exercise,25,0,reads the clip,without the first group,35.6,-0.1359
+SensSmartTech after exercise,25,0,reads the clip,without the second group,35.6,0.8381
+SensSmartTech after exercise,25,0,reads the clip,without both,35.6,-0.01707
+SensSmartTech after exercise,25,0,reads the clip,only the first group,35.6,0.7897
+SensSmartTech after exercise,25,0,reads the clip,only the second group,35.6,-0.1031
+SensSmartTech after exercise,25,0,reads the clip,only both,35.6,0.7613
+SensSmartTech at rest,25,1,reads the clip,nothing,28.5,0.9169
+SensSmartTech at rest,25,1,reads the clip,without the first group,28.5,0.2097
+SensSmartTech at rest,25,1,reads the clip,without the second group,28.5,0.9127
+SensSmartTech at rest,25,1,reads the clip,without both,28.5,0.004333
+SensSmartTech at rest,25,1,reads the clip,only the first group,28.5,0.8801
+SensSmartTech at rest,25,1,reads the clip,only the second group,28.5,0.1633
+SensSmartTech at rest,25,1,reads the clip,only both,28.5,0.9027
+SensSmartTech after exercise,25,1,reads the clip,nothing,35.6,0.85
+SensSmartTech after exercise,25,1,reads the clip,without the first group,35.6,-0.08348
+SensSmartTech after exercise,25,1,reads the clip,without the second group,35.6,0.8432
+SensSmartTech after exercise,25,1,reads the clip,without both,35.6,-0.000499
+SensSmartTech after exercise,25,1,reads the clip,only the first group,35.6,0.8026
+SensSmartTech after exercise,25,1,reads the clip,only the second group,35.6,-0.0772
+SensSmartTech after exercise,25,1,reads the clip,only both,35.6,0.7772
+SensSmartTech at rest,25,2,reads the clip,nothing,28.5,0.9158
+SensSmartTech at rest,25,2,reads the clip,without the first group,28.5,0.2317
+SensSmartTech at rest,25,2,reads the clip,without the second group,28.5,0.9147
+SensSmartTech at rest,25,2,reads the clip,without both,28.5,0.04578
+SensSmartTech at rest,25,2,reads the clip,only the first group,28.5,0.8783
+SensSmartTech at rest,25,2,reads the clip,only the second group,28.5,0.1807
+SensSmartTech at rest,25,2,reads the clip,only both,28.5,0.8934
+SensSmartTech after exercise,25,2,reads the clip,nothing,35.6,0.8651
+SensSmartTech after exercise,25,2,reads the clip,without the first group,35.6,-0.09584
+SensSmartTech after exercise,25,2,reads the clip,without the second group,35.6,0.8584
+SensSmartTech after exercise,25,2,reads the clip,without both,35.6,-0.03218
+SensSmartTech after exercise,25,2,reads the clip,only the first group,35.6,0.8202
+SensSmartTech after exercise,25,2,reads the clip,only the second group,35.6,-0.07287
+SensSmartTech after exercise,25,2,reads the clip,only both,35.6,0.7914
+SensSmartTech at rest,23,0,reads the clip,nothing,37,0.9864
+SensSmartTech at rest,23,0,reads the clip,without the first group,37,-0.2197
+SensSmartTech at rest,23,0,reads the clip,without the second group,37,0.9871
+SensSmartTech at rest,23,0,reads the clip,without both,37,-0.007339
+SensSmartTech at rest,23,0,reads the clip,only the first group,37,0.9873
+SensSmartTech at rest,23,0,reads the clip,only the second group,37,-0.1982
+SensSmartTech at rest,23,0,reads the clip,only both,37,0.9869
+SensSmartTech after exercise,23,0,reads the clip,nothing,42.5,0.9582
+SensSmartTech after exercise,23,0,reads the clip,without the first group,42.5,-0.1065
+SensSmartTech after exercise,23,0,reads the clip,without the second group,42.5,0.9575
+SensSmartTech after exercise,23,0,reads the clip,without both,42.5,-0.04585
+SensSmartTech after exercise,23,0,reads the clip,only the first group,42.5,0.9521
+SensSmartTech after exercise,23,0,reads the clip,only the second group,42.5,-0.01493
+SensSmartTech after exercise,23,0,reads the clip,only both,42.5,0.953
+SensSmartTech at rest,23,1,reads the clip,nothing,37,0.9825
+SensSmartTech at rest,23,1,reads the clip,without the first group,37,-0.1913
+SensSmartTech at rest,23,1,reads the clip,without the second group,37,0.9817
+SensSmartTech at rest,23,1,reads the clip,without both,37,-0.04179
+SensSmartTech at rest,23,1,reads the clip,only the first group,37,0.9812
+SensSmartTech at rest,23,1,reads the clip,only the second group,37,-0.1241
+SensSmartTech at rest,23,1,reads the clip,only both,37,0.9824
+SensSmartTech after exercise,23,1,reads the clip,nothing,42.5,0.9524
+SensSmartTech after exercise,23,1,reads the clip,without the first group,42.5,-0.1366
+SensSmartTech after exercise,23,1,reads the clip,without the second group,42.5,0.9518
+SensSmartTech after exercise,23,1,reads the clip,without both,42.5,-0.08988
+SensSmartTech after exercise,23,1,reads the clip,only the first group,42.5,0.9475
+SensSmartTech after exercise,23,1,reads the clip,only the second group,42.5,-0.02603
+SensSmartTech after exercise,23,1,reads the clip,only both,42.5,0.9481
+SensSmartTech at rest,23,2,reads the clip,nothing,37,0.9861
+SensSmartTech at rest,23,2,reads the clip,without the first group,37,-0.2262
+SensSmartTech at rest,23,2,reads the clip,without the second group,37,0.9867
+SensSmartTech at rest,23,2,reads the clip,without both,37,-0.0429
+SensSmartTech at rest,23,2,reads the clip,only the first group,37,0.9869
+SensSmartTech at rest,23,2,reads the clip,only the second group,37,-0.1097
+SensSmartTech at rest,23,2,reads the clip,only both,37,0.9865
+SensSmartTech after exercise,23,2,reads the clip,nothing,42.5,0.9564
+SensSmartTech after exercise,23,2,reads the clip,without the first group,42.5,-0.141
+SensSmartTech after exercise,23,2,reads the clip,without the second group,42.5,0.9567
+SensSmartTech after exercise,23,2,reads the clip,without both,42.5,-0.09866
+SensSmartTech after exercise,23,2,reads the clip,only the first group,42.5,0.9529
+SensSmartTech after exercise,23,2,reads the clip,only the second group,42.5,-0.0133
+SensSmartTech after exercise,23,2,reads the clip,only both,42.5,0.9538
+SensSmartTech at rest,7,0,reads the clip,nothing,30.5,0.9787
+SensSmartTech at rest,7,0,reads the clip,without the first group,30.5,-0.069
+SensSmartTech at rest,7,0,reads the clip,without the second group,30.5,0.974
+SensSmartTech at rest,7,0,reads the clip,without both,30.5,-0.09046
+SensSmartTech at rest,7,0,reads the clip,only the first group,30.5,0.9548
+SensSmartTech at rest,7,0,reads the clip,only the second group,30.5,-0.04328
+SensSmartTech at rest,7,0,reads the clip,only both,30.5,0.9621
+SensSmartTech after exercise,7,0,reads the clip,nothing,41,0.5203
+SensSmartTech after exercise,7,0,reads the clip,without the first group,41,0.007888
+SensSmartTech after exercise,7,0,reads the clip,without the second group,41,0.5032
+SensSmartTech after exercise,7,0,reads the clip,without both,41,0.0611
+SensSmartTech after exercise,7,0,reads the clip,only the first group,41,0.5052
+SensSmartTech after exercise,7,0,reads the clip,only the second group,41,-0.01134
+SensSmartTech after exercise,7,0,reads the clip,only both,41,0.5116
+SensSmartTech at rest,7,1,reads the clip,nothing,30.5,0.9818
+SensSmartTech at rest,7,1,reads the clip,without the first group,30.5,-0.07376
+SensSmartTech at rest,7,1,reads the clip,without the second group,30.5,0.9792
+SensSmartTech at rest,7,1,reads the clip,without both,30.5,-0.09834
+SensSmartTech at rest,7,1,reads the clip,only the first group,30.5,0.9697
+SensSmartTech at rest,7,1,reads the clip,only the second group,30.5,-0.0575
+SensSmartTech at rest,7,1,reads the clip,only both,30.5,0.9711
+SensSmartTech after exercise,7,1,reads the clip,nothing,41,0.5281
+SensSmartTech after exercise,7,1,reads the clip,without the first group,41,0.05349
+SensSmartTech after exercise,7,1,reads the clip,without the second group,41,0.5068
+SensSmartTech after exercise,7,1,reads the clip,without both,41,0.06879
+SensSmartTech after exercise,7,1,reads the clip,only the first group,41,0.5423
+SensSmartTech after exercise,7,1,reads the clip,only the second group,41,0.005169
+SensSmartTech after exercise,7,1,reads the clip,only both,41,0.5455
+SensSmartTech at rest,7,2,reads the clip,nothing,30.5,0.9792
+SensSmartTech at rest,7,2,reads the clip,without the first group,30.5,-0.08345
+SensSmartTech at rest,7,2,reads the clip,without the second group,30.5,0.9781
+SensSmartTech at rest,7,2,reads the clip,without both,30.5,-0.09589
+SensSmartTech at rest,7,2,reads the clip,only the first group,30.5,0.9692
+SensSmartTech at rest,7,2,reads the clip,only the second group,30.5,0.04621
+SensSmartTech at rest,7,2,reads the clip,only both,30.5,0.9702
+SensSmartTech after exercise,7,2,reads the clip,nothing,41,0.5183
+SensSmartTech after exercise,7,2,reads the clip,without the first group,41,-0.02753
+SensSmartTech after exercise,7,2,reads the clip,without the second group,41,0.5059
+SensSmartTech after exercise,7,2,reads the clip,without both,41,0.0653
+SensSmartTech after exercise,7,2,reads the clip,only the first group,41,0.5272
+SensSmartTech after exercise,7,2,reads the clip,only the second group,41,-0.03596
+SensSmartTech after exercise,7,2,reads the clip,only both,41,0.5297
+SensSmartTech at rest,32,0,reads the clip,nothing,31,0.9515
+SensSmartTech at rest,32,0,reads the clip,without the first group,31,-0.06305
+SensSmartTech at rest,32,0,reads the clip,without the second group,31,0.9571
+SensSmartTech at rest,32,0,reads the clip,without both,31,-0.09094
+SensSmartTech at rest,32,0,reads the clip,only the first group,31,0.96
+SensSmartTech at rest,32,0,reads the clip,only the second group,31,-0.001796
+SensSmartTech at rest,32,0,reads the clip,only both,31,0.955
+SensSmartTech after exercise,32,0,reads the clip,nothing,43.4,0.8032
+SensSmartTech after exercise,32,0,reads the clip,without the first group,43.4,-0.02631
+SensSmartTech after exercise,32,0,reads the clip,without the second group,43.4,0.7898
+SensSmartTech after exercise,32,0,reads the clip,without both,43.4,-0.03268
+SensSmartTech after exercise,32,0,reads the clip,only the first group,43.4,0.801
+SensSmartTech after exercise,32,0,reads the clip,only the second group,43.4,0.01044
+SensSmartTech after exercise,32,0,reads the clip,only both,43.4,0.7994
+SensSmartTech at rest,32,1,reads the clip,nothing,31,0.9587
+SensSmartTech at rest,32,1,reads the clip,without the first group,31,-0.08016
+SensSmartTech at rest,32,1,reads the clip,without the second group,31,0.9594
+SensSmartTech at rest,32,1,reads the clip,without both,31,-0.07974
+SensSmartTech at rest,32,1,reads the clip,only the first group,31,0.9552
+SensSmartTech at rest,32,1,reads the clip,only the second group,31,-0.001159
+SensSmartTech at rest,32,1,reads the clip,only both,31,0.9539
+SensSmartTech after exercise,32,1,reads the clip,nothing,43.4,0.813
+SensSmartTech after exercise,32,1,reads the clip,without the first group,43.4,-0.03484
+SensSmartTech after exercise,32,1,reads the clip,without the second group,43.4,0.786
+SensSmartTech after exercise,32,1,reads the clip,without both,43.4,-0.02416
+SensSmartTech after exercise,32,1,reads the clip,only the first group,43.4,0.8025
+SensSmartTech after exercise,32,1,reads the clip,only the second group,43.4,0.008375
+SensSmartTech after exercise,32,1,reads the clip,only both,43.4,0.805
+SensSmartTech at rest,32,2,reads the clip,nothing,31,0.9562
+SensSmartTech at rest,32,2,reads the clip,without the first group,31,-0.06626
+SensSmartTech at rest,32,2,reads the clip,without the second group,31,0.959
+SensSmartTech at rest,32,2,reads the clip,without both,31,-0.1017
+SensSmartTech at rest,32,2,reads the clip,only the first group,31,0.9508
+SensSmartTech at rest,32,2,reads the clip,only the second group,31,0.01595
+SensSmartTech at rest,32,2,reads the clip,only both,31,0.9494
+SensSmartTech after exercise,32,2,reads the clip,nothing,43.4,0.8523
+SensSmartTech after exercise,32,2,reads the clip,without the first group,43.4,-0.03109
+SensSmartTech after exercise,32,2,reads the clip,without the second group,43.4,0.8174
+SensSmartTech after exercise,32,2,reads the clip,without both,43.4,-0.03454
+SensSmartTech after exercise,32,2,reads the clip,only the first group,43.4,0.8414
+SensSmartTech after exercise,32,2,reads the clip,only the second group,43.4,0.01535
+SensSmartTech after exercise,32,2,reads the clip,only both,43.4,0.8447
+SensSmartTech at rest,16,0,reads the clip,nothing,40,0.9426
+SensSmartTech at rest,16,0,reads the clip,without the first group,40,-0.0828
+SensSmartTech at rest,16,0,reads the clip,without the second group,40,0.9446
+SensSmartTech at rest,16,0,reads the clip,without both,40,-0.05391
+SensSmartTech at rest,16,0,reads the clip,only the first group,40,0.9511
+SensSmartTech at rest,16,0,reads the clip,only the second group,40,-0.03967
+SensSmartTech at rest,16,0,reads the clip,only both,40,0.9496
+SensSmartTech after exercise,16,0,reads the clip,nothing,46.71,0.7786
+SensSmartTech after exercise,16,0,reads the clip,without the first group,46.71,-0.008229
+SensSmartTech after exercise,16,0,reads the clip,without the second group,46.71,0.7696
+SensSmartTech after exercise,16,0,reads the clip,without both,46.71,-0.02256
+SensSmartTech after exercise,16,0,reads the clip,only the first group,46.71,0.7504
+SensSmartTech after exercise,16,0,reads the clip,only the second group,46.71,-0.005213
+SensSmartTech after exercise,16,0,reads the clip,only both,46.71,0.7503
+SensSmartTech at rest,16,1,reads the clip,nothing,40,0.9366
+SensSmartTech at rest,16,1,reads the clip,without the first group,40,-0.0686
+SensSmartTech at rest,16,1,reads the clip,without the second group,40,0.9377
+SensSmartTech at rest,16,1,reads the clip,without both,40,-0.03636
+SensSmartTech at rest,16,1,reads the clip,only the first group,40,0.9431
+SensSmartTech at rest,16,1,reads the clip,only the second group,40,-0.03319
+SensSmartTech at rest,16,1,reads the clip,only both,40,0.9427
+SensSmartTech after exercise,16,1,reads the clip,nothing,46.71,0.7808
+SensSmartTech after exercise,16,1,reads the clip,without the first group,46.71,-0.00257
+SensSmartTech after exercise,16,1,reads the clip,without the second group,46.71,0.7744
+SensSmartTech after exercise,16,1,reads the clip,without both,46.71,-0.02122
+SensSmartTech after exercise,16,1,reads the clip,only the first group,46.71,0.7696
+SensSmartTech after exercise,16,1,reads the clip,only the second group,46.71,-0.009293
+SensSmartTech after exercise,16,1,reads the clip,only both,46.71,0.7685
+SensSmartTech at rest,16,2,reads the clip,nothing,40,0.9437
+SensSmartTech at rest,16,2,reads the clip,without the first group,40,-0.1122
+SensSmartTech at rest,16,2,reads the clip,without the second group,40,0.9447
+SensSmartTech at rest,16,2,reads the clip,without both,40,-0.06295
+SensSmartTech at rest,16,2,reads the clip,only the first group,40,0.947
+SensSmartTech at rest,16,2,reads the clip,only the second group,40,-0.05629
+SensSmartTech at rest,16,2,reads the clip,only both,40,0.9463
+SensSmartTech after exercise,16,2,reads the clip,nothing,46.71,0.7333
+SensSmartTech after exercise,16,2,reads the clip,without the first group,46.71,-0.0193
+SensSmartTech after exercise,16,2,reads the clip,without the second group,46.71,0.7364
+SensSmartTech after exercise,16,2,reads the clip,without both,46.71,-0.02371
+SensSmartTech after exercise,16,2,reads the clip,only the first group,46.71,0.7414
+SensSmartTech after exercise,16,2,reads the clip,only the second group,46.71,-0.01124
+SensSmartTech after exercise,16,2,reads the clip,only both,46.71,0.742
+SensSmartTech at rest,15,0,reads the clip,nothing,39,0.9502
+SensSmartTech at rest,15,0,reads the clip,without the first group,39,-0.0204
+SensSmartTech at rest,15,0,reads the clip,without the second group,39,0.9532
+SensSmartTech at rest,15,0,reads the clip,without both,39,-0.002857
+SensSmartTech at rest,15,0,reads the clip,only the first group,39,0.9117
+SensSmartTech at rest,15,0,reads the clip,only the second group,39,-0.008512
+SensSmartTech at rest,15,0,reads the clip,only both,39,0.9107
+SensSmartTech after exercise,15,0,reads the clip,nothing,43,0.5691
+SensSmartTech after exercise,15,0,reads the clip,without the first group,43,-0.001324
+SensSmartTech after exercise,15,0,reads the clip,without the second group,43,0.5127
+SensSmartTech after exercise,15,0,reads the clip,without both,43,-0.01063
+SensSmartTech after exercise,15,0,reads the clip,only the first group,43,0.2339
+SensSmartTech after exercise,15,0,reads the clip,only the second group,43,-0.0216
+SensSmartTech after exercise,15,0,reads the clip,only both,43,0.253
+SensSmartTech at rest,15,1,reads the clip,nothing,39,0.9507
+SensSmartTech at rest,15,1,reads the clip,without the first group,39,0.007926
+SensSmartTech at rest,15,1,reads the clip,without the second group,39,0.9515
+SensSmartTech at rest,15,1,reads the clip,without both,39,0.02732
+SensSmartTech at rest,15,1,reads the clip,only the first group,39,0.9312
+SensSmartTech at rest,15,1,reads the clip,only the second group,39,-0.00533
+SensSmartTech at rest,15,1,reads the clip,only both,39,0.9304
+SensSmartTech after exercise,15,1,reads the clip,nothing,43,0.635
+SensSmartTech after exercise,15,1,reads the clip,without the first group,43,0.004265
+SensSmartTech after exercise,15,1,reads the clip,without the second group,43,0.5728
+SensSmartTech after exercise,15,1,reads the clip,without both,43,-0.001973
+SensSmartTech after exercise,15,1,reads the clip,only the first group,43,0.2686
+SensSmartTech after exercise,15,1,reads the clip,only the second group,43,-0.01486
+SensSmartTech after exercise,15,1,reads the clip,only both,43,0.2904
+SensSmartTech at rest,15,2,reads the clip,nothing,39,0.9465
+SensSmartTech at rest,15,2,reads the clip,without the first group,39,-0.03066
+SensSmartTech at rest,15,2,reads the clip,without the second group,39,0.9471
+SensSmartTech at rest,15,2,reads the clip,without both,39,0.02965
+SensSmartTech at rest,15,2,reads the clip,only the first group,39,0.932
+SensSmartTech at rest,15,2,reads the clip,only the second group,39,-0.008884
+SensSmartTech at rest,15,2,reads the clip,only both,39,0.9208
+SensSmartTech after exercise,15,2,reads the clip,nothing,43,0.5914
+SensSmartTech after exercise,15,2,reads the clip,without the first group,43,-0.001419
+SensSmartTech after exercise,15,2,reads the clip,without the second group,43,0.5583
+SensSmartTech after exercise,15,2,reads the clip,without both,43,-0.007425
+SensSmartTech after exercise,15,2,reads the clip,only the first group,43,0.2789
+SensSmartTech after exercise,15,2,reads the clip,only the second group,43,-0.01465
+SensSmartTech after exercise,15,2,reads the clip,only both,43,0.2972
+SensSmartTech at rest,18,0,reads the clip,nothing,40.5,0.8809
+SensSmartTech at rest,18,0,reads the clip,without the first group,40.5,-0.1784
+SensSmartTech at rest,18,0,reads the clip,without the second group,40.5,0.8791
+SensSmartTech at rest,18,0,reads the clip,without both,40.5,0.04784
+SensSmartTech at rest,18,0,reads the clip,only the first group,40.5,0.8683
+SensSmartTech at rest,18,0,reads the clip,only the second group,40.5,-0.2123
+SensSmartTech at rest,18,0,reads the clip,only both,40.5,0.8734
+SensSmartTech after exercise,18,0,reads the clip,nothing,44.5,0.8721
+SensSmartTech after exercise,18,0,reads the clip,without the first group,44.5,-0.06101
+SensSmartTech after exercise,18,0,reads the clip,without the second group,44.5,0.8611
+SensSmartTech after exercise,18,0,reads the clip,without both,44.5,0.08748
+SensSmartTech after exercise,18,0,reads the clip,only the first group,44.5,0.8542
+SensSmartTech after exercise,18,0,reads the clip,only the second group,44.5,-0.07831
+SensSmartTech after exercise,18,0,reads the clip,only both,44.5,0.8506
+SensSmartTech at rest,18,1,reads the clip,nothing,40.5,0.8829
+SensSmartTech at rest,18,1,reads the clip,without the first group,40.5,-0.1802
+SensSmartTech at rest,18,1,reads the clip,without the second group,40.5,0.8822
+SensSmartTech at rest,18,1,reads the clip,without both,40.5,0.05709
+SensSmartTech at rest,18,1,reads the clip,only the first group,40.5,0.8735
+SensSmartTech at rest,18,1,reads the clip,only the second group,40.5,-0.2238
+SensSmartTech at rest,18,1,reads the clip,only both,40.5,0.8768
+SensSmartTech after exercise,18,1,reads the clip,nothing,44.5,0.8792
+SensSmartTech after exercise,18,1,reads the clip,without the first group,44.5,-0.06658
+SensSmartTech after exercise,18,1,reads the clip,without the second group,44.5,0.8618
+SensSmartTech after exercise,18,1,reads the clip,without both,44.5,0.07455
+SensSmartTech after exercise,18,1,reads the clip,only the first group,44.5,0.8448
+SensSmartTech after exercise,18,1,reads the clip,only the second group,44.5,-0.08692
+SensSmartTech after exercise,18,1,reads the clip,only both,44.5,0.8425
+SensSmartTech at rest,18,2,reads the clip,nothing,40.5,0.8821
+SensSmartTech at rest,18,2,reads the clip,without the first group,40.5,-0.2344
+SensSmartTech at rest,18,2,reads the clip,without the second group,40.5,0.8813
+SensSmartTech at rest,18,2,reads the clip,without both,40.5,0.05849
+SensSmartTech at rest,18,2,reads the clip,only the first group,40.5,0.8717
+SensSmartTech at rest,18,2,reads the clip,only the second group,40.5,-0.2371
+SensSmartTech at rest,18,2,reads the clip,only both,40.5,0.8751
+SensSmartTech after exercise,18,2,reads the clip,nothing,44.5,0.8748
+SensSmartTech after exercise,18,2,reads the clip,without the first group,44.5,-0.1365
+SensSmartTech after exercise,18,2,reads the clip,without the second group,44.5,0.8721
+SensSmartTech after exercise,18,2,reads the clip,without both,44.5,0.05338
+SensSmartTech after exercise,18,2,reads the clip,only the first group,44.5,0.8635
+SensSmartTech after exercise,18,2,reads the clip,only the second group,44.5,-0.102
+SensSmartTech after exercise,18,2,reads the clip,only both,44.5,0.8617
+SensSmartTech at rest,8,0,reads the clip,nothing,36.5,0.6364
+SensSmartTech at rest,8,0,reads the clip,without the first group,36.5,0.03183
+SensSmartTech at rest,8,0,reads the clip,without the second group,36.5,0.6607
+SensSmartTech at rest,8,0,reads the clip,without both,36.5,0.05196
+SensSmartTech at rest,8,0,reads the clip,only the first group,36.5,0.4389
+SensSmartTech at rest,8,0,reads the clip,only the second group,36.5,-0.03871
+SensSmartTech at rest,8,0,reads the clip,only both,36.5,0.3808
+SensSmartTech after exercise,8,0,reads the clip,nothing,45.38,0.7059
+SensSmartTech after exercise,8,0,reads the clip,without the first group,45.38,-0.006801
+SensSmartTech after exercise,8,0,reads the clip,without the second group,45.38,0.6699
+SensSmartTech after exercise,8,0,reads the clip,without both,45.38,0.002824
+SensSmartTech after exercise,8,0,reads the clip,only the first group,45.38,0.6568
+SensSmartTech after exercise,8,0,reads the clip,only the second group,45.38,-0.02252
+SensSmartTech after exercise,8,0,reads the clip,only both,45.38,0.6525
+SensSmartTech at rest,8,1,reads the clip,nothing,36.5,0.6433
+SensSmartTech at rest,8,1,reads the clip,without the first group,36.5,0.0385
+SensSmartTech at rest,8,1,reads the clip,without the second group,36.5,0.6621
+SensSmartTech at rest,8,1,reads the clip,without both,36.5,0.04942
+SensSmartTech at rest,8,1,reads the clip,only the first group,36.5,0.4318
+SensSmartTech at rest,8,1,reads the clip,only the second group,36.5,-0.03498
+SensSmartTech at rest,8,1,reads the clip,only both,36.5,0.365
+SensSmartTech after exercise,8,1,reads the clip,nothing,45.38,0.6709
+SensSmartTech after exercise,8,1,reads the clip,without the first group,45.38,-0.00209
+SensSmartTech after exercise,8,1,reads the clip,without the second group,45.38,0.6404
+SensSmartTech after exercise,8,1,reads the clip,without both,45.38,0.002999
+SensSmartTech after exercise,8,1,reads the clip,only the first group,45.38,0.6165
+SensSmartTech after exercise,8,1,reads the clip,only the second group,45.38,-0.01609
+SensSmartTech after exercise,8,1,reads the clip,only both,45.38,0.6067
+SensSmartTech at rest,8,2,reads the clip,nothing,36.5,0.5767
+SensSmartTech at rest,8,2,reads the clip,without the first group,36.5,-0.01597
+SensSmartTech at rest,8,2,reads the clip,without the second group,36.5,0.6389
+SensSmartTech at rest,8,2,reads the clip,without both,36.5,0.04457
+SensSmartTech at rest,8,2,reads the clip,only the first group,36.5,0.4813
+SensSmartTech at rest,8,2,reads the clip,only the second group,36.5,-0.0417
+SensSmartTech at rest,8,2,reads the clip,only both,36.5,0.4356
+SensSmartTech after exercise,8,2,reads the clip,nothing,45.38,0.6573
+SensSmartTech after exercise,8,2,reads the clip,without the first group,45.38,-0.02414
+SensSmartTech after exercise,8,2,reads the clip,without the second group,45.38,0.6478
+SensSmartTech after exercise,8,2,reads the clip,without both,45.38,0.008528
+SensSmartTech after exercise,8,2,reads the clip,only the first group,45.38,0.6678
+SensSmartTech after exercise,8,2,reads the clip,only the second group,45.38,-0.01216
+SensSmartTech after exercise,8,2,reads the clip,only both,45.38,0.6657
+SensSmartTech at rest,30,0,reads the clip,nothing,33.5,0.91
+SensSmartTech at rest,30,0,reads the clip,without the first group,33.5,0.07758
+SensSmartTech at rest,30,0,reads the clip,without the second group,33.5,0.9121
+SensSmartTech at rest,30,0,reads the clip,without both,33.5,0.1945
+SensSmartTech at rest,30,0,reads the clip,only the first group,33.5,0.8314
+SensSmartTech at rest,30,0,reads the clip,only the second group,33.5,-0.01287
+SensSmartTech at rest,30,0,reads the clip,only both,33.5,0.8612
+SensSmartTech after exercise,30,0,reads the clip,nothing,43.8,0.2935
+SensSmartTech after exercise,30,0,reads the clip,without the first group,43.8,-0.004163
+SensSmartTech after exercise,30,0,reads the clip,without the second group,43.8,0.2847
+SensSmartTech after exercise,30,0,reads the clip,without both,43.8,0.01074
+SensSmartTech after exercise,30,0,reads the clip,only the first group,43.8,0.1539
+SensSmartTech after exercise,30,0,reads the clip,only the second group,43.8,0.005195
+SensSmartTech after exercise,30,0,reads the clip,only both,43.8,0.1486
+SensSmartTech at rest,30,1,reads the clip,nothing,33.5,0.9214
+SensSmartTech at rest,30,1,reads the clip,without the first group,33.5,0.09165
+SensSmartTech at rest,30,1,reads the clip,without the second group,33.5,0.9212
+SensSmartTech at rest,30,1,reads the clip,without both,33.5,0.2016
+SensSmartTech at rest,30,1,reads the clip,only the first group,33.5,0.8548
+SensSmartTech at rest,30,1,reads the clip,only the second group,33.5,-0.0125
+SensSmartTech at rest,30,1,reads the clip,only both,33.5,0.8631
+SensSmartTech after exercise,30,1,reads the clip,nothing,43.8,0.2412
+SensSmartTech after exercise,30,1,reads the clip,without the first group,43.8,-0.02002
+SensSmartTech after exercise,30,1,reads the clip,without the second group,43.8,0.2122
+SensSmartTech after exercise,30,1,reads the clip,without both,43.8,-0.005787
+SensSmartTech after exercise,30,1,reads the clip,only the first group,43.8,0.08402
+SensSmartTech after exercise,30,1,reads the clip,only the second group,43.8,0.001953
+SensSmartTech after exercise,30,1,reads the clip,only both,43.8,0.08288
+SensSmartTech at rest,30,2,reads the clip,nothing,33.5,0.9007
+SensSmartTech at rest,30,2,reads the clip,without the first group,33.5,0.008724
+SensSmartTech at rest,30,2,reads the clip,without the second group,33.5,0.8894
+SensSmartTech at rest,30,2,reads the clip,without both,33.5,0.1683
+SensSmartTech at rest,30,2,reads the clip,only the first group,33.5,0.8376
+SensSmartTech at rest,30,2,reads the clip,only the second group,33.5,-0.007493
+SensSmartTech at rest,30,2,reads the clip,only both,33.5,0.8531
+SensSmartTech after exercise,30,2,reads the clip,nothing,43.8,0.3402
+SensSmartTech after exercise,30,2,reads the clip,without the first group,43.8,-0.02164
+SensSmartTech after exercise,30,2,reads the clip,without the second group,43.8,0.3569
+SensSmartTech after exercise,30,2,reads the clip,without both,43.8,0.00943
+SensSmartTech after exercise,30,2,reads the clip,only the first group,43.8,0.1857
+SensSmartTech after exercise,30,2,reads the clip,only the second group,43.8,-0.0007596
+SensSmartTech after exercise,30,2,reads the clip,only both,43.8,0.1893
+SensSmartTech at rest,17,0,reads the clip,nothing,36.67,0.9584
+SensSmartTech at rest,17,0,reads the clip,without the first group,36.67,-0.09384
+SensSmartTech at rest,17,0,reads the clip,without the second group,36.67,0.9573
+SensSmartTech at rest,17,0,reads the clip,without both,36.67,0.001748
+SensSmartTech at rest,17,0,reads the clip,only the first group,36.67,0.9585
+SensSmartTech at rest,17,0,reads the clip,only the second group,36.67,-0.09637
+SensSmartTech at rest,17,0,reads the clip,only both,36.67,0.9587
+SensSmartTech after exercise,17,0,reads the clip,nothing,45.83,0.8907
+SensSmartTech after exercise,17,0,reads the clip,without the first group,45.83,-0.009576
+SensSmartTech after exercise,17,0,reads the clip,without the second group,45.83,0.8729
+SensSmartTech after exercise,17,0,reads the clip,without both,45.83,-0.007571
+SensSmartTech after exercise,17,0,reads the clip,only the first group,45.83,0.886
+SensSmartTech after exercise,17,0,reads the clip,only the second group,45.83,-0.01889
+SensSmartTech after exercise,17,0,reads the clip,only both,45.83,0.8872
+SensSmartTech at rest,17,1,reads the clip,nothing,36.67,0.9571
+SensSmartTech at rest,17,1,reads the clip,without the first group,36.67,-0.08965
+SensSmartTech at rest,17,1,reads the clip,without the second group,36.67,0.9531
+SensSmartTech at rest,17,1,reads the clip,without both,36.67,0.001299
+SensSmartTech at rest,17,1,reads the clip,only the first group,36.67,0.9525
+SensSmartTech at rest,17,1,reads the clip,only the second group,36.67,-0.09529
+SensSmartTech at rest,17,1,reads the clip,only both,36.67,0.956
+SensSmartTech after exercise,17,1,reads the clip,nothing,45.83,0.8878
+SensSmartTech after exercise,17,1,reads the clip,without the first group,45.83,-0.01238
+SensSmartTech after exercise,17,1,reads the clip,without the second group,45.83,0.8795
+SensSmartTech after exercise,17,1,reads the clip,without both,45.83,-0.01869
+SensSmartTech after exercise,17,1,reads the clip,only the first group,45.83,0.8909
+SensSmartTech after exercise,17,1,reads the clip,only the second group,45.83,-0.02337
+SensSmartTech after exercise,17,1,reads the clip,only both,45.83,0.8919
+SensSmartTech at rest,17,2,reads the clip,nothing,36.67,0.9537
+SensSmartTech at rest,17,2,reads the clip,without the first group,36.67,-0.1071
+SensSmartTech at rest,17,2,reads the clip,without the second group,36.67,0.9577
+SensSmartTech at rest,17,2,reads the clip,without both,36.67,-0.01327
+SensSmartTech at rest,17,2,reads the clip,only the first group,36.67,0.957
+SensSmartTech at rest,17,2,reads the clip,only the second group,36.67,-0.1239
+SensSmartTech at rest,17,2,reads the clip,only both,36.67,0.9536
+SensSmartTech after exercise,17,2,reads the clip,nothing,45.83,0.8849
+SensSmartTech after exercise,17,2,reads the clip,without the first group,45.83,-0.05089
+SensSmartTech after exercise,17,2,reads the clip,without the second group,45.83,0.8269
+SensSmartTech after exercise,17,2,reads the clip,without both,45.83,-0.04203
+SensSmartTech after exercise,17,2,reads the clip,only the first group,45.83,0.8662
+SensSmartTech after exercise,17,2,reads the clip,only the second group,45.83,-0.01965
+SensSmartTech after exercise,17,2,reads the clip,only both,45.83,0.8682
+SensSmartTech at rest,6,0,reads the clip,nothing,33,0.8635
+SensSmartTech at rest,6,0,reads the clip,without the first group,33,-0.03246
+SensSmartTech at rest,6,0,reads the clip,without the second group,33,0.8709
+SensSmartTech at rest,6,0,reads the clip,without both,33,-0.02217
+SensSmartTech at rest,6,0,reads the clip,only the first group,33,0.8245
+SensSmartTech at rest,6,0,reads the clip,only the second group,33,-0.003005
+SensSmartTech at rest,6,0,reads the clip,only both,33,0.8089
+SensSmartTech after exercise,6,0,reads the clip,nothing,44.27,0.3593
+SensSmartTech after exercise,6,0,reads the clip,without the first group,44.27,0.009804
+SensSmartTech after exercise,6,0,reads the clip,without the second group,44.27,0.3483
+SensSmartTech after exercise,6,0,reads the clip,without both,44.27,-0.008454
+SensSmartTech after exercise,6,0,reads the clip,only the first group,44.27,0.2996
+SensSmartTech after exercise,6,0,reads the clip,only the second group,44.27,0.03295
+SensSmartTech after exercise,6,0,reads the clip,only both,44.27,0.298
+SensSmartTech at rest,6,1,reads the clip,nothing,33,0.8639
+SensSmartTech at rest,6,1,reads the clip,without the first group,33,-0.0001893
+SensSmartTech at rest,6,1,reads the clip,without the second group,33,0.8742
+SensSmartTech at rest,6,1,reads the clip,without both,33,-0.003911
+SensSmartTech at rest,6,1,reads the clip,only the first group,33,0.8414
+SensSmartTech at rest,6,1,reads the clip,only the second group,33,0.009031
+SensSmartTech at rest,6,1,reads the clip,only both,33,0.8327
+SensSmartTech after exercise,6,1,reads the clip,nothing,44.27,0.2762
+SensSmartTech after exercise,6,1,reads the clip,without the first group,44.27,0.00519
+SensSmartTech after exercise,6,1,reads the clip,without the second group,44.27,0.2791
+SensSmartTech after exercise,6,1,reads the clip,without both,44.27,-0.004516
+SensSmartTech after exercise,6,1,reads the clip,only the first group,44.27,0.2791
+SensSmartTech after exercise,6,1,reads the clip,only the second group,44.27,0.02878
+SensSmartTech after exercise,6,1,reads the clip,only both,44.27,0.2714
+SensSmartTech at rest,6,2,reads the clip,nothing,33,0.8179
+SensSmartTech at rest,6,2,reads the clip,without the first group,33,-0.03745
+SensSmartTech at rest,6,2,reads the clip,without the second group,33,0.822
+SensSmartTech at rest,6,2,reads the clip,without both,33,-0.001412
+SensSmartTech at rest,6,2,reads the clip,only the first group,33,0.7844
+SensSmartTech at rest,6,2,reads the clip,only the second group,33,-0.01788
+SensSmartTech at rest,6,2,reads the clip,only both,33,0.7908
+SensSmartTech after exercise,6,2,reads the clip,nothing,44.27,0.3386
+SensSmartTech after exercise,6,2,reads the clip,without the first group,44.27,0.02709
+SensSmartTech after exercise,6,2,reads the clip,without the second group,44.27,0.3212
+SensSmartTech after exercise,6,2,reads the clip,without both,44.27,0.004264
+SensSmartTech after exercise,6,2,reads the clip,only the first group,44.27,0.2659
+SensSmartTech after exercise,6,2,reads the clip,only the second group,44.27,0.02783
+SensSmartTech after exercise,6,2,reads the clip,only both,44.27,0.2675
+SensSmartTech at rest,26,0,reads the clip,nothing,25,0.9526
+SensSmartTech at rest,26,0,reads the clip,without the first group,25,0.124
+SensSmartTech at rest,26,0,reads the clip,without the second group,25,0.9278
+SensSmartTech at rest,26,0,reads the clip,without both,25,0.01705
+SensSmartTech at rest,26,0,reads the clip,only the first group,25,0.9501
+SensSmartTech at rest,26,0,reads the clip,only the second group,25,0.06363
+SensSmartTech at rest,26,0,reads the clip,only both,25,0.9545
+SensSmartTech after exercise,26,0,reads the clip,nothing,36,0.9157
+SensSmartTech after exercise,26,0,reads the clip,without the first group,36,-0.1107
+SensSmartTech after exercise,26,0,reads the clip,without the second group,36,0.9122
+SensSmartTech after exercise,26,0,reads the clip,without both,36,-0.06891
+SensSmartTech after exercise,26,0,reads the clip,only the first group,36,0.9128
+SensSmartTech after exercise,26,0,reads the clip,only the second group,36,-0.06897
+SensSmartTech after exercise,26,0,reads the clip,only both,36,0.9162
+SensSmartTech at rest,26,1,reads the clip,nothing,25,0.9525
+SensSmartTech at rest,26,1,reads the clip,without the first group,25,0.1309
+SensSmartTech at rest,26,1,reads the clip,without the second group,25,0.9283
+SensSmartTech at rest,26,1,reads the clip,without both,25,-0.05681
+SensSmartTech at rest,26,1,reads the clip,only the first group,25,0.9522
+SensSmartTech at rest,26,1,reads the clip,only the second group,25,0.08013
+SensSmartTech at rest,26,1,reads the clip,only both,25,0.9554
+SensSmartTech after exercise,26,1,reads the clip,nothing,36,0.9295
+SensSmartTech after exercise,26,1,reads the clip,without the first group,36,-0.1096
+SensSmartTech after exercise,26,1,reads the clip,without the second group,36,0.9282
+SensSmartTech after exercise,26,1,reads the clip,without both,36,-0.0996
+SensSmartTech after exercise,26,1,reads the clip,only the first group,36,0.9295
+SensSmartTech after exercise,26,1,reads the clip,only the second group,36,-0.036
+SensSmartTech after exercise,26,1,reads the clip,only both,36,0.931
+SensSmartTech at rest,26,2,reads the clip,nothing,25,0.9563
+SensSmartTech at rest,26,2,reads the clip,without the first group,25,0.1883
+SensSmartTech at rest,26,2,reads the clip,without the second group,25,0.9361
+SensSmartTech at rest,26,2,reads the clip,without both,25,-0.02785
+SensSmartTech at rest,26,2,reads the clip,only the first group,25,0.9585
+SensSmartTech at rest,26,2,reads the clip,only the second group,25,0.0384
+SensSmartTech at rest,26,2,reads the clip,only both,25,0.959
+SensSmartTech after exercise,26,2,reads the clip,nothing,36,0.9168
+SensSmartTech after exercise,26,2,reads the clip,without the first group,36,-0.09623
+SensSmartTech after exercise,26,2,reads the clip,without the second group,36,0.9122
+SensSmartTech after exercise,26,2,reads the clip,without both,36,-0.09426
+SensSmartTech after exercise,26,2,reads the clip,only the first group,36,0.9122
+SensSmartTech after exercise,26,2,reads the clip,only the second group,36,-0.05027
+SensSmartTech after exercise,26,2,reads the clip,only both,36,0.917
+SensSmartTech at rest,5,0,reads the clip,nothing,38.5,0.9893
+SensSmartTech at rest,5,0,reads the clip,without the first group,38.5,-0.05378
+SensSmartTech at rest,5,0,reads the clip,without the second group,38.5,0.9886
+SensSmartTech at rest,5,0,reads the clip,without both,38.5,0.03612
+SensSmartTech at rest,5,0,reads the clip,only the first group,38.5,0.9869
+SensSmartTech at rest,5,0,reads the clip,only the second group,38.5,-0.1401
+SensSmartTech at rest,5,0,reads the clip,only both,38.5,0.9885
+SensSmartTech after exercise,5,0,reads the clip,nothing,38.5,0.9508
+SensSmartTech after exercise,5,0,reads the clip,without the first group,38.5,0.08869
+SensSmartTech after exercise,5,0,reads the clip,without the second group,38.5,0.9453
+SensSmartTech after exercise,5,0,reads the clip,without both,38.5,0.04181
+SensSmartTech after exercise,5,0,reads the clip,only the first group,38.5,0.92
+SensSmartTech after exercise,5,0,reads the clip,only the second group,38.5,0.03463
+SensSmartTech after exercise,5,0,reads the clip,only both,38.5,0.921
+SensSmartTech at rest,5,1,reads the clip,nothing,38.5,0.9905
+SensSmartTech at rest,5,1,reads the clip,without the first group,38.5,-0.06149
+SensSmartTech at rest,5,1,reads the clip,without the second group,38.5,0.9891
+SensSmartTech at rest,5,1,reads the clip,without both,38.5,0.01578
+SensSmartTech at rest,5,1,reads the clip,only the first group,38.5,0.9865
+SensSmartTech at rest,5,1,reads the clip,only the second group,38.5,-0.1124
+SensSmartTech at rest,5,1,reads the clip,only both,38.5,0.9893
+SensSmartTech after exercise,5,1,reads the clip,nothing,38.5,0.9381
+SensSmartTech after exercise,5,1,reads the clip,without the first group,38.5,0.09972
+SensSmartTech after exercise,5,1,reads the clip,without the second group,38.5,0.9351
+SensSmartTech after exercise,5,1,reads the clip,without both,38.5,0.016
+SensSmartTech after exercise,5,1,reads the clip,only the first group,38.5,0.9104
+SensSmartTech after exercise,5,1,reads the clip,only the second group,38.5,0.01409
+SensSmartTech after exercise,5,1,reads the clip,only both,38.5,0.912
+SensSmartTech at rest,5,2,reads the clip,nothing,38.5,0.9909
+SensSmartTech at rest,5,2,reads the clip,without the first group,38.5,-0.06323
+SensSmartTech at rest,5,2,reads the clip,without the second group,38.5,0.99
+SensSmartTech at rest,5,2,reads the clip,without both,38.5,0.0183
+SensSmartTech at rest,5,2,reads the clip,only the first group,38.5,0.988
+SensSmartTech at rest,5,2,reads the clip,only the second group,38.5,-0.1327
+SensSmartTech at rest,5,2,reads the clip,only both,38.5,0.9899
+SensSmartTech after exercise,5,2,reads the clip,nothing,38.5,0.9466
+SensSmartTech after exercise,5,2,reads the clip,without the first group,38.5,0.07688
+SensSmartTech after exercise,5,2,reads the clip,without the second group,38.5,0.9427
+SensSmartTech after exercise,5,2,reads the clip,without both,38.5,0.02969
+SensSmartTech after exercise,5,2,reads the clip,only the first group,38.5,0.9146
+SensSmartTech after exercise,5,2,reads the clip,only the second group,38.5,0.01848
+SensSmartTech after exercise,5,2,reads the clip,only both,38.5,0.9179
+SensSmartTech at rest,10,0,reads the clip,nothing,36.5,0.8575
+SensSmartTech at rest,10,0,reads the clip,without the first group,36.5,-0.009582
+SensSmartTech at rest,10,0,reads the clip,without the second group,36.5,0.8625
+SensSmartTech at rest,10,0,reads the clip,without both,36.5,0.09926
+SensSmartTech at rest,10,0,reads the clip,only the first group,36.5,0.863
+SensSmartTech at rest,10,0,reads the clip,only the second group,36.5,-0.02826
+SensSmartTech at rest,10,0,reads the clip,only both,36.5,0.86
+SensSmartTech after exercise,10,0,reads the clip,nothing,51.2,0.6539
+SensSmartTech after exercise,10,0,reads the clip,without the first group,51.2,-0.03158
+SensSmartTech after exercise,10,0,reads the clip,without the second group,51.2,0.5669
+SensSmartTech after exercise,10,0,reads the clip,without both,51.2,0.01787
+SensSmartTech after exercise,10,0,reads the clip,only the first group,51.2,0.6087
+SensSmartTech after exercise,10,0,reads the clip,only the second group,51.2,0.007604
+SensSmartTech after exercise,10,0,reads the clip,only both,51.2,0.606
+SensSmartTech at rest,10,1,reads the clip,nothing,36.5,0.8495
+SensSmartTech at rest,10,1,reads the clip,without the first group,36.5,-0.02157
+SensSmartTech at rest,10,1,reads the clip,without the second group,36.5,0.8587
+SensSmartTech at rest,10,1,reads the clip,without both,36.5,0.08434
+SensSmartTech at rest,10,1,reads the clip,only the first group,36.5,0.8697
+SensSmartTech at rest,10,1,reads the clip,only the second group,36.5,-0.00837
+SensSmartTech at rest,10,1,reads the clip,only both,36.5,0.8645
+SensSmartTech after exercise,10,1,reads the clip,nothing,51.2,0.668
+SensSmartTech after exercise,10,1,reads the clip,without the first group,51.2,-0.03697
+SensSmartTech after exercise,10,1,reads the clip,without the second group,51.2,0.5845
+SensSmartTech after exercise,10,1,reads the clip,without both,51.2,0.0225
+SensSmartTech after exercise,10,1,reads the clip,only the first group,51.2,0.6277
+SensSmartTech after exercise,10,1,reads the clip,only the second group,51.2,0.01454
+SensSmartTech after exercise,10,1,reads the clip,only both,51.2,0.6286
+SensSmartTech at rest,10,2,reads the clip,nothing,36.5,0.866
+SensSmartTech at rest,10,2,reads the clip,without the first group,36.5,-0.03662
+SensSmartTech at rest,10,2,reads the clip,without the second group,36.5,0.8617
+SensSmartTech at rest,10,2,reads the clip,without both,36.5,0.1156
+SensSmartTech at rest,10,2,reads the clip,only the first group,36.5,0.8743
+SensSmartTech at rest,10,2,reads the clip,only the second group,36.5,-0.03922
+SensSmartTech at rest,10,2,reads the clip,only both,36.5,0.8801
+SensSmartTech after exercise,10,2,reads the clip,nothing,51.2,0.646
+SensSmartTech after exercise,10,2,reads the clip,without the first group,51.2,-0.0562
+SensSmartTech after exercise,10,2,reads the clip,without the second group,51.2,0.5751
+SensSmartTech after exercise,10,2,reads the clip,without both,51.2,0.02913
+SensSmartTech after exercise,10,2,reads the clip,only the first group,51.2,0.609
+SensSmartTech after exercise,10,2,reads the clip,only the second group,51.2,0.006646
+SensSmartTech after exercise,10,2,reads the clip,only both,51.2,0.6063
+SensSmartTech at rest,29,0,reads the clip,nothing,37.5,0.7963
+SensSmartTech at rest,29,0,reads the clip,without the first group,37.5,-0.003945
+SensSmartTech at rest,29,0,reads the clip,without the second group,37.5,0.8175
+SensSmartTech at rest,29,0,reads the clip,without both,37.5,0.009935
+SensSmartTech at rest,29,0,reads the clip,only the first group,37.5,0.7508
+SensSmartTech at rest,29,0,reads the clip,only the second group,37.5,-0.07814
+SensSmartTech at rest,29,0,reads the clip,only both,37.5,0.7358
+SensSmartTech after exercise,29,0,reads the clip,nothing,48.57,0.4579
+SensSmartTech after exercise,29,0,reads the clip,without the first group,48.57,0.01148
+SensSmartTech after exercise,29,0,reads the clip,without the second group,48.57,0.4197
+SensSmartTech after exercise,29,0,reads the clip,without both,48.57,-0.01006
+SensSmartTech after exercise,29,0,reads the clip,only the first group,48.57,0.4174
+SensSmartTech after exercise,29,0,reads the clip,only the second group,48.57,-0.009153
+SensSmartTech after exercise,29,0,reads the clip,only both,48.57,0.4186
+SensSmartTech at rest,29,1,reads the clip,nothing,37.5,0.8101
+SensSmartTech at rest,29,1,reads the clip,without the first group,37.5,0.01378
+SensSmartTech at rest,29,1,reads the clip,without the second group,37.5,0.8179
+SensSmartTech at rest,29,1,reads the clip,without both,37.5,0.06574
+SensSmartTech at rest,29,1,reads the clip,only the first group,37.5,0.7455
+SensSmartTech at rest,29,1,reads the clip,only the second group,37.5,-0.086
+SensSmartTech at rest,29,1,reads the clip,only both,37.5,0.7339
+SensSmartTech after exercise,29,1,reads the clip,nothing,48.57,0.5225
+SensSmartTech after exercise,29,1,reads the clip,without the first group,48.57,-0.003919
+SensSmartTech after exercise,29,1,reads the clip,without the second group,48.57,0.4758
+SensSmartTech after exercise,29,1,reads the clip,without both,48.57,-0.007836
+SensSmartTech after exercise,29,1,reads the clip,only the first group,48.57,0.4379
+SensSmartTech after exercise,29,1,reads the clip,only the second group,48.57,-0.01887
+SensSmartTech after exercise,29,1,reads the clip,only both,48.57,0.4439
+SensSmartTech at rest,29,2,reads the clip,nothing,37.5,0.7604
+SensSmartTech at rest,29,2,reads the clip,without the first group,37.5,-0.01257
+SensSmartTech at rest,29,2,reads the clip,without the second group,37.5,0.794
+SensSmartTech at rest,29,2,reads the clip,without both,37.5,0.05438
+SensSmartTech at rest,29,2,reads the clip,only the first group,37.5,0.7663
+SensSmartTech at rest,29,2,reads the clip,only the second group,37.5,-0.08298
+SensSmartTech at rest,29,2,reads the clip,only both,37.5,0.7527
+SensSmartTech after exercise,29,2,reads the clip,nothing,48.57,0.41
+SensSmartTech after exercise,29,2,reads the clip,without the first group,48.57,-0.007494
+SensSmartTech after exercise,29,2,reads the clip,without the second group,48.57,0.3836
+SensSmartTech after exercise,29,2,reads the clip,without both,48.57,-0.01138
+SensSmartTech after exercise,29,2,reads the clip,only the first group,48.57,0.3888
+SensSmartTech after exercise,29,2,reads the clip,only the second group,48.57,-0.01965
+SensSmartTech after exercise,29,2,reads the clip,only both,48.57,0.3813

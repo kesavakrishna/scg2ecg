@@ -35,18 +35,21 @@ curl -L --create-dirs -o data/external/foster/raw/FOSTER_dataset_CSV.zip https:/
 curl -L --create-dirs --output-dir data/external/valve/raw --remote-name-all "https://zenodo.org/records/5279448/files/{MAT_Files.zip,JSON_Files.zip,Summary_Pub_Deidentified.xlsx}"
 # for the eight days only: the script downloads the files itself, from the link in the paper (13 GB, of which it keeps 1.3 GB)
 .venv\Scripts\python -m scripts.next_day --part prep
+# for the original test on the real rest recordings only: a001 to a020 (.hea, .atr, .dat; 190 MB for the 16 people used) of
+# https://archive.physionet.org/pn6/cebsdb-tmp/ in data/external/cebs_rest/
 ```
 
 ## Reproduce
 
 Run from the repo root, in this order (later steps load earlier steps' models). Times are approximate on a
-laptop RTX 4060 (8 GB) and 16 CPU cores, about 43 hours in total, 12 of them for the GANs.
+laptop RTX 4060 (8 GB) and 16 CPU cores, about 44 hours in total, 12 of them for the GANs.
 
 | step | command | writes | time |
 |---|---|---|---|
 | data check | `.venv\Scripts\python -m scripts.data_check` | results/data_check | minutes |
 | baselines | `.venv\Scripts\python -m scripts.baselines` | results/baselines | ~15 min |
 | original model, ported | `.venv\Scripts\python -m scripts.replicate_original` | results/replication | ~2 h |
+| the same on the real rest recordings | `.venv\Scripts\python -m scripts.replicate_original --real-rest` | results/replication/real_rest.* | ~30 min |
 | ridge, U-Net | `.venv\Scripts\python -m scripts.simple_models` | results/simple_models | ~1.5 h |
 | GANs | `.venv\Scripts\python -m scripts.gans` | results/gans | ~12 h |
 | calibration | `.venv\Scripts\python -m scripts.calibration` (then `--part transfer`) | results/calibration | ~1.5 h |
@@ -61,6 +64,8 @@ laptop RTX 4060 (8 GB) and 16 CPU cores, about 43 hours in total, 12 of them for
 | 90 heart-valve patients | `.venv\Scripts\python -m scripts.valve` | results/valve | ~40 min |
 | a heart-sound microphone as a second input | `.venv\Scripts\python -m scripts.heart_sound` | results/heart_sound | ~2 h |
 | does a calibration last until the next day? | `.venv\Scripts\python -m scripts.next_day` | results/next_day | ~1.2 h, plus the download |
+| does breathing matter? | `.venv\Scripts\python -m scripts.breathing` | results/breathing | ~15 min |
+| which part of the vibration drives each beat? | `.venv\Scripts\python -m scripts.what_drives` | results/what_drives | ~40 min |
 | a flow-matching model in place of the GAN | `.venv\Scripts\python -m scripts.flow` | results/flow | ~1.5 h |
 | a network written by Claude | `.venv\Scripts\python -m scripts.weight_space --part train test shape summary figure` | results/weight_space | ~25 min |
 | calibrating a part of the model | `.venv\Scripts\python -m scripts.calibration_parts` | results/calibration_parts | ~1.6 h |
@@ -126,6 +131,12 @@ Follow-ups, after the holdout:
   in between. The model that reads the clip scores 0.92 with a clip of the day before and 0.93 with one of the first day, instead of 0.94
   with one of the same day. The fine-tuned U-Net gets 0.90 in both cases instead of 0.94. The loss does not grow during the week
   (`docs/25_next_day.md`).
+- **Does breathing matter?** A little. The vibration changes with every breath, so the calibration clip should cover a whole one: with clip beats from the
+  other half of the breath only, r falls from 0.920 to 0.898. Knowing the breath would add only about 0.004 (`docs/26_breathing.md`).
+- **Which part of the vibration drives each drawn beat?** Above all the first 80 ms after the R-peak. The first 200 ms alone give the model that reads the
+  clip 0.94 instead of 0.96. The drawn P wave is mostly taken from the clip, not measured (`docs/27_what_drives.md`).
+- **Does the original result hold on the real rest recordings?** Yes. The original model scores 0.85 on them, against 0.83 on the
+  after-music copies that CEBS gives out as rest (15 people). The average heartbeat still beats it for all of them, with 0.94 (`docs/01_original.md`).
 - **Does a newer generator than the GAN help?** No. A flow-matching model, which draws 8 possible ECGs for the same vibration, scores 0.56
   without calibration against 0.62 for the U-Net and the best GAN, and ties the U-Net after 30 s of calibration (0.977 against 0.973).
   Its drawings are too sure of themselves and warn of bad beats less well than three U-Nets do (`docs/22_flow.md`).
@@ -152,7 +163,7 @@ Follow-ups, after the holdout:
   distance from its training people are all weak (`docs/17_delay_and_confidence.md`).
 
 Notes per phase in `docs/`: what the original did (01), GANs (04), calibration (05), holdout plan (06),
-clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-25).
+clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-27).
 
 ## Evaluation rules
 
@@ -175,7 +186,7 @@ In CEBS 1.0.0 the rest record of subjects 2-20 is a byte-identical copy of the a
 copied: `b002.atr`-`b020.atr` still mark the beats of the genuine (now missing) rest recordings, so they
 do not line up with the `bNNN.dat` signals. This code uses each signal once, with its matching
 annotations (`scg2ecg/data.py: usable_records`).
-PhysioNet prepared the correct rest files in 2015 but never released them (`docs/01_original.md`).
+PhysioNet prepared the correct rest files in 2015 but never released them. Only the original test was repeated on them (`docs/01_original.md`).
 
 ## Layout
 
