@@ -41,6 +41,7 @@ import neurokit2 as nk
 import numpy as np
 import pandas as pd
 from scipy.io import loadmat
+from scipy.stats import theilslopes
 
 from scg2ecg.data import ECG_BAND, SCG_BAND, bandpass, zscore
 from scg2ecg.metrics import detect_r_peaks, match_beats
@@ -97,8 +98,20 @@ def load(p: str) -> dict:
         r = np.array([round(sum(float(v) * w for v, w in zip(s.split(":"), (3600, 60, 1))) * fs) - 1 for s in marks])
         r = np.unique(np.round((t[r[(r >= a) & (r < b)]] - t[a]) * FS).astype(np.int64))  # CP-55: the whole list is stored twice
         gap = np.round((t[a:b - 1][np.diff(t[a:b]) > 0.02] - t[a]) * FS).astype(np.int64)
-        np.savez(path, x=normalize_scg(bandpass(acc, *SCG_BAND, FS), FS), y=zscore(bandpass(ecg, *ECG_BAND, FS)), r=r[r < len(at)], gap=gap, stamped=stamped)
+        y = zscore(bandpass(ecg, *ECG_BAND, FS))
+        r = without_drift(r, y) if p.startswith("UP") and stamped else r
+        np.savez(path, x=normalize_scg(bandpass(acc, *SCG_BAND, FS), FS), y=y, r=r[(r >= 0) & (r < len(at))], gap=gap, stamped=stamped)
     return dict(np.load(path))
+
+
+def without_drift(r: np.ndarray, y: np.ndarray) -> np.ndarray:
+    """The marks of the US recordings with time stamps run about 0.005% slow: 12 to 26 ms late at the end. Moves them by the straight
+    line through their distances to the peaks that the usual detector finds. (Found after the first scores; see docs/23_valve_patients.md.)"""
+    own = detect_r_peaks(y, FS)
+    off = own[np.abs(own[:, None] - r).argmin(0)] - r
+    near = np.abs(off) < 30  # 60 ms
+    slope, start, *_ = theilslopes(off[near], r[near])
+    return np.round(r + start + slope * r).astype(np.int64)
 
 
 # ---------------------------------------------------------------- measuring an ECG
@@ -185,6 +198,8 @@ def check():
     r[20] -= 150
     odd, known = rhythm(r, np.array([r[30] - 50]))
     assert np.flatnonzero(odd).tolist() == [20, 21] and np.flatnonzero(~known).tolist() == [0, 30]
+    y = np.convolve(np.isin(np.arange(17000), r), np.hanning(9), "same")
+    assert np.abs(without_drift(np.round(r * 1.00005 + 1).astype(int), y) - r).max() <= 1
     wave = lambda at, width, height: height * np.exp(-0.5 * ((np.arange(-150, 250) - at * FS / 1000) / (width * FS / 1000)) ** 2)
     qt = []
     for late in (0, 40):
