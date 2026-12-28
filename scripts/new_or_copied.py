@@ -28,8 +28,15 @@ recording agree within 4 ms for the median recording), and how many patients hav
         with a mean AUC of at least 0.8 (0.5 = guessing). For comparison the same with the vibration itself: is the information there at all?
   The model that reads the clip decides; the others are description. Few patients have new beats, so B is a first answer only.
 
-Writes results/new_or_copied/{exercise,beats}.csv, summary.md and figure.png.
-Run from the repo root:  .venv\\Scripts\\python -m scripts.new_or_copied [--part exercise beats summary figure]
+Added after the first results (the planned answers stay as they are):
+  - "New" compared the test beats only with the marked beats of the clip. Some shapes are in the clip after all, where no usable mark is: at its edge, or a
+    beat that the detector missed. Now every new beat is also slid over the whole clip, and patients where at least half of the new beats match
+    (r above 0.8) somewhere are shown apart.
+  - The T wave of a model that never saw anyone from SensSmartTech (weights of scripts/more_people.py, part why), and whether the drawn T wave follows
+    the real one from recording to recording of the same person, with the heart rate taken out.
+
+Writes results/new_or_copied/{exercise,unseen,beats}.csv, summary.md and figure.png.
+Run from the repo root:  .venv\\Scripts\\python -m scripts.new_or_copied [--part exercise unseen beats summary figure]
 """
 from __future__ import annotations
 
@@ -43,13 +50,13 @@ from sklearn.metrics import roc_auc_score
 from scg2ecg.metrics import detect_r_peaks
 from scg2ecg.paths import RESULTS
 
-from . import lookup, rhc, valve
+from . import in_context, rhc, valve
 from .external import load_rec, recordings
-from .more_people import NEW, UNET, fit_of, left_out
+from .more_people import HERE, NEW, UNET, fit_of, left_out
 from .simple_models import FS, SEEDS
 
 OUT = RESULTS / "new_or_copied"
-METHODS = [NEW, UNET, "lookup"]
+METHODS, UNSEEN = [NEW, UNET, "lookup"], "reads the clip, sensor never seen"
 PRE, POST, SHIFT = int(0.1 * FS), int(0.3 * FS), int(0.02 * FS)
 seeds_of = lambda m: SEEDS if m != "lookup" else [0]
 
@@ -67,7 +74,7 @@ def t_time(y: np.ndarray, r: np.ndarray) -> float:
     return (first + k) * 1000 / FS if 0 < k < len(beat) - 1 else np.nan  # at the border it is no peak
 
 
-def run_exercise(people=None) -> pd.DataFrame:
+def run_exercise(people=None, methods=METHODS) -> pd.DataFrame:
     rows, recs = [], recordings()
     for i, group in enumerate(left_out()):
         for s in [p for p in group["sst"] if people is None or p in people]:
@@ -77,9 +84,9 @@ def run_exercise(people=None) -> pd.DataFrame:
             c = data[rest[0]]
             clip, cr = (c["x"][:10 * FS], c["y"][:10 * FS]), c["r"][c["r"] < 10 * FS]
             base = {"subject": s, "clip_t": t_time(clip[1], cr), "clip_rr": np.median(np.diff(cr)) * 1000 / FS}
-            for m in METHODS:
+            for m in methods:
                 for seed in seeds_of(m):
-                    draw = fit_of(m, seed, f"fold{i}")([clip], None)
+                    draw = in_context.read_clip(seed, [clip], None, f"{HERE}no SensSmartTech people 0") if m == UNSEEN else fit_of(m, seed, f"fold{i}")([clip], None)
                     for f in rest[1:] + fast[1:]:
                         d, p = data[f], draw(data[f]["x"])
                         own = detect_r_peaks(p, FS)
@@ -87,6 +94,14 @@ def run_exercise(people=None) -> pd.DataFrame:
                                      "real_rr": np.median(np.diff(d["r"])) * 1000 / FS if len(d["r"]) > 1 else np.nan, "drawn_rr": np.median(np.diff(own)) * 1000 / FS if len(own) > 1 else np.nan})
             print(f"subject {s} done", flush=True)
     return pd.DataFrame(rows)
+
+
+def within(d: pd.DataFrame) -> tuple[float, float, int]:
+    """Over the recordings after exercise, each against the person's mean: r of the drawn and the real T time, the same without the heart rate, how many."""
+    q = d[d.state == "A"].groupby(["subject", "file"])[["real_t", "drawn_t", "drawn_rr"]].mean().dropna()
+    q -= q.groupby("subject").transform("mean")
+    rest = lambda c: q[c] - np.polyval(np.polyfit(q.drawn_rr, q[c], 1), q.drawn_rr)
+    return q.real_t.corr(q.drawn_t), rest("real_t").corr(rest("drawn_t")), len(q)
 
 
 def changes(d: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
@@ -125,6 +140,11 @@ def new_beats(clip_y, clip_r, y, r) -> np.ndarray:
     return (best < 0.7) & ((T @ T.T > 0.9).sum(1) > 5)
 
 
+def in_clip(clip_y, y, r) -> float:
+    """Share of the beats r of y that match (r above 0.8) anywhere in the clip, marked as a heartbeat or not."""
+    return float(((cut(y, r) @ cut(clip_y, np.arange(PRE, len(clip_y) - POST, 2)).T).max(1) > 0.8).mean())
+
+
 def patients():
     """(name, group of the models that never saw them, clip (vibration, ECG), its R-peaks, test part)."""
     for p in valve.usable():
@@ -160,7 +180,7 @@ def run_beats() -> pd.DataFrame:
             continue
         for m in METHODS:
             for seed in seeds_of(m):
-                rows.append({"patient": name, "beats": len(r), "new": int(new.sum()), "method": m, "seed": seed, **judge(clip, k, t, r, new, fit_of(m, seed, group)([clip], None)(t["x"]))})
+                rows.append({"patient": name, "beats": len(r), "new": int(new.sum()), "in_clip": in_clip(clip[1], t["y"], r[new]), "method": m, "seed": seed, **judge(clip, k, t, r, new, fit_of(m, seed, group)([clip], None)(t["x"]))})
         print(f"{name}: {new.sum()} new beats ({(time.time() - t0) / 60:.1f} min)", flush=True)
     return pd.DataFrame(rows)
 
@@ -178,6 +198,7 @@ def check():
     clip, paste = np.tile(beat(120), 10), np.tile(beat(120), 60)
     new = new_beats(clip, r[1:9], y, r[1:-1])
     assert np.array_equal(np.flatnonzero(new), np.arange(4, 59, 5) - 1)
+    assert in_clip(clip, y, r[1:-1][new]) == 0 and in_clip(np.concatenate([clip, odd]), y, r[1:-1][new]) == 1
     pasted, perfect = (judge((clip, clip), r[:10], {"x": y, "y": y}, r[1:-1], new, p) for p in (paste, y))
     assert abs(pasted["r_new"] - pasted["copy_new"]) < 0.01 and pasted["auc_drawn"] == 0.5 and perfect["r_new"] > 0.99 and perfect["auc_drawn"] > 0.99, (pasted, perfect)
 
@@ -189,26 +210,35 @@ of = lambda won: f"{won.sum()} of {len(won)}"
 
 
 def summarize():
-    c, power = changes(pd.read_csv(OUT / "exercise.csv"))
+    exercise = pd.concat([pd.read_csv(OUT / "exercise.csv"), pd.read_csv(OUT / "unseen.csv")])
+    c, power = changes(exercise)
     b = pd.read_csv(OUT / "beats.csv").groupby(["method", "patient"], sort=False).mean(numeric_only=True)
     ex, nb, answers = {}, {}, {}
-    for m in METHODS:
-        d, rest, p = c.loc[m, "A"], c.loc[m, "B"], b.loc[m]
+    for m in (*METHODS, UNSEEN):
+        d, rest = c.loc[m, "A"], c.loc[m, "B"]
         share = d.drawn.median() / d.real.median()
-        beats_copy, beats_rate, beats_paste = d.error_drawn < d.error_copy, d.error_drawn < d.error_rate, p.r_new > p.copy_new
+        beats_copy, beats_rate, same = d.error_drawn < d.error_copy, d.error_drawn < d.error_rate, within(exercise[exercise.method == m])
         ex[m] = {"people": len(d), "real change, ms": d.real.median(), "drawn change, ms": d.drawn.median(), "share": f"{share:.0%}", "change by the rule 'rate', ms": d.rate.median(),
                  "error, ms": d.error_drawn.mean(), "error of 'copy', ms": d.error_copy.mean(), "error of 'rate', ms": d.error_rate.mean(), "better than 'copy' for": of(beats_copy),
                  "better than 'rate' for": of(beats_rate), "r of drawn and real change over people": d.drawn.corr(d.real), "the same for 'rate'": d.rate.corr(d.real),
+                 "from recording to recording of a person": same[0], "the same without the heart rate": same[1],
                  "no T wave found": f"{d.missing.mean():.0%}", "drawn change at rest, ms": rest.drawn.median(), "real change at rest, ms": rest.real.median()}
+        answers[m] = {"1. does the T wave move?": "yes" if share >= 0.5 and two_thirds(beats_copy) else "no", "2. more than the heart rate?": "yes" if two_thirds(beats_rate) else "no"}
+        if m == UNSEEN:
+            continue
+        p = b.loc[m]
+        beats_paste = p.r_new > p.copy_new
         nb[m] = {"patients": len(p), "new beats": int(p.new.sum()), "r, new beats": p.r_new.mean(), "r of 'copy', new beats": p.copy_new.mean(), "above 'copy' for": of(beats_paste), "r, other beats": p.r_other.mean(),
                  "AUC, drawn beat unlike the clip": p.auc_drawn.mean(), "AUC, vibration unlike the clip": p.auc_vibration.mean()}
-        answers[m] = {"1. does the T wave move?": "yes" if share >= 0.5 and two_thirds(beats_copy) else "no", "2. more than the heart rate?": "yes" if two_thirds(beats_rate) else "no",
-                      "3. is the new shape drawn?": "no" if not two_thirds(beats_paste) else "yes" if p.r_new.mean() >= 0.5 else "partly", "4. is it noticed?": "yes" if p.auc_drawn.mean() >= 0.8 else "no"}
+        answers[m] |= {"3. is the new shape drawn?": "no" if not two_thirds(beats_paste) else "yes" if p.r_new.mean() >= 0.5 else "partly", "4. is it noticed?": "yes" if p.auc_drawn.mean() >= 0.8 else "no"}
+    p = b.loc[NEW]
+    apart = {name: {"patients": len(g), "r, new beats": g.r_new.mean(), "r of 'copy', new beats": g.copy_new.mean(), "above 'copy' for": of(g.r_new > g.copy_new), "AUC, drawn beat unlike the clip": g.auc_drawn.mean()}
+             for name, g in (("the shape is in the clip, without a usable mark", p[p.in_clip >= 0.5]), ("the shape is not in the clip", p[p.in_clip < 0.5]))}
     table = lambda d, digits=2: pd.DataFrame(d).T.infer_objects().round(digits).to_markdown()
     lines = ["# Does the drawn ECG show something that is not in the clip? (generated by scripts/new_or_copied.py)", "", "Limits and questions: see the script; they were fixed before any model was run.", "",
-             "## Answers (the first row decides)", "", table(answers), "", "## A. The T wave after exercise, clip from rest", "", table(ex, 1), "",
+             f"## Answers (the first row decides; '{UNSEEN}' was added after the first results)", "", table({m: {q: a.get(q, "not tested") for q in answers[NEW]} for m, a in answers.items()}), "", "## A. The T wave after exercise, clip from rest", "", table(ex, 1), "",
              f"Changes: median over people. Errors: mean over people. The rule 'rate' uses the power {np.mean(list(power.values())):.2f}.", "",
-             "## B. Beats with a shape that the clip does not have", "", table(nb), "", "Patient by patient, the model that reads the clip:", "", b.loc[NEW].drop(columns="seed").round(2).to_markdown(), ""]
+             "## B. Beats with a shape that the clip does not have", "", table(nb), "", "Added after the first results: is the shape somewhere in the clip after all? The model that reads the clip:", "", table(apart), "", "Patient by patient, the model that reads the clip (in_clip: share of the new beats that match somewhere in the clip):", "", b.loc[NEW].drop(columns="seed").round(2).to_markdown(), ""]
     (OUT / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 
@@ -220,7 +250,8 @@ def figure():
     import matplotlib.pyplot as plt
     from .figures import BLUE, INK, INK2, MUTED, SURFACE
     d = changes(pd.read_csv(OUT / "exercise.csv"))[0].loc[NEW, "A"]
-    p = pd.read_csv(OUT / "beats.csv").query("method == @NEW").groupby("patient")[["copy_new", "r_new"]].mean().sort_values("r_new")
+    p = pd.read_csv(OUT / "beats.csv").query("method == @NEW").groupby("patient")[["copy_new", "r_new", "in_clip"]].mean()
+    p = p.assign(found=p.in_clip >= 0.5).sort_values(["found", "r_new"])
     fig, (a, b) = plt.subplots(1, 2, figsize=(11, 4.8), facecolor=SURFACE)
     lim = [min(d.real.min(), d.drawn.min()) - 5, max(d.real.max(), d.drawn.max(), 0) + 5]
     a.plot(lim, lim, color=MUTED, lw=1, ls="--")
@@ -230,13 +261,16 @@ def figure():
     a.plot(d.real, d.drawn, "o", ms=8, color=BLUE, mec=SURFACE)
     a.set(xlabel="real change of the T wave after exercise, ms", ylabel="drawn change, ms", xlim=lim, ylim=lim)
     a.set_title(f"T wave after exercise, {len(d)} people", fontsize=10, loc="left", color=INK)
-    for i, (x0, x1) in enumerate(p.to_numpy()):
+    b.axhline((~p.found).sum() - 0.5, color=MUTED, lw=1, ls="--")
+    b.text(1, (~p.found).sum() - 0.4, "found elsewhere in the clip", fontsize=8, color=INK2, ha="right", va="bottom")
+    b.text(1, (~p.found).sum() - 0.6, "not in the clip", fontsize=8, color=INK2, ha="right", va="top")
+    for i, (x0, x1) in enumerate(p[["copy_new", "r_new"]].to_numpy()):
         b.plot([x0, x1], [i, i], color=MUTED, lw=1.5, zorder=1)
     b.plot(p.copy_new, range(len(p)), "o", ms=8, mfc=SURFACE, mec=INK2, mew=1.5, label="a copy of the clip's beat")
     b.plot(p.r_new, range(len(p)), "o", ms=8, color=BLUE, label="drawn from the vibration")
     b.set_yticks(range(len(p)), p.index, fontsize=8)
     b.set(xlabel="r with the real beat")
-    b.set_title(f"Beats with a shape that the clip lacks, {len(p)} patients", fontsize=10, loc="left", color=INK, pad=22)
+    b.set_title(f"Beats unlike the marked beats of the clip, {len(p)} patients", fontsize=10, loc="left", color=INK, pad=22)
     b.legend(fontsize=8, frameon=False, labelcolor=INK2, ncol=2, loc="lower left", bbox_to_anchor=(0, 1))
     for ax in (a, b):
         ax.set_facecolor(SURFACE)
@@ -248,7 +282,7 @@ def figure():
 
 
 def main():
-    parts = {"exercise": run_exercise, "beats": run_beats, "summary": summarize, "figure": figure}
+    parts = {"exercise": run_exercise, "unseen": lambda: run_exercise(methods=[UNSEEN]), "beats": run_beats, "summary": summarize, "figure": figure}
     ap = argparse.ArgumentParser()
     ap.add_argument("--part", nargs="+", default=list(parts), choices=list(parts))
     args = ap.parse_args()

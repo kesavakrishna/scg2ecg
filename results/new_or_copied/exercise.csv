@@ -1,0 +1,1688 @@
+subject,clip_t,clip_rr,file,state,method,seed,real_t,drawn_t,real_rr,drawn_rr
+12,192,716,120,B,"reads the clip, all people",0,192,198,687,689
+12,192,716,121,B,"reads the clip, all people",0,194,196,685,685
+12,192,716,122,B,"reads the clip, all people",0,190,196,653,655
+12,192,716,124,A,"reads the clip, all people",0,156,156,441,442
+12,192,716,125,A,"reads the clip, all people",0,166,166,506,505
+12,192,716,126,A,"reads the clip, all people",0,172,170,547,546
+12,192,716,120,B,"reads the clip, all people",1,192,194,687,688
+12,192,716,121,B,"reads the clip, all people",1,194,192,685,684
+12,192,716,122,B,"reads the clip, all people",1,190,192,653,655
+12,192,716,124,A,"reads the clip, all people",1,156,146,441,442
+12,192,716,125,A,"reads the clip, all people",1,166,158,506,504
+12,192,716,126,A,"reads the clip, all people",1,172,164,547,547
+12,192,716,120,B,"reads the clip, all people",2,192,194,687,688
+12,192,716,121,B,"reads the clip, all people",2,194,194,685,685
+12,192,716,122,B,"reads the clip, all people",2,190,192,653,655
+12,192,716,124,A,"reads the clip, all people",2,156,152,441,441
+12,192,716,125,A,"reads the clip, all people",2,166,160,506,505
+12,192,716,126,A,"reads the clip, all people",2,172,166,547,546
+12,192,716,120,B,"fine-tuned, CEBS people",0,192,192,687,687
+12,192,716,121,B,"fine-tuned, CEBS people",0,194,190,685,682
+12,192,716,122,B,"fine-tuned, CEBS people",0,190,188,653,655
+12,192,716,124,A,"fine-tuned, CEBS people",0,156,,441,442
+12,192,716,125,A,"fine-tuned, CEBS people",0,166,178,506,506
+12,192,716,126,A,"fine-tuned, CEBS people",0,172,184,547,547
+12,192,716,120,B,"fine-tuned, CEBS people",1,192,194,687,688
+12,192,716,121,B,"fine-tuned, CEBS people",1,194,190,685,684
+12,192,716,122,B,"fine-tuned, CEBS people",1,190,190,653,654
+12,192,716,124,A,"fine-tuned, CEBS people",1,156,274,441,449
+12,192,716,125,A,"fine-tuned, CEBS people",1,166,156,506,508
+12,192,716,126,A,"fine-tuned, CEBS people",1,172,174,547,548
+12,192,716,120,B,"fine-tuned, CEBS people",2,192,192,687,687
+12,192,716,121,B,"fine-tuned, CEBS people",2,194,190,685,687
+12,192,716,122,B,"fine-tuned, CEBS people",2,190,188,653,655
+12,192,716,124,A,"fine-tuned, CEBS people",2,156,218,441,476
+12,192,716,125,A,"fine-tuned, CEBS people",2,166,192,506,506
+12,192,716,126,A,"fine-tuned, CEBS people",2,172,172,547,547
+12,192,716,120,B,lookup,0,192,196,687,689
+12,192,716,121,B,lookup,0,194,192,685,684
+12,192,716,122,B,lookup,0,190,192,653,655
+12,192,716,124,A,lookup,0,156,204,441,442
+12,192,716,125,A,lookup,0,166,202,506,504
+12,192,716,126,A,lookup,0,172,194,547,546
+20,240,675,201,B,"reads the clip, all people",0,238,236,676,676
+20,240,675,202,B,"reads the clip, all people",0,238,234,660,658
+20,240,675,204,A,"reads the clip, all people",0,184,200,496,498
+20,240,675,205,A,"reads the clip, all people",0,196,210,538,540
+20,240,675,206,A,"reads the clip, all people",0,202,212,560,561
+20,240,675,207,A,"reads the clip, all people",0,212,206,570,570
+20,240,675,208,A,"reads the clip, all people",0,218,212,572,568
+20,240,675,209,A,"reads the clip, all people",0,222,216,568,564
+20,240,675,210,A,"reads the clip, all people",0,220,226,562,564
+20,240,675,211,A,"reads the clip, all people",0,214,218,550,549
+20,240,675,201,B,"reads the clip, all people",1,238,232,676,676
+20,240,675,202,B,"reads the clip, all people",1,238,230,660,658
+20,240,675,204,A,"reads the clip, all people",1,184,192,496,498
+20,240,675,205,A,"reads the clip, all people",1,196,204,538,540
+20,240,675,206,A,"reads the clip, all people",1,202,210,560,558
+20,240,675,207,A,"reads the clip, all people",1,212,206,570,572
+20,240,675,208,A,"reads the clip, all people",1,218,208,572,570
+20,240,675,209,A,"reads the clip, all people",1,222,204,568,568
+20,240,675,210,A,"reads the clip, all people",1,220,210,562,564
+20,240,675,211,A,"reads the clip, all people",1,214,206,550,550
+20,240,675,201,B,"reads the clip, all people",2,238,226,676,677
+20,240,675,202,B,"reads the clip, all people",2,238,226,660,658
+20,240,675,204,A,"reads the clip, all people",2,184,192,496,498
+20,240,675,205,A,"reads the clip, all people",2,196,202,538,539
+20,240,675,206,A,"reads the clip, all people",2,202,212,560,560
+20,240,675,207,A,"reads the clip, all people",2,212,206,570,572
+20,240,675,208,A,"reads the clip, all people",2,218,200,572,574
+20,240,675,209,A,"reads the clip, all people",2,222,208,568,570
+20,240,675,210,A,"reads the clip, all people",2,220,214,562,564
+20,240,675,211,A,"reads the clip, all people",2,214,212,550,550
+20,240,675,201,B,"fine-tuned, CEBS people",0,238,230,676,676
+20,240,675,202,B,"fine-tuned, CEBS people",0,238,202,660,658
+20,240,675,204,A,"fine-tuned, CEBS people",0,184,138,496,498
+20,240,675,205,A,"fine-tuned, CEBS people",0,196,148,538,540
+20,240,675,206,A,"fine-tuned, CEBS people",0,202,192,560,560
+20,240,675,207,A,"fine-tuned, CEBS people",0,212,178,570,569
+20,240,675,208,A,"fine-tuned, CEBS people",0,218,152,572,573
+20,240,675,209,A,"fine-tuned, CEBS people",0,222,190,568,570
+20,240,675,210,A,"fine-tuned, CEBS people",0,220,204,562,567
+20,240,675,211,A,"fine-tuned, CEBS people",0,214,200,550,550
+20,240,675,201,B,"fine-tuned, CEBS people",1,238,224,676,676
+20,240,675,202,B,"fine-tuned, CEBS people",1,238,208,660,657
+20,240,675,204,A,"fine-tuned, CEBS people",1,184,,496,498
+20,240,675,205,A,"fine-tuned, CEBS people",1,196,180,538,546
+20,240,675,206,A,"fine-tuned, CEBS people",1,202,198,560,560
+20,240,675,207,A,"fine-tuned, CEBS people",1,212,134,570,570
+20,240,675,208,A,"fine-tuned, CEBS people",1,218,186,572,580
+20,240,675,209,A,"fine-tuned, CEBS people",1,222,202,568,568
+20,240,675,210,A,"fine-tuned, CEBS people",1,220,202,562,564
+20,240,675,211,A,"fine-tuned, CEBS people",1,214,204,550,550
+20,240,675,201,B,"fine-tuned, CEBS people",2,238,228,676,676
+20,240,675,202,B,"fine-tuned, CEBS people",2,238,232,660,658
+20,240,675,204,A,"fine-tuned, CEBS people",2,184,184,496,498
+20,240,675,205,A,"fine-tuned, CEBS people",2,196,190,538,546
+20,240,675,206,A,"fine-tuned, CEBS people",2,202,194,560,566
+20,240,675,207,A,"fine-tuned, CEBS people",2,212,190,570,582
+20,240,675,208,A,"fine-tuned, CEBS people",2,218,204,572,568
+20,240,675,209,A,"fine-tuned, CEBS people",2,222,198,568,571
+20,240,675,210,A,"fine-tuned, CEBS people",2,220,220,562,564
+20,240,675,211,A,"fine-tuned, CEBS people",2,214,216,550,550
+20,240,675,201,B,lookup,0,238,236,676,677
+20,240,675,202,B,lookup,0,238,236,660,658
+20,240,675,204,A,lookup,0,184,180,496,494
+20,240,675,205,A,lookup,0,196,188,538,540
+20,240,675,206,A,lookup,0,202,196,560,560
+20,240,675,207,A,lookup,0,212,202,570,572
+20,240,675,208,A,lookup,0,218,200,572,574
+20,240,675,209,A,lookup,0,222,202,568,568
+20,240,675,210,A,lookup,0,220,200,562,564
+20,240,675,211,A,lookup,0,214,200,550,548
+28,230,722,283,B,"reads the clip, all people",0,226,234,728,730
+28,230,722,284,B,"reads the clip, all people",0,240,238,733,741
+28,230,722,286,A,"reads the clip, all people",0,194,186,472,485
+28,230,722,287,A,"reads the clip, all people",0,218,206,562,560
+28,230,722,288,A,"reads the clip, all people",0,236,212,610,611
+28,230,722,289,A,"reads the clip, all people",0,246,222,634,636
+28,230,722,290,A,"reads the clip, all people",0,244,226,650,654
+28,230,722,291,A,"reads the clip, all people",0,254,228,631,630
+28,230,722,292,A,"reads the clip, all people",0,256,224,617,616
+28,230,722,293,A,"reads the clip, all people",0,250,228,618,622
+28,230,722,294,A,"reads the clip, all people",0,238,228,602,600
+28,230,722,283,B,"reads the clip, all people",1,226,236,728,728
+28,230,722,284,B,"reads the clip, all people",1,240,238,733,727
+28,230,722,286,A,"reads the clip, all people",1,194,184,472,490
+28,230,722,287,A,"reads the clip, all people",1,218,208,562,566
+28,230,722,288,A,"reads the clip, all people",1,236,208,610,614
+28,230,722,289,A,"reads the clip, all people",1,246,226,634,625
+28,230,722,290,A,"reads the clip, all people",1,244,232,650,652
+28,230,722,291,A,"reads the clip, all people",1,254,224,631,628
+28,230,722,292,A,"reads the clip, all people",1,256,226,617,616
+28,230,722,293,A,"reads the clip, all people",1,250,224,618,621
+28,230,722,294,A,"reads the clip, all people",1,238,226,602,601
+28,230,722,283,B,"reads the clip, all people",2,226,234,728,728
+28,230,722,284,B,"reads the clip, all people",2,240,232,733,733
+28,230,722,286,A,"reads the clip, all people",2,194,178,472,498
+28,230,722,287,A,"reads the clip, all people",2,218,198,562,561
+28,230,722,288,A,"reads the clip, all people",2,236,202,610,620
+28,230,722,289,A,"reads the clip, all people",2,246,220,634,640
+28,230,722,290,A,"reads the clip, all people",2,244,228,650,651
+28,230,722,291,A,"reads the clip, all people",2,254,226,631,628
+28,230,722,292,A,"reads the clip, all people",2,256,222,617,620
+28,230,722,293,A,"reads the clip, all people",2,250,220,618,620
+28,230,722,294,A,"reads the clip, all people",2,238,222,602,600
+28,230,722,283,B,"fine-tuned, CEBS people",0,226,242,728,726
+28,230,722,284,B,"fine-tuned, CEBS people",0,240,246,733,726
+28,230,722,286,A,"fine-tuned, CEBS people",0,194,190,472,472
+28,230,722,287,A,"fine-tuned, CEBS people",0,218,202,562,568
+28,230,722,288,A,"fine-tuned, CEBS people",0,236,198,610,620
+28,230,722,289,A,"fine-tuned, CEBS people",0,246,188,634,622
+28,230,722,290,A,"fine-tuned, CEBS people",0,244,208,650,647
+28,230,722,291,A,"fine-tuned, CEBS people",0,254,234,631,638
+28,230,722,292,A,"fine-tuned, CEBS people",0,256,234,617,614
+28,230,722,293,A,"fine-tuned, CEBS people",0,250,236,618,634
+28,230,722,294,A,"fine-tuned, CEBS people",0,238,242,602,596
+28,230,722,283,B,"fine-tuned, CEBS people",1,226,226,728,728
+28,230,722,284,B,"fine-tuned, CEBS people",1,240,224,733,742
+28,230,722,286,A,"fine-tuned, CEBS people",1,194,172,472,485
+28,230,722,287,A,"fine-tuned, CEBS people",1,218,196,562,572
+28,230,722,288,A,"fine-tuned, CEBS people",1,236,206,610,652
+28,230,722,289,A,"fine-tuned, CEBS people",1,246,212,634,618
+28,230,722,290,A,"fine-tuned, CEBS people",1,244,232,650,648
+28,230,722,291,A,"fine-tuned, CEBS people",1,254,208,631,631
+28,230,722,292,A,"fine-tuned, CEBS people",1,256,256,617,622
+28,230,722,293,A,"fine-tuned, CEBS people",1,250,234,618,616
+28,230,722,294,A,"fine-tuned, CEBS people",1,238,236,602,604
+28,230,722,283,B,"fine-tuned, CEBS people",2,226,232,728,732
+28,230,722,284,B,"fine-tuned, CEBS people",2,240,228,733,726
+28,230,722,286,A,"fine-tuned, CEBS people",2,194,246,472,472
+28,230,722,287,A,"fine-tuned, CEBS people",2,218,172,562,560
+28,230,722,288,A,"fine-tuned, CEBS people",2,236,178,610,636
+28,230,722,289,A,"fine-tuned, CEBS people",2,246,206,634,654
+28,230,722,290,A,"fine-tuned, CEBS people",2,244,230,650,686
+28,230,722,291,A,"fine-tuned, CEBS people",2,254,232,631,638
+28,230,722,292,A,"fine-tuned, CEBS people",2,256,210,617,614
+28,230,722,293,A,"fine-tuned, CEBS people",2,250,230,618,623
+28,230,722,294,A,"fine-tuned, CEBS people",2,238,246,602,608
+28,230,722,283,B,lookup,0,226,228,728,728
+28,230,722,284,B,lookup,0,240,228,733,730
+28,230,722,286,A,lookup,0,194,244,472,614
+28,230,722,287,A,lookup,0,218,242,562,570
+28,230,722,288,A,lookup,0,236,234,610,622
+28,230,722,289,A,lookup,0,246,234,634,630
+28,230,722,290,A,lookup,0,244,246,650,650
+28,230,722,291,A,lookup,0,254,246,631,628
+28,230,722,292,A,lookup,0,256,248,617,620
+28,230,722,293,A,lookup,0,250,250,618,619
+28,230,722,294,A,lookup,0,238,250,602,602
+31,234,692,316,B,"reads the clip, all people",0,236,238,693,693
+31,234,692,317,B,"reads the clip, all people",0,240,238,694,694
+31,234,692,319,A,"reads the clip, all people",0,166,186,457,462
+31,234,692,320,A,"reads the clip, all people",0,190,208,516,516
+31,234,692,321,A,"reads the clip, all people",0,198,212,523,524
+31,234,692,322,A,"reads the clip, all people",0,208,220,528,528
+31,234,692,323,A,"reads the clip, all people",0,204,224,536,535
+31,234,692,324,A,"reads the clip, all people",0,212,226,543,548
+31,234,692,316,B,"reads the clip, all people",1,236,240,693,692
+31,234,692,317,B,"reads the clip, all people",1,240,240,694,695
+31,234,692,319,A,"reads the clip, all people",1,166,186,457,456
+31,234,692,320,A,"reads the clip, all people",1,190,202,516,514
+31,234,692,321,A,"reads the clip, all people",1,198,208,523,522
+31,234,692,322,A,"reads the clip, all people",1,208,214,528,528
+31,234,692,323,A,"reads the clip, all people",1,204,218,536,537
+31,234,692,324,A,"reads the clip, all people",1,212,220,543,546
+31,234,692,316,B,"reads the clip, all people",2,236,238,693,693
+31,234,692,317,B,"reads the clip, all people",2,240,238,694,694
+31,234,692,319,A,"reads the clip, all people",2,166,186,457,462
+31,234,692,320,A,"reads the clip, all people",2,190,204,516,514
+31,234,692,321,A,"reads the clip, all people",2,198,212,523,522
+31,234,692,322,A,"reads the clip, all people",2,208,214,528,528
+31,234,692,323,A,"reads the clip, all people",2,204,220,536,535
+31,234,692,324,A,"reads the clip, all people",2,212,222,543,548
+31,234,692,316,B,"fine-tuned, CEBS people",0,236,238,693,693
+31,234,692,317,B,"fine-tuned, CEBS people",0,240,236,694,693
+31,234,692,319,A,"fine-tuned, CEBS people",0,166,242,457,480
+31,234,692,320,A,"fine-tuned, CEBS people",0,190,198,516,516
+31,234,692,321,A,"fine-tuned, CEBS people",0,198,204,523,521
+31,234,692,322,A,"fine-tuned, CEBS people",0,208,214,528,530
+31,234,692,323,A,"fine-tuned, CEBS people",0,204,224,536,536
+31,234,692,324,A,"fine-tuned, CEBS people",0,212,224,543,550
+31,234,692,316,B,"fine-tuned, CEBS people",1,236,236,693,694
+31,234,692,317,B,"fine-tuned, CEBS people",1,240,236,694,695
+31,234,692,319,A,"fine-tuned, CEBS people",1,166,270,457,462
+31,234,692,320,A,"fine-tuned, CEBS people",1,190,264,516,514
+31,234,692,321,A,"fine-tuned, CEBS people",1,198,254,523,522
+31,234,692,322,A,"fine-tuned, CEBS people",1,208,250,528,530
+31,234,692,323,A,"fine-tuned, CEBS people",1,204,240,536,536
+31,234,692,324,A,"fine-tuned, CEBS people",1,212,240,543,543
+31,234,692,316,B,"fine-tuned, CEBS people",2,236,238,693,692
+31,234,692,317,B,"fine-tuned, CEBS people",2,240,234,694,695
+31,234,692,319,A,"fine-tuned, CEBS people",2,166,250,457,470
+31,234,692,320,A,"fine-tuned, CEBS people",2,190,228,516,518
+31,234,692,321,A,"fine-tuned, CEBS people",2,198,220,523,524
+31,234,692,322,A,"fine-tuned, CEBS people",2,208,220,528,528
+31,234,692,323,A,"fine-tuned, CEBS people",2,204,226,536,534
+31,234,692,324,A,"fine-tuned, CEBS people",2,212,228,543,540
+31,234,692,316,B,lookup,0,236,234,693,692
+31,234,692,317,B,lookup,0,240,234,694,692
+31,234,692,319,A,lookup,0,166,248,457,468
+31,234,692,320,A,lookup,0,190,242,516,590
+31,234,692,321,A,lookup,0,198,236,523,526
+31,234,692,322,A,lookup,0,208,230,528,530
+31,234,692,323,A,lookup,0,204,232,536,536
+31,234,692,324,A,lookup,0,212,232,543,550
+19,234,632,189,B,"reads the clip, all people",0,252,234,560,563
+19,234,632,190,B,"reads the clip, all people",0,246,238,568,566
+19,234,632,192,A,"reads the clip, all people",0,202,218,510,508
+19,234,632,193,A,"reads the clip, all people",0,206,224,530,530
+19,234,632,194,A,"reads the clip, all people",0,220,226,522,522
+19,234,632,195,A,"reads the clip, all people",0,238,232,544,544
+19,234,632,196,A,"reads the clip, all people",0,236,232,556,556
+19,234,632,197,A,"reads the clip, all people",0,214,228,530,530
+19,234,632,198,A,"reads the clip, all people",0,242,228,540,540
+19,234,632,199,A,"reads the clip, all people",0,224,232,542,542
+19,234,632,189,B,"reads the clip, all people",1,252,228,560,562
+19,234,632,190,B,"reads the clip, all people",1,246,232,568,566
+19,234,632,192,A,"reads the clip, all people",1,202,210,510,508
+19,234,632,193,A,"reads the clip, all people",1,206,218,530,530
+19,234,632,194,A,"reads the clip, all people",1,220,216,522,522
+19,234,632,195,A,"reads the clip, all people",1,238,222,544,544
+19,234,632,196,A,"reads the clip, all people",1,236,224,556,556
+19,234,632,197,A,"reads the clip, all people",1,214,220,530,530
+19,234,632,198,A,"reads the clip, all people",1,242,220,540,541
+19,234,632,199,A,"reads the clip, all people",1,224,224,542,542
+19,234,632,189,B,"reads the clip, all people",2,252,230,560,562
+19,234,632,190,B,"reads the clip, all people",2,246,232,568,566
+19,234,632,192,A,"reads the clip, all people",2,202,214,510,508
+19,234,632,193,A,"reads the clip, all people",2,206,216,530,530
+19,234,632,194,A,"reads the clip, all people",2,220,218,522,521
+19,234,632,195,A,"reads the clip, all people",2,238,224,544,544
+19,234,632,196,A,"reads the clip, all people",2,236,224,556,556
+19,234,632,197,A,"reads the clip, all people",2,214,222,530,530
+19,234,632,198,A,"reads the clip, all people",2,242,224,540,540
+19,234,632,199,A,"reads the clip, all people",2,224,226,542,542
+19,234,632,189,B,"fine-tuned, CEBS people",0,252,222,560,562
+19,234,632,190,B,"fine-tuned, CEBS people",0,246,220,568,566
+19,234,632,192,A,"fine-tuned, CEBS people",0,202,310,510,510
+19,234,632,193,A,"fine-tuned, CEBS people",0,206,254,530,530
+19,234,632,194,A,"fine-tuned, CEBS people",0,220,260,522,521
+19,234,632,195,A,"fine-tuned, CEBS people",0,238,174,544,545
+19,234,632,196,A,"fine-tuned, CEBS people",0,236,176,556,556
+19,234,632,197,A,"fine-tuned, CEBS people",0,214,216,530,532
+19,234,632,198,A,"fine-tuned, CEBS people",0,242,228,540,542
+19,234,632,199,A,"fine-tuned, CEBS people",0,224,216,542,542
+19,234,632,189,B,"fine-tuned, CEBS people",1,252,242,560,560
+19,234,632,190,B,"fine-tuned, CEBS people",1,246,236,568,568
+19,234,632,192,A,"fine-tuned, CEBS people",1,202,234,510,514
+19,234,632,193,A,"fine-tuned, CEBS people",1,206,240,530,530
+19,234,632,194,A,"fine-tuned, CEBS people",1,220,218,522,520
+19,234,632,195,A,"fine-tuned, CEBS people",1,238,226,544,544
+19,234,632,196,A,"fine-tuned, CEBS people",1,236,226,556,556
+19,234,632,197,A,"fine-tuned, CEBS people",1,214,226,530,530
+19,234,632,198,A,"fine-tuned, CEBS people",1,242,224,540,542
+19,234,632,199,A,"fine-tuned, CEBS people",1,224,224,542,542
+19,234,632,189,B,"fine-tuned, CEBS people",2,252,236,560,561
+19,234,632,190,B,"fine-tuned, CEBS people",2,246,234,568,566
+19,234,632,192,A,"fine-tuned, CEBS people",2,202,,510,508
+19,234,632,193,A,"fine-tuned, CEBS people",2,206,194,530,531
+19,234,632,194,A,"fine-tuned, CEBS people",2,220,252,522,522
+19,234,632,195,A,"fine-tuned, CEBS people",2,238,202,544,544
+19,234,632,196,A,"fine-tuned, CEBS people",2,236,258,556,556
+19,234,632,197,A,"fine-tuned, CEBS people",2,214,256,530,531
+19,234,632,198,A,"fine-tuned, CEBS people",2,242,226,540,541
+19,234,632,199,A,"fine-tuned, CEBS people",2,224,276,542,542
+19,234,632,189,B,lookup,0,252,244,560,561
+19,234,632,190,B,lookup,0,246,240,568,568
+19,234,632,192,A,lookup,0,202,240,510,510
+19,234,632,193,A,lookup,0,206,238,530,530
+19,234,632,194,A,lookup,0,220,238,522,522
+19,234,632,195,A,lookup,0,238,238,544,544
+19,234,632,196,A,lookup,0,236,238,556,556
+19,234,632,197,A,lookup,0,214,238,530,531
+19,234,632,198,A,lookup,0,242,240,540,540
+19,234,632,199,A,lookup,0,224,242,542,541
+9,264,801,89,B,"reads the clip, all people",0,262,260,767,768
+9,264,801,90,B,"reads the clip, all people",0,256,262,822,824
+9,264,801,92,A,"reads the clip, all people",0,188,206,544,542
+9,264,801,93,A,"reads the clip, all people",0,204,214,582,582
+9,264,801,94,A,"reads the clip, all people",0,222,228,617,616
+9,264,801,95,A,"reads the clip, all people",0,230,236,630,628
+9,264,801,96,A,"reads the clip, all people",0,242,240,649,649
+9,264,801,97,A,"reads the clip, all people",0,248,252,666,666
+9,264,801,98,A,"reads the clip, all people",0,246,254,624,622
+9,264,801,89,B,"reads the clip, all people",1,262,256,767,767
+9,264,801,90,B,"reads the clip, all people",1,256,260,822,824
+9,264,801,92,A,"reads the clip, all people",1,188,206,544,544
+9,264,801,93,A,"reads the clip, all people",1,204,212,582,584
+9,264,801,94,A,"reads the clip, all people",1,222,226,617,616
+9,264,801,95,A,"reads the clip, all people",1,230,232,630,630
+9,264,801,96,A,"reads the clip, all people",1,242,238,649,649
+9,264,801,97,A,"reads the clip, all people",1,248,248,666,667
+9,264,801,98,A,"reads the clip, all people",1,246,246,624,624
+9,264,801,89,B,"reads the clip, all people",2,262,260,767,768
+9,264,801,90,B,"reads the clip, all people",2,256,262,822,824
+9,264,801,92,A,"reads the clip, all people",2,188,198,544,544
+9,264,801,93,A,"reads the clip, all people",2,204,206,582,582
+9,264,801,94,A,"reads the clip, all people",2,222,220,617,617
+9,264,801,95,A,"reads the clip, all people",2,230,228,630,630
+9,264,801,96,A,"reads the clip, all people",2,242,234,649,650
+9,264,801,97,A,"reads the clip, all people",2,248,246,666,666
+9,264,801,98,A,"reads the clip, all people",2,246,246,624,622
+9,264,801,89,B,"fine-tuned, CEBS people",0,262,262,767,764
+9,264,801,90,B,"fine-tuned, CEBS people",0,256,268,822,822
+9,264,801,92,A,"fine-tuned, CEBS people",0,188,242,544,548
+9,264,801,93,A,"fine-tuned, CEBS people",0,204,230,582,582
+9,264,801,94,A,"fine-tuned, CEBS people",0,222,212,617,618
+9,264,801,95,A,"fine-tuned, CEBS people",0,230,226,630,632
+9,264,801,96,A,"fine-tuned, CEBS people",0,242,238,649,650
+9,264,801,97,A,"fine-tuned, CEBS people",0,248,254,666,668
+9,264,801,98,A,"fine-tuned, CEBS people",0,246,256,624,623
+9,264,801,89,B,"fine-tuned, CEBS people",1,262,262,767,768
+9,264,801,90,B,"fine-tuned, CEBS people",1,256,264,822,822
+9,264,801,92,A,"fine-tuned, CEBS people",1,188,282,544,548
+9,264,801,93,A,"fine-tuned, CEBS people",1,204,178,582,594
+9,264,801,94,A,"fine-tuned, CEBS people",1,222,210,617,618
+9,264,801,95,A,"fine-tuned, CEBS people",1,230,220,630,626
+9,264,801,96,A,"fine-tuned, CEBS people",1,242,230,649,650
+9,264,801,97,A,"fine-tuned, CEBS people",1,248,254,666,670
+9,264,801,98,A,"fine-tuned, CEBS people",1,246,252,624,624
+9,264,801,89,B,"fine-tuned, CEBS people",2,262,258,767,765
+9,264,801,90,B,"fine-tuned, CEBS people",2,256,262,822,822
+9,264,801,92,A,"fine-tuned, CEBS people",2,188,250,544,556
+9,264,801,93,A,"fine-tuned, CEBS people",2,204,312,582,586
+9,264,801,94,A,"fine-tuned, CEBS people",2,222,218,617,634
+9,264,801,95,A,"fine-tuned, CEBS people",2,230,222,630,626
+9,264,801,96,A,"fine-tuned, CEBS people",2,242,230,649,650
+9,264,801,97,A,"fine-tuned, CEBS people",2,248,248,666,668
+9,264,801,98,A,"fine-tuned, CEBS people",2,246,244,624,620
+9,264,801,89,B,lookup,0,262,266,767,766
+9,264,801,90,B,lookup,0,256,266,822,822
+9,264,801,92,A,lookup,0,188,162,544,543
+9,264,801,93,A,lookup,0,204,152,582,580
+9,264,801,94,A,lookup,0,222,172,617,615
+9,264,801,95,A,lookup,0,230,170,630,636
+9,264,801,96,A,lookup,0,242,256,649,649
+9,264,801,97,A,lookup,0,248,260,666,666
+9,264,801,98,A,lookup,0,246,260,624,623
+13,278,861,128,B,"reads the clip, all people",0,276,270,906,908
+13,278,861,129,B,"reads the clip, all people",0,274,264,816,816
+13,278,861,131,A,"reads the clip, all people",0,198,216,560,566
+13,278,861,132,A,"reads the clip, all people",0,216,242,766,764
+13,278,861,133,A,"reads the clip, all people",0,234,242,757,760
+13,278,861,134,A,"reads the clip, all people",0,260,254,810,810
+13,278,861,135,A,"reads the clip, all people",0,264,260,747,746
+13,278,861,128,B,"reads the clip, all people",1,276,266,906,906
+13,278,861,129,B,"reads the clip, all people",1,274,262,816,816
+13,278,861,131,A,"reads the clip, all people",1,198,206,560,557
+13,278,861,132,A,"reads the clip, all people",1,216,240,766,763
+13,278,861,133,A,"reads the clip, all people",1,234,242,757,760
+13,278,861,134,A,"reads the clip, all people",1,260,254,810,810
+13,278,861,135,A,"reads the clip, all people",1,264,260,747,746
+13,278,861,128,B,"reads the clip, all people",2,276,268,906,906
+13,278,861,129,B,"reads the clip, all people",2,274,262,816,815
+13,278,861,131,A,"reads the clip, all people",2,198,210,560,565
+13,278,861,132,A,"reads the clip, all people",2,216,240,766,762
+13,278,861,133,A,"reads the clip, all people",2,234,242,757,760
+13,278,861,134,A,"reads the clip, all people",2,260,256,810,812
+13,278,861,135,A,"reads the clip, all people",2,264,260,747,746
+13,278,861,128,B,"fine-tuned, CEBS people",0,276,274,906,910
+13,278,861,129,B,"fine-tuned, CEBS people",0,274,264,816,817
+13,278,861,131,A,"fine-tuned, CEBS people",0,198,254,560,666
+13,278,861,132,A,"fine-tuned, CEBS people",0,216,274,766,714
+13,278,861,133,A,"fine-tuned, CEBS people",0,234,242,757,738
+13,278,861,134,A,"fine-tuned, CEBS people",0,260,250,810,808
+13,278,861,135,A,"fine-tuned, CEBS people",0,264,258,747,748
+13,278,861,128,B,"fine-tuned, CEBS people",1,276,270,906,908
+13,278,861,129,B,"fine-tuned, CEBS people",1,274,266,816,816
+13,278,861,131,A,"fine-tuned, CEBS people",1,198,248,560,733
+13,278,861,132,A,"fine-tuned, CEBS people",1,216,238,766,740
+13,278,861,133,A,"fine-tuned, CEBS people",1,234,222,757,712
+13,278,861,134,A,"fine-tuned, CEBS people",1,260,256,810,808
+13,278,861,135,A,"fine-tuned, CEBS people",1,264,266,747,750
+13,278,861,128,B,"fine-tuned, CEBS people",2,276,272,906,908
+13,278,861,129,B,"fine-tuned, CEBS people",2,274,266,816,817
+13,278,861,131,A,"fine-tuned, CEBS people",2,198,226,560,560
+13,278,861,132,A,"fine-tuned, CEBS people",2,216,218,766,717
+13,278,861,133,A,"fine-tuned, CEBS people",2,234,238,757,732
+13,278,861,134,A,"fine-tuned, CEBS people",2,260,262,810,808
+13,278,861,135,A,"fine-tuned, CEBS people",2,264,266,747,750
+13,278,861,128,B,lookup,0,276,256,906,908
+13,278,861,129,B,lookup,0,274,254,816,815
+13,278,861,131,A,lookup,0,198,200,560,610
+13,278,861,132,A,lookup,0,216,170,766,769
+13,278,861,133,A,lookup,0,234,190,757,728
+13,278,861,134,A,lookup,0,260,256,810,816
+13,278,861,135,A,lookup,0,264,256,747,748
+27,256,783,268,B,"reads the clip, all people",0,260,250,706,706
+27,256,783,269,B,"reads the clip, all people",0,256,254,733,733
+27,256,783,271,A,"reads the clip, all people",0,168,196,468,480
+27,256,783,272,A,"reads the clip, all people",0,186,206,534,534
+27,256,783,273,A,"reads the clip, all people",0,198,214,554,554
+27,256,783,274,A,"reads the clip, all people",0,210,222,570,569
+27,256,783,275,A,"reads the clip, all people",0,218,228,570,570
+27,256,783,276,A,"reads the clip, all people",0,224,238,566,566
+27,256,783,277,A,"reads the clip, all people",0,226,236,550,552
+27,256,783,278,A,"reads the clip, all people",0,224,234,538,538
+27,256,783,279,A,"reads the clip, all people",0,222,240,540,540
+27,256,783,280,A,"reads the clip, all people",0,220,236,534,536
+27,256,783,281,A,"reads the clip, all people",0,220,238,534,534
+27,256,783,268,B,"reads the clip, all people",1,260,246,706,706
+27,256,783,269,B,"reads the clip, all people",1,256,252,733,733
+27,256,783,271,A,"reads the clip, all people",1,168,194,468,482
+27,256,783,272,A,"reads the clip, all people",1,186,202,534,534
+27,256,783,273,A,"reads the clip, all people",1,198,208,554,554
+27,256,783,274,A,"reads the clip, all people",1,210,216,570,570
+27,256,783,275,A,"reads the clip, all people",1,218,220,570,570
+27,256,783,276,A,"reads the clip, all people",1,224,230,566,566
+27,256,783,277,A,"reads the clip, all people",1,226,228,550,552
+27,256,783,278,A,"reads the clip, all people",1,224,230,538,538
+27,256,783,279,A,"reads the clip, all people",1,222,236,540,540
+27,256,783,280,A,"reads the clip, all people",1,220,230,534,536
+27,256,783,281,A,"reads the clip, all people",1,220,234,534,532
+27,256,783,268,B,"reads the clip, all people",2,260,244,706,706
+27,256,783,269,B,"reads the clip, all people",2,256,250,733,733
+27,256,783,271,A,"reads the clip, all people",2,168,192,468,478
+27,256,783,272,A,"reads the clip, all people",2,186,202,534,534
+27,256,783,273,A,"reads the clip, all people",2,198,206,554,554
+27,256,783,274,A,"reads the clip, all people",2,210,212,570,570
+27,256,783,275,A,"reads the clip, all people",2,218,218,570,570
+27,256,783,276,A,"reads the clip, all people",2,224,228,566,566
+27,256,783,277,A,"reads the clip, all people",2,226,228,550,552
+27,256,783,278,A,"reads the clip, all people",2,224,228,538,538
+27,256,783,279,A,"reads the clip, all people",2,222,234,540,540
+27,256,783,280,A,"reads the clip, all people",2,220,228,534,536
+27,256,783,281,A,"reads the clip, all people",2,220,230,534,532
+27,256,783,268,B,"fine-tuned, CEBS people",0,260,240,706,708
+27,256,783,269,B,"fine-tuned, CEBS people",0,256,248,733,732
+27,256,783,271,A,"fine-tuned, CEBS people",0,168,218,468,484
+27,256,783,272,A,"fine-tuned, CEBS people",0,186,190,534,536
+27,256,783,273,A,"fine-tuned, CEBS people",0,198,192,554,554
+27,256,783,274,A,"fine-tuned, CEBS people",0,210,202,570,570
+27,256,783,275,A,"fine-tuned, CEBS people",0,218,212,570,570
+27,256,783,276,A,"fine-tuned, CEBS people",0,224,218,566,570
+27,256,783,277,A,"fine-tuned, CEBS people",0,226,218,550,558
+27,256,783,278,A,"fine-tuned, CEBS people",0,224,220,538,544
+27,256,783,279,A,"fine-tuned, CEBS people",0,222,220,540,548
+27,256,783,280,A,"fine-tuned, CEBS people",0,220,222,534,540
+27,256,783,281,A,"fine-tuned, CEBS people",0,220,224,534,537
+27,256,783,268,B,"fine-tuned, CEBS people",1,260,248,706,706
+27,256,783,269,B,"fine-tuned, CEBS people",1,256,254,733,733
+27,256,783,271,A,"fine-tuned, CEBS people",1,168,,468,490
+27,256,783,272,A,"fine-tuned, CEBS people",1,186,170,534,534
+27,256,783,273,A,"fine-tuned, CEBS people",1,198,182,554,554
+27,256,783,274,A,"fine-tuned, CEBS people",1,210,216,570,569
+27,256,783,275,A,"fine-tuned, CEBS people",1,218,226,570,570
+27,256,783,276,A,"fine-tuned, CEBS people",1,224,242,566,566
+27,256,783,277,A,"fine-tuned, CEBS people",1,226,226,550,552
+27,256,783,278,A,"fine-tuned, CEBS people",1,224,222,538,542
+27,256,783,279,A,"fine-tuned, CEBS people",1,222,224,540,546
+27,256,783,280,A,"fine-tuned, CEBS people",1,220,226,534,540
+27,256,783,281,A,"fine-tuned, CEBS people",1,220,224,534,538
+27,256,783,268,B,"fine-tuned, CEBS people",2,260,250,706,706
+27,256,783,269,B,"fine-tuned, CEBS people",2,256,254,733,734
+27,256,783,271,A,"fine-tuned, CEBS people",2,168,248,468,489
+27,256,783,272,A,"fine-tuned, CEBS people",2,186,226,534,534
+27,256,783,273,A,"fine-tuned, CEBS people",2,198,228,554,558
+27,256,783,274,A,"fine-tuned, CEBS people",2,210,240,570,570
+27,256,783,275,A,"fine-tuned, CEBS people",2,218,230,570,572
+27,256,783,276,A,"fine-tuned, CEBS people",2,224,244,566,574
+27,256,783,277,A,"fine-tuned, CEBS people",2,226,244,550,560
+27,256,783,278,A,"fine-tuned, CEBS people",2,224,246,538,545
+27,256,783,279,A,"fine-tuned, CEBS people",2,222,236,540,549
+27,256,783,280,A,"fine-tuned, CEBS people",2,220,262,534,538
+27,256,783,281,A,"fine-tuned, CEBS people",2,220,252,534,776
+27,256,783,268,B,lookup,0,260,256,706,708
+27,256,783,269,B,lookup,0,256,256,733,733
+27,256,783,271,A,lookup,0,168,264,468,502
+27,256,783,272,A,lookup,0,186,260,534,534
+27,256,783,273,A,lookup,0,198,266,554,554
+27,256,783,274,A,lookup,0,210,268,570,570
+27,256,783,275,A,lookup,0,218,264,570,570
+27,256,783,276,A,lookup,0,224,254,566,566
+27,256,783,277,A,lookup,0,226,254,550,552
+27,256,783,278,A,lookup,0,224,252,538,538
+27,256,783,279,A,lookup,0,222,252,540,541
+27,256,783,280,A,lookup,0,220,252,534,536
+27,256,783,281,A,lookup,0,220,252,534,534
+11,232,651,109,B,"reads the clip, all people",0,226,220,574,572
+11,232,651,110,B,"reads the clip, all people",0,222,226,614,614
+11,232,651,112,A,"reads the clip, all people",0,182,194,486,487
+11,232,651,113,A,"reads the clip, all people",0,192,204,510,510
+11,232,651,114,A,"reads the clip, all people",0,206,212,570,572
+11,232,651,115,A,"reads the clip, all people",0,216,216,572,574
+11,232,651,116,A,"reads the clip, all people",0,228,218,562,564
+11,232,651,117,A,"reads the clip, all people",0,226,226,579,578
+11,232,651,118,A,"reads the clip, all people",0,216,220,546,547
+11,232,651,109,B,"reads the clip, all people",1,226,218,574,574
+11,232,651,110,B,"reads the clip, all people",1,222,224,614,614
+11,232,651,112,A,"reads the clip, all people",1,182,196,486,486
+11,232,651,113,A,"reads the clip, all people",1,192,202,510,508
+11,232,651,114,A,"reads the clip, all people",1,206,208,570,572
+11,232,651,115,A,"reads the clip, all people",1,216,212,572,572
+11,232,651,116,A,"reads the clip, all people",1,228,214,562,564
+11,232,651,117,A,"reads the clip, all people",1,226,230,579,578
+11,232,651,118,A,"reads the clip, all people",1,216,222,546,548
+11,232,651,109,B,"reads the clip, all people",2,226,218,574,574
+11,232,651,110,B,"reads the clip, all people",2,222,224,614,614
+11,232,651,112,A,"reads the clip, all people",2,182,198,486,486
+11,232,651,113,A,"reads the clip, all people",2,192,204,510,509
+11,232,651,114,A,"reads the clip, all people",2,206,212,570,571
+11,232,651,115,A,"reads the clip, all people",2,216,214,572,572
+11,232,651,116,A,"reads the clip, all people",2,228,216,562,564
+11,232,651,117,A,"reads the clip, all people",2,226,224,579,578
+11,232,651,118,A,"reads the clip, all people",2,216,218,546,547
+11,232,651,109,B,"fine-tuned, CEBS people",0,226,226,574,574
+11,232,651,110,B,"fine-tuned, CEBS people",0,222,230,614,614
+11,232,651,112,A,"fine-tuned, CEBS people",0,182,248,486,486
+11,232,651,113,A,"fine-tuned, CEBS people",0,192,300,510,502
+11,232,651,114,A,"fine-tuned, CEBS people",0,206,230,570,569
+11,232,651,115,A,"fine-tuned, CEBS people",0,216,244,572,574
+11,232,651,116,A,"fine-tuned, CEBS people",0,228,230,562,564
+11,232,651,117,A,"fine-tuned, CEBS people",0,226,240,579,578
+11,232,651,118,A,"fine-tuned, CEBS people",0,216,238,546,548
+11,232,651,109,B,"fine-tuned, CEBS people",1,226,224,574,574
+11,232,651,110,B,"fine-tuned, CEBS people",1,222,232,614,616
+11,232,651,112,A,"fine-tuned, CEBS people",1,182,194,486,492
+11,232,651,113,A,"fine-tuned, CEBS people",1,192,198,510,511
+11,232,651,114,A,"fine-tuned, CEBS people",1,206,206,570,570
+11,232,651,115,A,"fine-tuned, CEBS people",1,216,210,572,572
+11,232,651,116,A,"fine-tuned, CEBS people",1,228,216,562,564
+11,232,651,117,A,"fine-tuned, CEBS people",1,226,230,579,580
+11,232,651,118,A,"fine-tuned, CEBS people",1,216,260,546,546
+11,232,651,109,B,"fine-tuned, CEBS people",2,226,220,574,574
+11,232,651,110,B,"fine-tuned, CEBS people",2,222,228,614,618
+11,232,651,112,A,"fine-tuned, CEBS people",2,182,214,486,504
+11,232,651,113,A,"fine-tuned, CEBS people",2,192,194,510,518
+11,232,651,114,A,"fine-tuned, CEBS people",2,206,206,570,572
+11,232,651,115,A,"fine-tuned, CEBS people",2,216,218,572,574
+11,232,651,116,A,"fine-tuned, CEBS people",2,228,224,562,564
+11,232,651,117,A,"fine-tuned, CEBS people",2,226,234,579,580
+11,232,651,118,A,"fine-tuned, CEBS people",2,216,230,546,548
+11,232,651,109,B,lookup,0,226,238,574,576
+11,232,651,110,B,lookup,0,222,238,614,618
+11,232,651,112,A,lookup,0,182,236,486,486
+11,232,651,113,A,lookup,0,192,238,510,510
+11,232,651,114,A,lookup,0,206,236,570,570
+11,232,651,115,A,lookup,0,216,238,572,574
+11,232,651,116,A,lookup,0,228,236,562,564
+11,232,651,117,A,lookup,0,226,232,579,579
+11,232,651,118,A,lookup,0,216,232,546,547
+24,226,626,239,B,"reads the clip, all people",0,226,228,638,639
+24,226,626,240,B,"reads the clip, all people",0,234,228,626,628
+24,226,626,242,A,"reads the clip, all people",0,176,188,482,482
+24,226,626,243,A,"reads the clip, all people",0,184,200,512,514
+24,226,626,244,A,"reads the clip, all people",0,192,210,536,534
+24,226,626,245,A,"reads the clip, all people",0,206,216,550,550
+24,226,626,246,A,"reads the clip, all people",0,218,220,562,562
+24,226,626,239,B,"reads the clip, all people",1,226,226,638,638
+24,226,626,240,B,"reads the clip, all people",1,234,226,626,628
+24,226,626,242,A,"reads the clip, all people",1,176,200,482,479
+24,226,626,243,A,"reads the clip, all people",1,184,208,512,512
+24,226,626,244,A,"reads the clip, all people",1,192,210,536,534
+24,226,626,245,A,"reads the clip, all people",1,206,214,550,549
+24,226,626,246,A,"reads the clip, all people",1,218,218,562,562
+24,226,626,239,B,"reads the clip, all people",2,226,224,638,638
+24,226,626,240,B,"reads the clip, all people",2,234,224,626,628
+24,226,626,242,A,"reads the clip, all people",2,176,186,482,484
+24,226,626,243,A,"reads the clip, all people",2,184,196,512,510
+24,226,626,244,A,"reads the clip, all people",2,192,206,536,534
+24,226,626,245,A,"reads the clip, all people",2,206,212,550,549
+24,226,626,246,A,"reads the clip, all people",2,218,216,562,562
+24,226,626,239,B,"fine-tuned, CEBS people",0,226,226,638,637
+24,226,626,240,B,"fine-tuned, CEBS people",0,234,226,626,626
+24,226,626,242,A,"fine-tuned, CEBS people",0,176,186,482,480
+24,226,626,243,A,"fine-tuned, CEBS people",0,184,206,512,514
+24,226,626,244,A,"fine-tuned, CEBS people",0,192,214,536,536
+24,226,626,245,A,"fine-tuned, CEBS people",0,206,224,550,550
+24,226,626,246,A,"fine-tuned, CEBS people",0,218,228,562,564
+24,226,626,239,B,"fine-tuned, CEBS people",1,226,228,638,639
+24,226,626,240,B,"fine-tuned, CEBS people",1,234,228,626,627
+24,226,626,242,A,"fine-tuned, CEBS people",1,176,216,482,485
+24,226,626,243,A,"fine-tuned, CEBS people",1,184,230,512,514
+24,226,626,244,A,"fine-tuned, CEBS people",1,192,218,536,536
+24,226,626,245,A,"fine-tuned, CEBS people",1,206,226,550,552
+24,226,626,246,A,"fine-tuned, CEBS people",1,218,230,562,566
+24,226,626,239,B,"fine-tuned, CEBS people",2,226,226,638,639
+24,226,626,240,B,"fine-tuned, CEBS people",2,234,226,626,626
+24,226,626,242,A,"fine-tuned, CEBS people",2,176,220,482,480
+24,226,626,243,A,"fine-tuned, CEBS people",2,184,232,512,512
+24,226,626,244,A,"fine-tuned, CEBS people",2,192,214,536,534
+24,226,626,245,A,"fine-tuned, CEBS people",2,206,220,550,550
+24,226,626,246,A,"fine-tuned, CEBS people",2,218,224,562,562
+24,226,626,239,B,lookup,0,226,228,638,637
+24,226,626,240,B,lookup,0,234,228,626,626
+24,226,626,242,A,lookup,0,176,204,482,482
+24,226,626,243,A,lookup,0,184,202,512,512
+24,226,626,244,A,lookup,0,192,228,536,536
+24,226,626,245,A,lookup,0,206,228,550,550
+24,226,626,246,A,lookup,0,218,228,562,562
+14,230,670,137,B,"reads the clip, all people",0,224,224,666,666
+14,230,670,138,B,"reads the clip, all people",0,222,228,648,648
+14,230,670,140,A,"reads the clip, all people",0,200,198,617,620
+14,230,670,141,A,"reads the clip, all people",0,214,204,624,624
+14,230,670,142,A,"reads the clip, all people",0,222,212,618,618
+14,230,670,143,A,"reads the clip, all people",0,224,218,622,621
+14,230,670,144,A,"reads the clip, all people",0,220,220,616,614
+14,230,670,137,B,"reads the clip, all people",1,224,224,666,666
+14,230,670,138,B,"reads the clip, all people",1,222,228,648,648
+14,230,670,140,A,"reads the clip, all people",1,200,198,617,620
+14,230,670,141,A,"reads the clip, all people",1,214,208,624,622
+14,230,670,142,A,"reads the clip, all people",1,222,212,618,618
+14,230,670,143,A,"reads the clip, all people",1,224,220,622,621
+14,230,670,144,A,"reads the clip, all people",1,220,226,616,616
+14,230,670,137,B,"reads the clip, all people",2,224,224,666,666
+14,230,670,138,B,"reads the clip, all people",2,222,226,648,648
+14,230,670,140,A,"reads the clip, all people",2,200,200,617,617
+14,230,670,141,A,"reads the clip, all people",2,214,208,624,624
+14,230,670,142,A,"reads the clip, all people",2,222,212,618,618
+14,230,670,143,A,"reads the clip, all people",2,224,220,622,621
+14,230,670,144,A,"reads the clip, all people",2,220,222,616,616
+14,230,670,137,B,"fine-tuned, CEBS people",0,224,218,666,666
+14,230,670,138,B,"fine-tuned, CEBS people",0,222,220,648,647
+14,230,670,140,A,"fine-tuned, CEBS people",0,200,182,617,619
+14,230,670,141,A,"fine-tuned, CEBS people",0,214,158,624,624
+14,230,670,142,A,"fine-tuned, CEBS people",0,222,210,618,616
+14,230,670,143,A,"fine-tuned, CEBS people",0,224,216,622,618
+14,230,670,144,A,"fine-tuned, CEBS people",0,220,220,616,616
+14,230,670,137,B,"fine-tuned, CEBS people",1,224,228,666,664
+14,230,670,138,B,"fine-tuned, CEBS people",1,222,228,648,652
+14,230,670,140,A,"fine-tuned, CEBS people",1,200,176,617,618
+14,230,670,141,A,"fine-tuned, CEBS people",1,214,208,624,618
+14,230,670,142,A,"fine-tuned, CEBS people",1,222,206,618,618
+14,230,670,143,A,"fine-tuned, CEBS people",1,224,214,622,620
+14,230,670,144,A,"fine-tuned, CEBS people",1,220,218,616,614
+14,230,670,137,B,"fine-tuned, CEBS people",2,224,226,666,666
+14,230,670,138,B,"fine-tuned, CEBS people",2,222,230,648,650
+14,230,670,140,A,"fine-tuned, CEBS people",2,200,198,617,629
+14,230,670,141,A,"fine-tuned, CEBS people",2,214,208,624,618
+14,230,670,142,A,"fine-tuned, CEBS people",2,222,216,618,618
+14,230,670,143,A,"fine-tuned, CEBS people",2,224,222,622,620
+14,230,670,144,A,"fine-tuned, CEBS people",2,220,224,616,616
+14,230,670,137,B,lookup,0,224,228,666,666
+14,230,670,138,B,lookup,0,222,228,648,648
+14,230,670,140,A,lookup,0,200,158,617,612
+14,230,670,141,A,lookup,0,214,224,624,620
+14,230,670,142,A,lookup,0,222,226,618,618
+14,230,670,143,A,lookup,0,224,228,622,621
+14,230,670,144,A,lookup,0,220,228,616,616
+22,220,608,220,B,"reads the clip, all people",0,222,224,596,592
+22,220,608,221,B,"reads the clip, all people",0,222,222,592,586
+22,220,608,223,A,"reads the clip, all people",0,148,188,808,470
+22,220,608,224,A,"reads the clip, all people",0,172,188,800,472
+22,220,608,225,A,"reads the clip, all people",0,158,196,946,494
+22,220,608,226,A,"reads the clip, all people",0,182,192,485,489
+22,220,608,227,A,"reads the clip, all people",0,188,202,488,488
+22,220,608,228,A,"reads the clip, all people",0,200,202,490,492
+22,220,608,229,A,"reads the clip, all people",0,198,208,488,488
+22,220,608,230,A,"reads the clip, all people",0,208,220,503,504
+22,220,608,220,B,"reads the clip, all people",1,222,224,596,592
+22,220,608,221,B,"reads the clip, all people",1,222,220,592,586
+22,220,608,223,A,"reads the clip, all people",1,148,188,808,455
+22,220,608,224,A,"reads the clip, all people",1,172,192,800,472
+22,220,608,225,A,"reads the clip, all people",1,158,200,946,495
+22,220,608,226,A,"reads the clip, all people",1,182,200,485,486
+22,220,608,227,A,"reads the clip, all people",1,188,206,488,488
+22,220,608,228,A,"reads the clip, all people",1,200,204,490,492
+22,220,608,229,A,"reads the clip, all people",1,198,208,488,488
+22,220,608,230,A,"reads the clip, all people",1,208,218,503,504
+22,220,608,220,B,"reads the clip, all people",2,222,220,596,594
+22,220,608,221,B,"reads the clip, all people",2,222,218,592,586
+22,220,608,223,A,"reads the clip, all people",2,148,184,808,473
+22,220,608,224,A,"reads the clip, all people",2,172,188,800,472
+22,220,608,225,A,"reads the clip, all people",2,158,200,946,492
+22,220,608,226,A,"reads the clip, all people",2,182,196,485,492
+22,220,608,227,A,"reads the clip, all people",2,188,202,488,490
+22,220,608,228,A,"reads the clip, all people",2,200,202,490,492
+22,220,608,229,A,"reads the clip, all people",2,198,202,488,488
+22,220,608,230,A,"reads the clip, all people",2,208,216,503,502
+22,220,608,220,B,"fine-tuned, CEBS people",0,222,196,596,590
+22,220,608,221,B,"fine-tuned, CEBS people",0,222,220,592,584
+22,220,608,223,A,"fine-tuned, CEBS people",0,148,204,808,578
+22,220,608,224,A,"fine-tuned, CEBS people",0,172,198,800,489
+22,220,608,225,A,"fine-tuned, CEBS people",0,158,220,946,565
+22,220,608,226,A,"fine-tuned, CEBS people",0,182,190,485,496
+22,220,608,227,A,"fine-tuned, CEBS people",0,188,204,488,494
+22,220,608,228,A,"fine-tuned, CEBS people",0,200,208,490,494
+22,220,608,229,A,"fine-tuned, CEBS people",0,198,208,488,488
+22,220,608,230,A,"fine-tuned, CEBS people",0,208,202,503,513
+22,220,608,220,B,"fine-tuned, CEBS people",1,222,228,596,592
+22,220,608,221,B,"fine-tuned, CEBS people",1,222,228,592,587
+22,220,608,223,A,"fine-tuned, CEBS people",1,148,192,808,447
+22,220,608,224,A,"fine-tuned, CEBS people",1,172,204,800,486
+22,220,608,225,A,"fine-tuned, CEBS people",1,158,238,946,609
+22,220,608,226,A,"fine-tuned, CEBS people",1,182,240,485,493
+22,220,608,227,A,"fine-tuned, CEBS people",1,188,186,488,498
+22,220,608,228,A,"fine-tuned, CEBS people",1,200,204,490,501
+22,220,608,229,A,"fine-tuned, CEBS people",1,198,194,488,504
+22,220,608,230,A,"fine-tuned, CEBS people",1,208,206,503,619
+22,220,608,220,B,"fine-tuned, CEBS people",2,222,212,596,590
+22,220,608,221,B,"fine-tuned, CEBS people",2,222,210,592,584
+22,220,608,223,A,"fine-tuned, CEBS people",2,148,182,808,448
+22,220,608,224,A,"fine-tuned, CEBS people",2,172,180,800,468
+22,220,608,225,A,"fine-tuned, CEBS people",2,158,214,946,494
+22,220,608,226,A,"fine-tuned, CEBS people",2,182,202,485,492
+22,220,608,227,A,"fine-tuned, CEBS people",2,188,226,488,488
+22,220,608,228,A,"fine-tuned, CEBS people",2,200,218,490,492
+22,220,608,229,A,"fine-tuned, CEBS people",2,198,222,488,491
+22,220,608,230,A,"fine-tuned, CEBS people",2,208,222,503,504
+22,220,608,220,B,lookup,0,222,206,596,590
+22,220,608,221,B,lookup,0,222,232,592,584
+22,220,608,223,A,lookup,0,148,198,808,447
+22,220,608,224,A,lookup,0,172,200,800,537
+22,220,608,225,A,lookup,0,158,188,946,595
+22,220,608,226,A,lookup,0,182,234,485,488
+22,220,608,227,A,lookup,0,188,184,488,490
+22,220,608,228,A,lookup,0,200,228,490,496
+22,220,608,229,A,lookup,0,198,194,488,490
+22,220,608,230,A,lookup,0,208,200,503,504
+25,270,887,248,B,"reads the clip, all people",0,276,270,886,885
+25,270,887,249,B,"reads the clip, all people",0,276,262,824,826
+25,270,887,251,A,"reads the clip, all people",0,182,208,546,540
+25,270,887,252,A,"reads the clip, all people",0,202,230,691,686
+25,270,887,253,A,"reads the clip, all people",0,222,240,737,735
+25,270,887,254,A,"reads the clip, all people",0,238,240,749,749
+25,270,887,255,A,"reads the clip, all people",0,242,238,722,714
+25,270,887,248,B,"reads the clip, all people",1,276,270,886,886
+25,270,887,249,B,"reads the clip, all people",1,276,264,824,826
+25,270,887,251,A,"reads the clip, all people",1,182,208,546,543
+25,270,887,252,A,"reads the clip, all people",1,202,224,691,684
+25,270,887,253,A,"reads the clip, all people",1,222,232,737,736
+25,270,887,254,A,"reads the clip, all people",1,238,240,749,745
+25,270,887,255,A,"reads the clip, all people",1,242,226,722,722
+25,270,887,248,B,"reads the clip, all people",2,276,268,886,885
+25,270,887,249,B,"reads the clip, all people",2,276,260,824,826
+25,270,887,251,A,"reads the clip, all people",2,182,190,546,543
+25,270,887,252,A,"reads the clip, all people",2,202,216,691,684
+25,270,887,253,A,"reads the clip, all people",2,222,230,737,735
+25,270,887,254,A,"reads the clip, all people",2,238,228,749,746
+25,270,887,255,A,"reads the clip, all people",2,242,226,722,724
+25,270,887,248,B,"fine-tuned, CEBS people",0,276,266,886,886
+25,270,887,249,B,"fine-tuned, CEBS people",0,276,260,824,826
+25,270,887,251,A,"fine-tuned, CEBS people",0,182,236,546,568
+25,270,887,252,A,"fine-tuned, CEBS people",0,202,240,691,694
+25,270,887,253,A,"fine-tuned, CEBS people",0,222,226,737,764
+25,270,887,254,A,"fine-tuned, CEBS people",0,238,204,749,748
+25,270,887,255,A,"fine-tuned, CEBS people",0,242,198,722,724
+25,270,887,248,B,"fine-tuned, CEBS people",1,276,268,886,885
+25,270,887,249,B,"fine-tuned, CEBS people",1,276,258,824,828
+25,270,887,251,A,"fine-tuned, CEBS people",1,182,184,546,554
+25,270,887,252,A,"fine-tuned, CEBS people",1,202,160,691,702
+25,270,887,253,A,"fine-tuned, CEBS people",1,222,202,737,748
+25,270,887,254,A,"fine-tuned, CEBS people",1,238,156,749,799
+25,270,887,255,A,"fine-tuned, CEBS people",1,242,164,722,764
+25,270,887,248,B,"fine-tuned, CEBS people",2,276,272,886,886
+25,270,887,249,B,"fine-tuned, CEBS people",2,276,262,824,832
+25,270,887,251,A,"fine-tuned, CEBS people",2,182,190,546,550
+25,270,887,252,A,"fine-tuned, CEBS people",2,202,226,691,702
+25,270,887,253,A,"fine-tuned, CEBS people",2,222,286,737,709
+25,270,887,254,A,"fine-tuned, CEBS people",2,238,174,749,734
+25,270,887,255,A,"fine-tuned, CEBS people",2,242,174,722,754
+25,270,887,248,B,lookup,0,276,268,886,881
+25,270,887,249,B,lookup,0,276,262,824,832
+25,270,887,251,A,lookup,0,182,268,546,546
+25,270,887,252,A,lookup,0,202,264,691,681
+25,270,887,253,A,lookup,0,222,260,737,735
+25,270,887,254,A,lookup,0,238,258,749,750
+25,270,887,255,A,lookup,0,242,212,722,722
+23,210,688,232,B,"reads the clip, all people",0,218,218,644,648
+23,210,688,234,A,"reads the clip, all people",0,192,198,544,546
+23,210,688,235,A,"reads the clip, all people",0,198,204,578,580
+23,210,688,236,A,"reads the clip, all people",0,204,208,566,566
+23,210,688,237,A,"reads the clip, all people",0,214,212,552,554
+23,210,688,232,B,"reads the clip, all people",1,218,220,644,648
+23,210,688,234,A,"reads the clip, all people",1,192,198,544,546
+23,210,688,235,A,"reads the clip, all people",1,198,206,578,580
+23,210,688,236,A,"reads the clip, all people",1,204,208,566,566
+23,210,688,237,A,"reads the clip, all people",1,214,212,552,554
+23,210,688,232,B,"reads the clip, all people",2,218,216,644,646
+23,210,688,234,A,"reads the clip, all people",2,192,194,544,546
+23,210,688,235,A,"reads the clip, all people",2,198,202,578,578
+23,210,688,236,A,"reads the clip, all people",2,204,204,566,566
+23,210,688,237,A,"reads the clip, all people",2,214,210,552,554
+23,210,688,232,B,"fine-tuned, CEBS people",0,218,216,644,646
+23,210,688,234,A,"fine-tuned, CEBS people",0,192,184,544,539
+23,210,688,235,A,"fine-tuned, CEBS people",0,198,200,578,578
+23,210,688,236,A,"fine-tuned, CEBS people",0,204,206,566,567
+23,210,688,237,A,"fine-tuned, CEBS people",0,214,222,552,552
+23,210,688,232,B,"fine-tuned, CEBS people",1,218,210,644,644
+23,210,688,234,A,"fine-tuned, CEBS people",1,192,176,544,544
+23,210,688,235,A,"fine-tuned, CEBS people",1,198,196,578,576
+23,210,688,236,A,"fine-tuned, CEBS people",1,204,200,566,567
+23,210,688,237,A,"fine-tuned, CEBS people",1,214,220,552,552
+23,210,688,232,B,"fine-tuned, CEBS people",2,218,214,644,646
+23,210,688,234,A,"fine-tuned, CEBS people",2,192,180,544,562
+23,210,688,235,A,"fine-tuned, CEBS people",2,198,204,578,578
+23,210,688,236,A,"fine-tuned, CEBS people",2,204,210,566,565
+23,210,688,237,A,"fine-tuned, CEBS people",2,214,220,552,552
+23,210,688,232,B,lookup,0,218,208,644,646
+23,210,688,234,A,lookup,0,192,202,544,543
+23,210,688,235,A,lookup,0,198,206,578,576
+23,210,688,236,A,lookup,0,204,210,566,567
+23,210,688,237,A,lookup,0,214,208,552,556
+7,258,810,67,B,"reads the clip, all people",0,256,256,779,779
+7,258,810,68,B,"reads the clip, all people",0,260,256,814,815
+7,258,810,70,A,"reads the clip, all people",0,182,182,536,544
+7,258,810,71,A,"reads the clip, all people",0,192,182,589,591
+7,258,810,72,A,"reads the clip, all people",0,222,194,610,604
+7,258,810,73,A,"reads the clip, all people",0,214,216,592,592
+7,258,810,74,A,"reads the clip, all people",0,224,230,594,594
+7,258,810,75,A,"reads the clip, all people",0,238,236,616,614
+7,258,810,67,B,"reads the clip, all people",1,256,256,779,779
+7,258,810,68,B,"reads the clip, all people",1,260,256,814,815
+7,258,810,70,A,"reads the clip, all people",1,182,200,536,558
+7,258,810,71,A,"reads the clip, all people",1,192,210,589,590
+7,258,810,72,A,"reads the clip, all people",1,222,224,610,606
+7,258,810,73,A,"reads the clip, all people",1,214,222,592,594
+7,258,810,74,A,"reads the clip, all people",1,224,224,594,595
+7,258,810,75,A,"reads the clip, all people",1,238,232,616,614
+7,258,810,67,B,"reads the clip, all people",2,256,256,779,779
+7,258,810,68,B,"reads the clip, all people",2,260,258,814,816
+7,258,810,70,A,"reads the clip, all people",2,182,196,536,538
+7,258,810,71,A,"reads the clip, all people",2,192,198,589,590
+7,258,810,72,A,"reads the clip, all people",2,222,226,610,610
+7,258,810,73,A,"reads the clip, all people",2,214,228,592,596
+7,258,810,74,A,"reads the clip, all people",2,224,230,594,594
+7,258,810,75,A,"reads the clip, all people",2,238,234,616,614
+7,258,810,67,B,"fine-tuned, CEBS people",0,256,260,779,779
+7,258,810,68,B,"fine-tuned, CEBS people",0,260,260,814,813
+7,258,810,70,A,"fine-tuned, CEBS people",0,182,214,536,536
+7,258,810,71,A,"fine-tuned, CEBS people",0,192,170,589,590
+7,258,810,72,A,"fine-tuned, CEBS people",0,222,220,610,604
+7,258,810,73,A,"fine-tuned, CEBS people",0,214,200,592,592
+7,258,810,74,A,"fine-tuned, CEBS people",0,224,174,594,586
+7,258,810,75,A,"fine-tuned, CEBS people",0,238,204,616,620
+7,258,810,67,B,"fine-tuned, CEBS people",1,256,258,779,778
+7,258,810,68,B,"fine-tuned, CEBS people",1,260,258,814,815
+7,258,810,70,A,"fine-tuned, CEBS people",1,182,256,536,538
+7,258,810,71,A,"fine-tuned, CEBS people",1,192,156,589,592
+7,258,810,72,A,"fine-tuned, CEBS people",1,222,230,610,612
+7,258,810,73,A,"fine-tuned, CEBS people",1,214,220,592,590
+7,258,810,74,A,"fine-tuned, CEBS people",1,224,236,594,595
+7,258,810,75,A,"fine-tuned, CEBS people",1,238,240,616,612
+7,258,810,67,B,"fine-tuned, CEBS people",2,256,258,779,779
+7,258,810,68,B,"fine-tuned, CEBS people",2,260,256,814,814
+7,258,810,70,A,"fine-tuned, CEBS people",2,182,234,536,542
+7,258,810,71,A,"fine-tuned, CEBS people",2,192,242,589,590
+7,258,810,72,A,"fine-tuned, CEBS people",2,222,218,610,618
+7,258,810,73,A,"fine-tuned, CEBS people",2,214,224,592,590
+7,258,810,74,A,"fine-tuned, CEBS people",2,224,228,594,596
+7,258,810,75,A,"fine-tuned, CEBS people",2,238,230,616,612
+7,258,810,67,B,lookup,0,256,258,779,777
+7,258,810,68,B,lookup,0,260,258,814,812
+7,258,810,70,A,lookup,0,182,234,536,540
+7,258,810,71,A,lookup,0,192,146,589,593
+7,258,810,72,A,lookup,0,222,152,610,610
+7,258,810,73,A,lookup,0,214,154,592,588
+7,258,810,74,A,lookup,0,224,236,594,597
+7,258,810,75,A,lookup,0,238,248,616,614
+32,282,786,326,B,"reads the clip, all people",0,278,276,778,777
+32,282,786,327,B,"reads the clip, all people",0,272,270,733,735
+32,282,786,329,A,"reads the clip, all people",0,174,196,444,444
+32,282,786,330,A,"reads the clip, all people",0,186,212,492,492
+32,282,786,331,A,"reads the clip, all people",0,202,228,543,542
+32,282,786,332,A,"reads the clip, all people",0,232,234,588,586
+32,282,786,333,A,"reads the clip, all people",0,238,242,598,598
+32,282,786,334,A,"reads the clip, all people",0,248,248,604,606
+32,282,786,335,A,"reads the clip, all people",0,246,248,590,590
+32,282,786,336,A,"reads the clip, all people",0,246,252,594,594
+32,282,786,337,A,"reads the clip, all people",0,244,248,574,574
+32,282,786,338,A,"reads the clip, all people",0,246,250,580,580
+32,282,786,326,B,"reads the clip, all people",1,278,274,778,778
+32,282,786,327,B,"reads the clip, all people",1,272,268,733,734
+32,282,786,329,A,"reads the clip, all people",1,174,188,444,444
+32,282,786,330,A,"reads the clip, all people",1,186,212,492,492
+32,282,786,331,A,"reads the clip, all people",1,202,224,543,542
+32,282,786,332,A,"reads the clip, all people",1,232,234,588,586
+32,282,786,333,A,"reads the clip, all people",1,238,240,598,597
+32,282,786,334,A,"reads the clip, all people",1,248,246,604,604
+32,282,786,335,A,"reads the clip, all people",1,246,246,590,589
+32,282,786,336,A,"reads the clip, all people",1,246,250,594,594
+32,282,786,337,A,"reads the clip, all people",1,244,248,574,574
+32,282,786,338,A,"reads the clip, all people",1,246,248,580,578
+32,282,786,326,B,"reads the clip, all people",2,278,274,778,779
+32,282,786,327,B,"reads the clip, all people",2,272,270,733,735
+32,282,786,329,A,"reads the clip, all people",2,174,190,444,444
+32,282,786,330,A,"reads the clip, all people",2,186,206,492,492
+32,282,786,331,A,"reads the clip, all people",2,202,222,543,542
+32,282,786,332,A,"reads the clip, all people",2,232,232,588,588
+32,282,786,333,A,"reads the clip, all people",2,238,242,598,596
+32,282,786,334,A,"reads the clip, all people",2,248,248,604,604
+32,282,786,335,A,"reads the clip, all people",2,246,246,590,589
+32,282,786,336,A,"reads the clip, all people",2,246,252,594,594
+32,282,786,337,A,"reads the clip, all people",2,244,248,574,574
+32,282,786,338,A,"reads the clip, all people",2,246,250,580,578
+32,282,786,326,B,"fine-tuned, CEBS people",0,278,276,778,777
+32,282,786,327,B,"fine-tuned, CEBS people",0,272,276,733,734
+32,282,786,329,A,"fine-tuned, CEBS people",0,174,,444,442
+32,282,786,330,A,"fine-tuned, CEBS people",0,186,260,492,492
+32,282,786,331,A,"fine-tuned, CEBS people",0,202,238,543,540
+32,282,786,332,A,"fine-tuned, CEBS people",0,232,246,588,588
+32,282,786,333,A,"fine-tuned, CEBS people",0,238,252,598,596
+32,282,786,334,A,"fine-tuned, CEBS people",0,248,258,604,606
+32,282,786,335,A,"fine-tuned, CEBS people",0,246,270,590,590
+32,282,786,336,A,"fine-tuned, CEBS people",0,246,272,594,592
+32,282,786,337,A,"fine-tuned, CEBS people",0,244,274,574,574
+32,282,786,338,A,"fine-tuned, CEBS people",0,246,272,580,580
+32,282,786,326,B,"fine-tuned, CEBS people",1,278,276,778,777
+32,282,786,327,B,"fine-tuned, CEBS people",1,272,274,733,735
+32,282,786,329,A,"fine-tuned, CEBS people",1,174,262,444,440
+32,282,786,330,A,"fine-tuned, CEBS people",1,186,190,492,490
+32,282,786,331,A,"fine-tuned, CEBS people",1,202,206,543,541
+32,282,786,332,A,"fine-tuned, CEBS people",1,232,264,588,584
+32,282,786,333,A,"fine-tuned, CEBS people",1,238,274,598,598
+32,282,786,334,A,"fine-tuned, CEBS people",1,248,258,604,606
+32,282,786,335,A,"fine-tuned, CEBS people",1,246,282,590,590
+32,282,786,336,A,"fine-tuned, CEBS people",1,246,262,594,595
+32,282,786,337,A,"fine-tuned, CEBS people",1,244,262,574,574
+32,282,786,338,A,"fine-tuned, CEBS people",1,246,280,580,582
+32,282,786,326,B,"fine-tuned, CEBS people",2,278,278,778,778
+32,282,786,327,B,"fine-tuned, CEBS people",2,272,272,733,734
+32,282,786,329,A,"fine-tuned, CEBS people",2,174,298,444,676
+32,282,786,330,A,"fine-tuned, CEBS people",2,186,258,492,504
+32,282,786,331,A,"fine-tuned, CEBS people",2,202,244,543,544
+32,282,786,332,A,"fine-tuned, CEBS people",2,232,142,588,588
+32,282,786,333,A,"fine-tuned, CEBS people",2,238,250,598,598
+32,282,786,334,A,"fine-tuned, CEBS people",2,248,232,604,606
+32,282,786,335,A,"fine-tuned, CEBS people",2,246,258,590,591
+32,282,786,336,A,"fine-tuned, CEBS people",2,246,260,594,596
+32,282,786,337,A,"fine-tuned, CEBS people",2,244,258,574,574
+32,282,786,338,A,"fine-tuned, CEBS people",2,246,262,580,580
+32,282,786,326,B,lookup,0,278,280,778,778
+32,282,786,327,B,lookup,0,272,270,733,733
+32,282,786,329,A,lookup,0,174,254,444,440
+32,282,786,330,A,lookup,0,186,266,492,493
+32,282,786,331,A,lookup,0,202,262,543,542
+32,282,786,332,A,lookup,0,232,216,588,586
+32,282,786,333,A,lookup,0,238,206,598,596
+32,282,786,334,A,lookup,0,248,272,604,604
+32,282,786,335,A,lookup,0,246,268,590,590
+32,282,786,336,A,lookup,0,246,268,594,594
+32,282,786,337,A,lookup,0,244,270,574,574
+32,282,786,338,A,lookup,0,246,268,580,580
+16,210,659,157,B,"reads the clip, all people",0,210,208,567,565
+16,210,659,158,B,"reads the clip, all people",0,200,218,615,614
+16,210,659,160,A,"reads the clip, all people",0,148,176,474,474
+16,210,659,161,A,"reads the clip, all people",0,164,188,517,518
+16,210,659,162,A,"reads the clip, all people",0,184,194,539,538
+16,210,659,163,A,"reads the clip, all people",0,190,206,558,558
+16,210,659,164,A,"reads the clip, all people",0,202,208,542,542
+16,210,659,165,A,"reads the clip, all people",0,200,196,502,502
+16,210,659,166,A,"reads the clip, all people",0,200,188,490,488
+16,210,659,157,B,"reads the clip, all people",1,210,200,567,566
+16,210,659,158,B,"reads the clip, all people",1,200,212,615,613
+16,210,659,160,A,"reads the clip, all people",1,148,176,474,474
+16,210,659,161,A,"reads the clip, all people",1,164,188,517,518
+16,210,659,162,A,"reads the clip, all people",1,184,194,539,538
+16,210,659,163,A,"reads the clip, all people",1,190,204,558,558
+16,210,659,164,A,"reads the clip, all people",1,202,200,542,542
+16,210,659,165,A,"reads the clip, all people",1,200,186,502,502
+16,210,659,166,A,"reads the clip, all people",1,200,178,490,490
+16,210,659,157,B,"reads the clip, all people",2,210,204,567,565
+16,210,659,158,B,"reads the clip, all people",2,200,216,615,614
+16,210,659,160,A,"reads the clip, all people",2,148,176,474,476
+16,210,659,161,A,"reads the clip, all people",2,164,192,517,518
+16,210,659,162,A,"reads the clip, all people",2,184,198,539,538
+16,210,659,163,A,"reads the clip, all people",2,190,206,558,558
+16,210,659,164,A,"reads the clip, all people",2,202,204,542,541
+16,210,659,165,A,"reads the clip, all people",2,200,192,502,502
+16,210,659,166,A,"reads the clip, all people",2,200,180,490,490
+16,210,659,157,B,"fine-tuned, CEBS people",0,210,212,567,565
+16,210,659,158,B,"fine-tuned, CEBS people",0,200,214,615,614
+16,210,659,160,A,"fine-tuned, CEBS people",0,148,246,474,476
+16,210,659,161,A,"fine-tuned, CEBS people",0,164,224,517,518
+16,210,659,162,A,"fine-tuned, CEBS people",0,184,226,539,539
+16,210,659,163,A,"fine-tuned, CEBS people",0,190,206,558,558
+16,210,659,164,A,"fine-tuned, CEBS people",0,202,212,542,542
+16,210,659,165,A,"fine-tuned, CEBS people",0,200,206,502,504
+16,210,659,166,A,"fine-tuned, CEBS people",0,200,206,490,490
+16,210,659,157,B,"fine-tuned, CEBS people",1,210,218,567,567
+16,210,659,158,B,"fine-tuned, CEBS people",1,200,216,615,613
+16,210,659,160,A,"fine-tuned, CEBS people",1,148,168,474,476
+16,210,659,161,A,"fine-tuned, CEBS people",1,164,198,517,518
+16,210,659,162,A,"fine-tuned, CEBS people",1,184,212,539,539
+16,210,659,163,A,"fine-tuned, CEBS people",1,190,210,558,556
+16,210,659,164,A,"fine-tuned, CEBS people",1,202,212,542,540
+16,210,659,165,A,"fine-tuned, CEBS people",1,200,220,502,502
+16,210,659,166,A,"fine-tuned, CEBS people",1,200,228,490,490
+16,210,659,157,B,"fine-tuned, CEBS people",2,210,214,567,566
+16,210,659,158,B,"fine-tuned, CEBS people",2,200,216,615,614
+16,210,659,160,A,"fine-tuned, CEBS people",2,148,248,474,503
+16,210,659,161,A,"fine-tuned, CEBS people",2,164,232,517,526
+16,210,659,162,A,"fine-tuned, CEBS people",2,184,210,539,543
+16,210,659,163,A,"fine-tuned, CEBS people",2,190,210,558,558
+16,210,659,164,A,"fine-tuned, CEBS people",2,202,216,542,542
+16,210,659,165,A,"fine-tuned, CEBS people",2,200,214,502,502
+16,210,659,166,A,"fine-tuned, CEBS people",2,200,222,490,490
+16,210,659,157,B,lookup,0,210,212,567,566
+16,210,659,158,B,lookup,0,200,214,615,613
+16,210,659,160,A,lookup,0,148,206,474,468
+16,210,659,161,A,lookup,0,164,204,517,514
+16,210,659,162,A,lookup,0,184,196,539,540
+16,210,659,163,A,lookup,0,190,214,558,556
+16,210,659,164,A,lookup,0,202,216,542,542
+16,210,659,165,A,lookup,0,200,210,502,503
+16,210,659,166,A,lookup,0,200,206,490,490
+15,250,680,146,B,"reads the clip, all people",0,244,230,618,618
+15,250,680,147,B,"reads the clip, all people",0,238,232,620,622
+15,250,680,149,A,"reads the clip, all people",0,190,176,492,494
+15,250,680,150,A,"reads the clip, all people",0,206,186,536,538
+15,250,680,151,A,"reads the clip, all people",0,212,190,560,564
+15,250,680,152,A,"reads the clip, all people",0,232,200,580,579
+15,250,680,153,A,"reads the clip, all people",0,230,220,596,596
+15,250,680,154,A,"reads the clip, all people",0,232,222,590,592
+15,250,680,155,A,"reads the clip, all people",0,222,234,586,586
+15,250,680,146,B,"reads the clip, all people",1,244,228,618,618
+15,250,680,147,B,"reads the clip, all people",1,238,228,620,622
+15,250,680,149,A,"reads the clip, all people",1,190,194,492,498
+15,250,680,150,A,"reads the clip, all people",1,206,186,536,538
+15,250,680,151,A,"reads the clip, all people",1,212,194,560,560
+15,250,680,152,A,"reads the clip, all people",1,232,204,580,580
+15,250,680,153,A,"reads the clip, all people",1,230,216,596,594
+15,250,680,154,A,"reads the clip, all people",1,232,216,590,590
+15,250,680,155,A,"reads the clip, all people",1,222,226,586,586
+15,250,680,146,B,"reads the clip, all people",2,244,226,618,618
+15,250,680,147,B,"reads the clip, all people",2,238,230,620,620
+15,250,680,149,A,"reads the clip, all people",2,190,182,492,496
+15,250,680,150,A,"reads the clip, all people",2,206,186,536,536
+15,250,680,151,A,"reads the clip, all people",2,212,200,560,562
+15,250,680,152,A,"reads the clip, all people",2,232,208,580,578
+15,250,680,153,A,"reads the clip, all people",2,230,218,596,599
+15,250,680,154,A,"reads the clip, all people",2,232,222,590,590
+15,250,680,155,A,"reads the clip, all people",2,222,228,586,586
+15,250,680,146,B,"fine-tuned, CEBS people",0,244,232,618,618
+15,250,680,147,B,"fine-tuned, CEBS people",0,238,238,620,622
+15,250,680,149,A,"fine-tuned, CEBS people",0,190,234,492,495
+15,250,680,150,A,"fine-tuned, CEBS people",0,206,234,536,538
+15,250,680,151,A,"fine-tuned, CEBS people",0,212,234,560,585
+15,250,680,152,A,"fine-tuned, CEBS people",0,232,234,580,586
+15,250,680,153,A,"fine-tuned, CEBS people",0,230,238,596,597
+15,250,680,154,A,"fine-tuned, CEBS people",0,232,206,590,592
+15,250,680,155,A,"fine-tuned, CEBS people",0,222,242,586,588
+15,250,680,146,B,"fine-tuned, CEBS people",1,244,234,618,618
+15,250,680,147,B,"fine-tuned, CEBS people",1,238,236,620,622
+15,250,680,149,A,"fine-tuned, CEBS people",1,190,186,492,496
+15,250,680,150,A,"fine-tuned, CEBS people",1,206,188,536,539
+15,250,680,151,A,"fine-tuned, CEBS people",1,212,194,560,567
+15,250,680,152,A,"fine-tuned, CEBS people",1,232,150,580,580
+15,250,680,153,A,"fine-tuned, CEBS people",1,230,208,596,606
+15,250,680,154,A,"fine-tuned, CEBS people",1,232,140,590,592
+15,250,680,155,A,"fine-tuned, CEBS people",1,222,240,586,588
+15,250,680,146,B,"fine-tuned, CEBS people",2,244,234,618,618
+15,250,680,147,B,"fine-tuned, CEBS people",2,238,244,620,622
+15,250,680,149,A,"fine-tuned, CEBS people",2,190,136,492,494
+15,250,680,150,A,"fine-tuned, CEBS people",2,206,238,536,540
+15,250,680,151,A,"fine-tuned, CEBS people",2,212,272,560,632
+15,250,680,152,A,"fine-tuned, CEBS people",2,232,258,580,589
+15,250,680,153,A,"fine-tuned, CEBS people",2,230,232,596,604
+15,250,680,154,A,"fine-tuned, CEBS people",2,232,234,590,590
+15,250,680,155,A,"fine-tuned, CEBS people",2,222,242,586,586
+15,250,680,146,B,lookup,0,244,246,618,616
+15,250,680,147,B,lookup,0,238,244,620,622
+15,250,680,149,A,lookup,0,190,254,492,496
+15,250,680,150,A,lookup,0,206,256,536,566
+15,250,680,151,A,lookup,0,212,254,560,560
+15,250,680,152,A,lookup,0,232,260,580,583
+15,250,680,153,A,lookup,0,230,254,596,600
+15,250,680,154,A,lookup,0,232,244,590,590
+15,250,680,155,A,lookup,0,222,242,586,586
+18,244,633,179,B,"reads the clip, all people",0,238,234,580,582
+18,244,633,180,B,"reads the clip, all people",0,236,234,596,594
+18,244,633,182,A,"reads the clip, all people",0,190,186,483,482
+18,244,633,183,A,"reads the clip, all people",0,196,198,530,528
+18,244,633,184,A,"reads the clip, all people",0,210,204,548,547
+18,244,633,185,A,"reads the clip, all people",0,220,218,560,554
+18,244,633,186,A,"reads the clip, all people",0,226,228,554,554
+18,244,633,187,A,"reads the clip, all people",0,236,232,560,558
+18,244,633,179,B,"reads the clip, all people",1,238,228,580,580
+18,244,633,180,B,"reads the clip, all people",1,236,226,596,595
+18,244,633,182,A,"reads the clip, all people",1,190,190,483,486
+18,244,633,183,A,"reads the clip, all people",1,196,200,530,526
+18,244,633,184,A,"reads the clip, all people",1,210,210,548,544
+18,244,633,185,A,"reads the clip, all people",1,220,226,560,557
+18,244,633,186,A,"reads the clip, all people",1,226,232,554,552
+18,244,633,187,A,"reads the clip, all people",1,236,224,560,558
+18,244,633,179,B,"reads the clip, all people",2,238,232,580,580
+18,244,633,180,B,"reads the clip, all people",2,236,232,596,594
+18,244,633,182,A,"reads the clip, all people",2,190,194,483,492
+18,244,633,183,A,"reads the clip, all people",2,196,202,530,527
+18,244,633,184,A,"reads the clip, all people",2,210,208,548,547
+18,244,633,185,A,"reads the clip, all people",2,220,222,560,556
+18,244,633,186,A,"reads the clip, all people",2,226,230,554,552
+18,244,633,187,A,"reads the clip, all people",2,236,232,560,558
+18,244,633,179,B,"fine-tuned, CEBS people",0,238,238,580,578
+18,244,633,180,B,"fine-tuned, CEBS people",0,236,242,596,590
+18,244,633,182,A,"fine-tuned, CEBS people",0,190,154,483,482
+18,244,633,183,A,"fine-tuned, CEBS people",0,196,148,530,534
+18,244,633,184,A,"fine-tuned, CEBS people",0,210,164,548,550
+18,244,633,185,A,"fine-tuned, CEBS people",0,220,154,560,568
+18,244,633,186,A,"fine-tuned, CEBS people",0,226,236,554,549
+18,244,633,187,A,"fine-tuned, CEBS people",0,236,244,560,582
+18,244,633,179,B,"fine-tuned, CEBS people",1,238,242,580,585
+18,244,633,180,B,"fine-tuned, CEBS people",1,236,238,596,582
+18,244,633,182,A,"fine-tuned, CEBS people",1,190,242,483,494
+18,244,633,183,A,"fine-tuned, CEBS people",1,196,184,530,603
+18,244,633,184,A,"fine-tuned, CEBS people",1,210,198,548,556
+18,244,633,185,A,"fine-tuned, CEBS people",1,220,198,560,554
+18,244,633,186,A,"fine-tuned, CEBS people",1,226,230,554,549
+18,244,633,187,A,"fine-tuned, CEBS people",1,236,238,560,568
+18,244,633,179,B,"fine-tuned, CEBS people",2,238,244,580,578
+18,244,633,180,B,"fine-tuned, CEBS people",2,236,242,596,588
+18,244,633,182,A,"fine-tuned, CEBS people",2,190,172,483,478
+18,244,633,183,A,"fine-tuned, CEBS people",2,196,208,530,582
+18,244,633,184,A,"fine-tuned, CEBS people",2,210,220,548,558
+18,244,633,185,A,"fine-tuned, CEBS people",2,220,230,560,556
+18,244,633,186,A,"fine-tuned, CEBS people",2,226,240,554,559
+18,244,633,187,A,"fine-tuned, CEBS people",2,236,244,560,558
+18,244,633,179,B,lookup,0,238,240,580,578
+18,244,633,180,B,lookup,0,236,240,596,594
+18,244,633,182,A,lookup,0,190,174,483,480
+18,244,633,183,A,lookup,0,196,180,530,524
+18,244,633,184,A,lookup,0,210,180,548,548
+18,244,633,185,A,lookup,0,220,244,560,559
+18,244,633,186,A,lookup,0,226,244,554,552
+18,244,633,187,A,lookup,0,236,244,560,558
+8,232,688,77,B,"reads the clip, all people",0,244,240,692,693
+8,232,688,78,B,"reads the clip, all people",0,238,232,616,614
+8,232,688,80,A,"reads the clip, all people",0,198,198,545,546
+8,232,688,81,A,"reads the clip, all people",0,210,202,544,542
+8,232,688,82,A,"reads the clip, all people",0,212,202,527,530
+8,232,688,83,A,"reads the clip, all people",0,216,216,538,540
+8,232,688,84,A,"reads the clip, all people",0,214,216,524,524
+8,232,688,85,A,"reads the clip, all people",0,222,222,528,528
+8,232,688,86,A,"reads the clip, all people",0,222,230,525,522
+8,232,688,87,A,"reads the clip, all people",0,208,222,490,492
+8,232,688,77,B,"reads the clip, all people",1,244,234,692,692
+8,232,688,78,B,"reads the clip, all people",1,238,234,616,628
+8,232,688,80,A,"reads the clip, all people",1,198,196,545,546
+8,232,688,81,A,"reads the clip, all people",1,210,196,544,543
+8,232,688,82,A,"reads the clip, all people",1,212,194,527,530
+8,232,688,83,A,"reads the clip, all people",1,216,206,538,538
+8,232,688,84,A,"reads the clip, all people",1,214,212,524,524
+8,232,688,85,A,"reads the clip, all people",1,222,220,528,532
+8,232,688,86,A,"reads the clip, all people",1,222,222,525,524
+8,232,688,87,A,"reads the clip, all people",1,208,220,490,490
+8,232,688,77,B,"reads the clip, all people",2,244,238,692,694
+8,232,688,78,B,"reads the clip, all people",2,238,232,616,637
+8,232,688,80,A,"reads the clip, all people",2,198,198,545,548
+8,232,688,81,A,"reads the clip, all people",2,210,196,544,544
+8,232,688,82,A,"reads the clip, all people",2,212,198,527,531
+8,232,688,83,A,"reads the clip, all people",2,216,210,538,534
+8,232,688,84,A,"reads the clip, all people",2,214,216,524,526
+8,232,688,85,A,"reads the clip, all people",2,222,222,528,528
+8,232,688,86,A,"reads the clip, all people",2,222,228,525,526
+8,232,688,87,A,"reads the clip, all people",2,208,220,490,494
+8,232,688,77,B,"fine-tuned, CEBS people",0,244,246,692,693
+8,232,688,78,B,"fine-tuned, CEBS people",0,238,214,616,640
+8,232,688,80,A,"fine-tuned, CEBS people",0,198,214,545,546
+8,232,688,81,A,"fine-tuned, CEBS people",0,210,222,544,544
+8,232,688,82,A,"fine-tuned, CEBS people",0,212,222,527,528
+8,232,688,83,A,"fine-tuned, CEBS people",0,216,242,538,536
+8,232,688,84,A,"fine-tuned, CEBS people",0,214,254,524,524
+8,232,688,85,A,"fine-tuned, CEBS people",0,222,248,528,528
+8,232,688,86,A,"fine-tuned, CEBS people",0,222,232,525,530
+8,232,688,87,A,"fine-tuned, CEBS people",0,208,236,490,498
+8,232,688,77,B,"fine-tuned, CEBS people",1,244,232,692,690
+8,232,688,78,B,"fine-tuned, CEBS people",1,238,242,616,651
+8,232,688,80,A,"fine-tuned, CEBS people",1,198,210,545,573
+8,232,688,81,A,"fine-tuned, CEBS people",1,210,216,544,570
+8,232,688,82,A,"fine-tuned, CEBS people",1,212,216,527,544
+8,232,688,83,A,"fine-tuned, CEBS people",1,216,230,538,544
+8,232,688,84,A,"fine-tuned, CEBS people",1,214,176,524,539
+8,232,688,85,A,"fine-tuned, CEBS people",1,222,216,528,544
+8,232,688,86,A,"fine-tuned, CEBS people",1,222,244,525,613
+8,232,688,87,A,"fine-tuned, CEBS people",1,208,236,490,606
+8,232,688,77,B,"fine-tuned, CEBS people",2,244,240,692,685
+8,232,688,78,B,"fine-tuned, CEBS people",2,238,220,616,624
+8,232,688,80,A,"fine-tuned, CEBS people",2,198,228,545,545
+8,232,688,81,A,"fine-tuned, CEBS people",2,210,228,544,546
+8,232,688,82,A,"fine-tuned, CEBS people",2,212,196,527,528
+8,232,688,83,A,"fine-tuned, CEBS people",2,216,234,538,536
+8,232,688,84,A,"fine-tuned, CEBS people",2,214,228,524,527
+8,232,688,85,A,"fine-tuned, CEBS people",2,222,214,528,530
+8,232,688,86,A,"fine-tuned, CEBS people",2,222,224,525,526
+8,232,688,87,A,"fine-tuned, CEBS people",2,208,242,490,499
+8,232,688,77,B,lookup,0,244,238,692,690
+8,232,688,78,B,lookup,0,238,238,616,644
+8,232,688,80,A,lookup,0,198,204,545,554
+8,232,688,81,A,lookup,0,210,210,544,551
+8,232,688,82,A,lookup,0,212,212,527,568
+8,232,688,83,A,lookup,0,216,176,538,534
+8,232,688,84,A,lookup,0,214,176,524,524
+8,232,688,85,A,lookup,0,222,170,528,534
+8,232,688,86,A,lookup,0,222,170,525,524
+8,232,688,87,A,lookup,0,208,212,490,494
+30,254,743,307,B,"reads the clip, all people",0,246,248,731,735
+30,254,743,308,B,"reads the clip, all people",0,244,246,706,704
+30,254,743,310,A,"reads the clip, all people",0,176,200,490,500
+30,254,743,311,A,"reads the clip, all people",0,184,216,536,537
+30,254,743,312,A,"reads the clip, all people",0,194,210,550,558
+30,254,743,313,A,"reads the clip, all people",0,214,212,594,625
+30,254,743,314,A,"reads the clip, all people",0,214,212,590,590
+30,254,743,307,B,"reads the clip, all people",1,246,246,731,732
+30,254,743,308,B,"reads the clip, all people",1,244,240,706,706
+30,254,743,310,A,"reads the clip, all people",1,176,202,490,496
+30,254,743,311,A,"reads the clip, all people",1,184,212,536,536
+30,254,743,312,A,"reads the clip, all people",1,194,214,550,560
+30,254,743,313,A,"reads the clip, all people",1,214,210,594,603
+30,254,743,314,A,"reads the clip, all people",1,214,208,590,588
+30,254,743,307,B,"reads the clip, all people",2,246,246,731,732
+30,254,743,308,B,"reads the clip, all people",2,244,242,706,704
+30,254,743,310,A,"reads the clip, all people",2,176,186,490,498
+30,254,743,311,A,"reads the clip, all people",2,184,194,536,532
+30,254,743,312,A,"reads the clip, all people",2,194,204,550,579
+30,254,743,313,A,"reads the clip, all people",2,214,200,594,619
+30,254,743,314,A,"reads the clip, all people",2,214,210,590,594
+30,254,743,307,B,"fine-tuned, CEBS people",0,246,246,731,735
+30,254,743,308,B,"fine-tuned, CEBS people",0,244,244,706,702
+30,254,743,310,A,"fine-tuned, CEBS people",0,176,208,490,498
+30,254,743,311,A,"fine-tuned, CEBS people",0,184,208,536,535
+30,254,743,312,A,"fine-tuned, CEBS people",0,194,212,550,552
+30,254,743,313,A,"fine-tuned, CEBS people",0,214,212,594,618
+30,254,743,314,A,"fine-tuned, CEBS people",0,214,230,590,592
+30,254,743,307,B,"fine-tuned, CEBS people",1,246,250,731,737
+30,254,743,308,B,"fine-tuned, CEBS people",1,244,250,706,704
+30,254,743,310,A,"fine-tuned, CEBS people",1,176,212,490,530
+30,254,743,311,A,"fine-tuned, CEBS people",1,184,194,536,560
+30,254,743,312,A,"fine-tuned, CEBS people",1,194,210,550,561
+30,254,743,313,A,"fine-tuned, CEBS people",1,214,196,594,608
+30,254,743,314,A,"fine-tuned, CEBS people",1,214,214,590,593
+30,254,743,307,B,"fine-tuned, CEBS people",2,246,252,731,733
+30,254,743,308,B,"fine-tuned, CEBS people",2,244,250,706,700
+30,254,743,310,A,"fine-tuned, CEBS people",2,176,236,490,524
+30,254,743,311,A,"fine-tuned, CEBS people",2,184,222,536,541
+30,254,743,312,A,"fine-tuned, CEBS people",2,194,202,550,575
+30,254,743,313,A,"fine-tuned, CEBS people",2,214,220,594,619
+30,254,743,314,A,"fine-tuned, CEBS people",2,214,234,590,595
+30,254,743,307,B,lookup,0,246,248,731,733
+30,254,743,308,B,lookup,0,244,248,706,706
+30,254,743,310,A,lookup,0,176,244,490,862
+30,254,743,311,A,lookup,0,184,270,536,738
+30,254,743,312,A,lookup,0,194,260,550,772
+30,254,743,313,A,lookup,0,214,252,594,816
+30,254,743,314,A,lookup,0,214,224,590,641
+17,222,702,168,B,"reads the clip, all people",0,226,222,682,681
+17,222,702,169,B,"reads the clip, all people",0,222,222,650,650
+17,222,702,170,B,"reads the clip, all people",0,222,220,640,642
+17,222,702,172,A,"reads the clip, all people",0,162,176,460,462
+17,222,702,173,A,"reads the clip, all people",0,174,188,514,514
+17,222,702,174,A,"reads the clip, all people",0,196,198,546,546
+17,222,702,175,A,"reads the clip, all people",0,200,200,540,542
+17,222,702,176,A,"reads the clip, all people",0,206,208,560,560
+17,222,702,177,A,"reads the clip, all people",0,204,206,538,538
+17,222,702,168,B,"reads the clip, all people",1,226,222,682,682
+17,222,702,169,B,"reads the clip, all people",1,222,218,650,652
+17,222,702,170,B,"reads the clip, all people",1,222,218,640,642
+17,222,702,172,A,"reads the clip, all people",1,162,174,460,460
+17,222,702,173,A,"reads the clip, all people",1,174,186,514,512
+17,222,702,174,A,"reads the clip, all people",1,196,192,546,546
+17,222,702,175,A,"reads the clip, all people",1,200,192,540,542
+17,222,702,176,A,"reads the clip, all people",1,206,202,560,560
+17,222,702,177,A,"reads the clip, all people",1,204,198,538,538
+17,222,702,168,B,"reads the clip, all people",2,226,222,682,682
+17,222,702,169,B,"reads the clip, all people",2,222,222,650,652
+17,222,702,170,B,"reads the clip, all people",2,222,220,640,640
+17,222,702,172,A,"reads the clip, all people",2,162,176,460,461
+17,222,702,173,A,"reads the clip, all people",2,174,188,514,514
+17,222,702,174,A,"reads the clip, all people",2,196,196,546,546
+17,222,702,175,A,"reads the clip, all people",2,200,194,540,542
+17,222,702,176,A,"reads the clip, all people",2,206,204,560,560
+17,222,702,177,A,"reads the clip, all people",2,204,202,538,538
+17,222,702,168,B,"fine-tuned, CEBS people",0,226,224,682,681
+17,222,702,169,B,"fine-tuned, CEBS people",0,222,222,650,650
+17,222,702,170,B,"fine-tuned, CEBS people",0,222,222,640,642
+17,222,702,172,A,"fine-tuned, CEBS people",0,162,266,460,460
+17,222,702,173,A,"fine-tuned, CEBS people",0,174,218,514,514
+17,222,702,174,A,"fine-tuned, CEBS people",0,196,222,546,550
+17,222,702,175,A,"fine-tuned, CEBS people",0,200,222,540,540
+17,222,702,176,A,"fine-tuned, CEBS people",0,206,214,560,558
+17,222,702,177,A,"fine-tuned, CEBS people",0,204,216,538,538
+17,222,702,168,B,"fine-tuned, CEBS people",1,226,226,682,682
+17,222,702,169,B,"fine-tuned, CEBS people",1,222,222,650,650
+17,222,702,170,B,"fine-tuned, CEBS people",1,222,224,640,642
+17,222,702,172,A,"fine-tuned, CEBS people",1,162,,460,459
+17,222,702,173,A,"fine-tuned, CEBS people",1,174,130,514,512
+17,222,702,174,A,"fine-tuned, CEBS people",1,196,196,546,548
+17,222,702,175,A,"fine-tuned, CEBS people",1,200,202,540,541
+17,222,702,176,A,"fine-tuned, CEBS people",1,206,214,560,560
+17,222,702,177,A,"fine-tuned, CEBS people",1,204,216,538,538
+17,222,702,168,B,"fine-tuned, CEBS people",2,226,224,682,681
+17,222,702,169,B,"fine-tuned, CEBS people",2,222,220,650,648
+17,222,702,170,B,"fine-tuned, CEBS people",2,222,220,640,640
+17,222,702,172,A,"fine-tuned, CEBS people",2,162,242,460,462
+17,222,702,173,A,"fine-tuned, CEBS people",2,174,292,514,514
+17,222,702,174,A,"fine-tuned, CEBS people",2,196,216,546,548
+17,222,702,175,A,"fine-tuned, CEBS people",2,200,210,540,543
+17,222,702,176,A,"fine-tuned, CEBS people",2,206,214,560,560
+17,222,702,177,A,"fine-tuned, CEBS people",2,204,216,538,538
+17,222,702,168,B,lookup,0,226,222,682,682
+17,222,702,169,B,lookup,0,222,222,650,650
+17,222,702,170,B,lookup,0,222,222,640,641
+17,222,702,172,A,lookup,0,162,226,460,464
+17,222,702,173,A,lookup,0,174,130,514,510
+17,222,702,174,A,lookup,0,196,224,546,548
+17,222,702,175,A,lookup,0,200,220,540,542
+17,222,702,176,A,lookup,0,206,222,560,562
+17,222,702,177,A,lookup,0,204,222,538,538
+6,250,718,47,B,"reads the clip, all people",0,246,248,755,753
+6,250,718,48,B,"reads the clip, all people",0,246,248,712,710
+6,250,718,49,B,"reads the clip, all people",0,244,248,731,731
+6,250,718,51,A,"reads the clip, all people",0,176,194,432,436
+6,250,718,52,A,"reads the clip, all people",0,184,202,480,482
+6,250,718,53,A,"reads the clip, all people",0,200,206,518,520
+6,250,718,54,A,"reads the clip, all people",0,214,222,558,550
+6,250,718,55,A,"reads the clip, all people",0,226,220,562,558
+6,250,718,56,A,"reads the clip, all people",0,234,222,574,570
+6,250,718,57,A,"reads the clip, all people",0,242,214,572,570
+6,250,718,58,A,"reads the clip, all people",0,236,226,570,570
+6,250,718,59,A,"reads the clip, all people",0,230,228,565,569
+6,250,718,60,A,"reads the clip, all people",0,226,236,576,574
+6,250,718,61,A,"reads the clip, all people",0,224,232,574,574
+6,250,718,62,A,"reads the clip, all people",0,222,192,556,556
+6,250,718,63,A,"reads the clip, all people",0,222,234,564,568
+6,250,718,64,A,"reads the clip, all people",0,220,188,566,562
+6,250,718,65,A,"reads the clip, all people",0,216,182,532,532
+6,250,718,47,B,"reads the clip, all people",1,246,244,755,751
+6,250,718,48,B,"reads the clip, all people",1,246,242,712,710
+6,250,718,49,B,"reads the clip, all people",1,244,240,731,732
+6,250,718,51,A,"reads the clip, all people",1,176,198,432,436
+6,250,718,52,A,"reads the clip, all people",1,184,200,480,484
+6,250,718,53,A,"reads the clip, all people",1,200,206,518,520
+6,250,718,54,A,"reads the clip, all people",1,214,214,558,551
+6,250,718,55,A,"reads the clip, all people",1,226,208,562,562
+6,250,718,56,A,"reads the clip, all people",1,234,218,574,572
+6,250,718,57,A,"reads the clip, all people",1,242,210,572,576
+6,250,718,58,A,"reads the clip, all people",1,236,220,570,569
+6,250,718,59,A,"reads the clip, all people",1,230,226,565,572
+6,250,718,60,A,"reads the clip, all people",1,226,232,576,578
+6,250,718,61,A,"reads the clip, all people",1,224,226,574,574
+6,250,718,62,A,"reads the clip, all people",1,222,194,556,554
+6,250,718,63,A,"reads the clip, all people",1,222,224,564,566
+6,250,718,64,A,"reads the clip, all people",1,220,184,566,564
+6,250,718,65,A,"reads the clip, all people",1,216,178,532,532
+6,250,718,47,B,"reads the clip, all people",2,246,248,755,753
+6,250,718,48,B,"reads the clip, all people",2,246,244,712,710
+6,250,718,49,B,"reads the clip, all people",2,244,242,731,732
+6,250,718,51,A,"reads the clip, all people",2,176,194,432,439
+6,250,718,52,A,"reads the clip, all people",2,184,204,480,487
+6,250,718,53,A,"reads the clip, all people",2,200,202,518,522
+6,250,718,54,A,"reads the clip, all people",2,214,222,558,552
+6,250,718,55,A,"reads the clip, all people",2,226,224,562,562
+6,250,718,56,A,"reads the clip, all people",2,234,218,574,572
+6,250,718,57,A,"reads the clip, all people",2,242,216,572,571
+6,250,718,58,A,"reads the clip, all people",2,236,224,570,570
+6,250,718,59,A,"reads the clip, all people",2,230,226,565,574
+6,250,718,60,A,"reads the clip, all people",2,226,232,576,576
+6,250,718,61,A,"reads the clip, all people",2,224,222,574,574
+6,250,718,62,A,"reads the clip, all people",2,222,188,556,556
+6,250,718,63,A,"reads the clip, all people",2,222,224,564,568
+6,250,718,64,A,"reads the clip, all people",2,220,184,566,562
+6,250,718,65,A,"reads the clip, all people",2,216,186,532,530
+6,250,718,47,B,"fine-tuned, CEBS people",0,246,246,755,747
+6,250,718,48,B,"fine-tuned, CEBS people",0,246,244,712,710
+6,250,718,49,B,"fine-tuned, CEBS people",0,244,244,731,733
+6,250,718,51,A,"fine-tuned, CEBS people",0,176,256,432,434
+6,250,718,52,A,"fine-tuned, CEBS people",0,184,,480,482
+6,250,718,53,A,"fine-tuned, CEBS people",0,200,208,518,518
+6,250,718,54,A,"fine-tuned, CEBS people",0,214,214,558,550
+6,250,718,55,A,"fine-tuned, CEBS people",0,226,164,562,564
+6,250,718,56,A,"fine-tuned, CEBS people",0,234,218,574,572
+6,250,718,57,A,"fine-tuned, CEBS people",0,242,188,572,570
+6,250,718,58,A,"fine-tuned, CEBS people",0,236,232,570,573
+6,250,718,59,A,"fine-tuned, CEBS people",0,230,182,565,570
+6,250,718,60,A,"fine-tuned, CEBS people",0,226,196,576,575
+6,250,718,61,A,"fine-tuned, CEBS people",0,224,192,574,570
+6,250,718,62,A,"fine-tuned, CEBS people",0,222,190,556,554
+6,250,718,63,A,"fine-tuned, CEBS people",0,222,236,564,566
+6,250,718,64,A,"fine-tuned, CEBS people",0,220,236,566,562
+6,250,718,65,A,"fine-tuned, CEBS people",0,216,172,532,532
+6,250,718,47,B,"fine-tuned, CEBS people",1,246,166,755,754
+6,250,718,48,B,"fine-tuned, CEBS people",1,246,244,712,712
+6,250,718,49,B,"fine-tuned, CEBS people",1,244,174,731,730
+6,250,718,51,A,"fine-tuned, CEBS people",1,176,172,432,480
+6,250,718,52,A,"fine-tuned, CEBS people",1,184,326,480,538
+6,250,718,53,A,"fine-tuned, CEBS people",1,200,158,518,512
+6,250,718,54,A,"fine-tuned, CEBS people",1,214,170,558,556
+6,250,718,55,A,"fine-tuned, CEBS people",1,226,164,562,556
+6,250,718,56,A,"fine-tuned, CEBS people",1,234,224,574,567
+6,250,718,57,A,"fine-tuned, CEBS people",1,242,160,572,576
+6,250,718,58,A,"fine-tuned, CEBS people",1,236,174,570,574
+6,250,718,59,A,"fine-tuned, CEBS people",1,230,236,565,566
+6,250,718,60,A,"fine-tuned, CEBS people",1,226,246,576,576
+6,250,718,61,A,"fine-tuned, CEBS people",1,224,160,574,576
+6,250,718,62,A,"fine-tuned, CEBS people",1,222,240,556,563
+6,250,718,63,A,"fine-tuned, CEBS people",1,222,242,564,566
+6,250,718,64,A,"fine-tuned, CEBS people",1,220,164,566,564
+6,250,718,65,A,"fine-tuned, CEBS people",1,216,156,532,535
+6,250,718,47,B,"fine-tuned, CEBS people",2,246,250,755,751
+6,250,718,48,B,"fine-tuned, CEBS people",2,246,248,712,708
+6,250,718,49,B,"fine-tuned, CEBS people",2,244,250,731,730
+6,250,718,51,A,"fine-tuned, CEBS people",2,176,246,432,510
+6,250,718,52,A,"fine-tuned, CEBS people",2,184,262,480,502
+6,250,718,53,A,"fine-tuned, CEBS people",2,200,308,518,542
+6,250,718,54,A,"fine-tuned, CEBS people",2,214,,558,558
+6,250,718,55,A,"fine-tuned, CEBS people",2,226,386,562,639
+6,250,718,56,A,"fine-tuned, CEBS people",2,234,368,574,601
+6,250,718,57,A,"fine-tuned, CEBS people",2,242,184,572,580
+6,250,718,58,A,"fine-tuned, CEBS people",2,236,242,570,576
+6,250,718,59,A,"fine-tuned, CEBS people",2,230,238,565,568
+6,250,718,60,A,"fine-tuned, CEBS people",2,226,246,576,578
+6,250,718,61,A,"fine-tuned, CEBS people",2,224,244,574,572
+6,250,718,62,A,"fine-tuned, CEBS people",2,222,164,556,552
+6,250,718,63,A,"fine-tuned, CEBS people",2,222,248,564,566
+6,250,718,64,A,"fine-tuned, CEBS people",2,220,240,566,565
+6,250,718,65,A,"fine-tuned, CEBS people",2,216,236,532,532
+6,250,718,47,B,lookup,0,246,248,755,749
+6,250,718,48,B,lookup,0,246,248,712,710
+6,250,718,49,B,lookup,0,244,248,731,730
+6,250,718,51,A,lookup,0,176,250,432,436
+6,250,718,52,A,lookup,0,184,176,480,490
+6,250,718,53,A,lookup,0,200,176,518,525
+6,250,718,54,A,lookup,0,214,214,558,554
+6,250,718,55,A,lookup,0,226,226,562,563
+6,250,718,56,A,lookup,0,234,234,574,574
+6,250,718,57,A,lookup,0,242,180,572,580
+6,250,718,58,A,lookup,0,236,182,570,571
+6,250,718,59,A,lookup,0,230,190,565,570
+6,250,718,60,A,lookup,0,226,250,576,577
+6,250,718,61,A,lookup,0,224,196,574,572
+6,250,718,62,A,lookup,0,222,180,556,558
+6,250,718,63,A,lookup,0,222,184,564,565
+6,250,718,64,A,lookup,0,220,242,566,564
+6,250,718,65,A,lookup,0,216,168,532,534
+26,254,1033,257,B,"reads the clip, all people",0,248,260,994,994
+26,254,1033,258,B,"reads the clip, all people",0,260,262,995,1000
+26,254,1033,259,B,"reads the clip, all people",0,260,262,990,990
+26,254,1033,261,A,"reads the clip, all people",0,178,216,584,582
+26,254,1033,262,A,"reads the clip, all people",0,188,228,633,632
+26,254,1033,263,A,"reads the clip, all people",0,200,226,619,619
+26,254,1033,264,A,"reads the clip, all people",0,212,236,662,662
+26,254,1033,265,A,"reads the clip, all people",0,230,252,810,810
+26,254,1033,266,A,"reads the clip, all people",0,232,248,750,750
+26,254,1033,257,B,"reads the clip, all people",1,248,262,994,994
+26,254,1033,258,B,"reads the clip, all people",1,260,262,995,1000
+26,254,1033,259,B,"reads the clip, all people",1,260,260,990,990
+26,254,1033,261,A,"reads the clip, all people",1,178,212,584,582
+26,254,1033,262,A,"reads the clip, all people",1,188,222,633,632
+26,254,1033,263,A,"reads the clip, all people",1,200,222,619,619
+26,254,1033,264,A,"reads the clip, all people",1,212,226,662,662
+26,254,1033,265,A,"reads the clip, all people",1,230,248,810,812
+26,254,1033,266,A,"reads the clip, all people",1,232,242,750,750
+26,254,1033,257,B,"reads the clip, all people",2,248,262,994,994
+26,254,1033,258,B,"reads the clip, all people",2,260,262,995,1000
+26,254,1033,259,B,"reads the clip, all people",2,260,260,990,990
+26,254,1033,261,A,"reads the clip, all people",2,178,218,584,582
+26,254,1033,262,A,"reads the clip, all people",2,188,228,633,632
+26,254,1033,263,A,"reads the clip, all people",2,200,226,619,620
+26,254,1033,264,A,"reads the clip, all people",2,212,228,662,662
+26,254,1033,265,A,"reads the clip, all people",2,230,250,810,810
+26,254,1033,266,A,"reads the clip, all people",2,232,244,750,749
+26,254,1033,257,B,"fine-tuned, CEBS people",0,248,264,994,994
+26,254,1033,258,B,"fine-tuned, CEBS people",0,260,254,995,998
+26,254,1033,259,B,"fine-tuned, CEBS people",0,260,246,990,988
+26,254,1033,261,A,"fine-tuned, CEBS people",0,178,210,584,585
+26,254,1033,262,A,"fine-tuned, CEBS people",0,188,198,633,633
+26,254,1033,263,A,"fine-tuned, CEBS people",0,200,202,619,616
+26,254,1033,264,A,"fine-tuned, CEBS people",0,212,196,662,662
+26,254,1033,265,A,"fine-tuned, CEBS people",0,230,246,810,812
+26,254,1033,266,A,"fine-tuned, CEBS people",0,232,246,750,747
+26,254,1033,257,B,"fine-tuned, CEBS people",1,248,268,994,994
+26,254,1033,258,B,"fine-tuned, CEBS people",1,260,268,995,1000
+26,254,1033,259,B,"fine-tuned, CEBS people",1,260,268,990,988
+26,254,1033,261,A,"fine-tuned, CEBS people",1,178,172,584,584
+26,254,1033,262,A,"fine-tuned, CEBS people",1,188,192,633,632
+26,254,1033,263,A,"fine-tuned, CEBS people",1,200,190,619,624
+26,254,1033,264,A,"fine-tuned, CEBS people",1,212,216,662,661
+26,254,1033,265,A,"fine-tuned, CEBS people",1,230,246,810,812
+26,254,1033,266,A,"fine-tuned, CEBS people",1,232,246,750,750
+26,254,1033,257,B,"fine-tuned, CEBS people",2,248,270,994,994
+26,254,1033,258,B,"fine-tuned, CEBS people",2,260,266,995,1000
+26,254,1033,259,B,"fine-tuned, CEBS people",2,260,266,990,988
+26,254,1033,261,A,"fine-tuned, CEBS people",2,178,194,584,584
+26,254,1033,262,A,"fine-tuned, CEBS people",2,188,198,633,638
+26,254,1033,263,A,"fine-tuned, CEBS people",2,200,200,619,621
+26,254,1033,264,A,"fine-tuned, CEBS people",2,212,218,662,664
+26,254,1033,265,A,"fine-tuned, CEBS people",2,230,244,810,812
+26,254,1033,266,A,"fine-tuned, CEBS people",2,232,238,750,749
+26,254,1033,257,B,lookup,0,248,254,994,994
+26,254,1033,258,B,lookup,0,260,254,995,1000
+26,254,1033,259,B,lookup,0,260,254,990,992
+26,254,1033,261,A,lookup,0,178,346,584,588
+26,254,1033,262,A,lookup,0,188,346,633,566
+26,254,1033,263,A,lookup,0,200,344,619,611
+26,254,1033,264,A,lookup,0,212,262,662,658
+26,254,1033,265,A,lookup,0,230,258,810,812
+26,254,1033,266,A,lookup,0,232,256,750,749
+5,256,654,38,B,"reads the clip, all people",0,246,254,634,632
+5,256,654,39,B,"reads the clip, all people",0,248,250,619,619
+5,256,654,41,A,"reads the clip, all people",0,,196,,810
+5,256,654,42,A,"reads the clip, all people",0,202,206,484,466
+5,256,654,43,A,"reads the clip, all people",0,212,212,496,496
+5,256,654,44,A,"reads the clip, all people",0,226,222,532,534
+5,256,654,45,A,"reads the clip, all people",0,232,238,518,520
+5,256,654,38,B,"reads the clip, all people",1,246,252,634,632
+5,256,654,39,B,"reads the clip, all people",1,248,248,619,619
+5,256,654,41,A,"reads the clip, all people",1,,208,,833
+5,256,654,42,A,"reads the clip, all people",1,202,214,484,468
+5,256,654,43,A,"reads the clip, all people",1,212,216,496,496
+5,256,654,44,A,"reads the clip, all people",1,226,226,532,534
+5,256,654,45,A,"reads the clip, all people",1,232,242,518,518
+5,256,654,38,B,"reads the clip, all people",2,246,256,634,632
+5,256,654,39,B,"reads the clip, all people",2,248,252,619,620
+5,256,654,41,A,"reads the clip, all people",2,,194,,856
+5,256,654,42,A,"reads the clip, all people",2,202,210,484,468
+5,256,654,43,A,"reads the clip, all people",2,212,214,496,496
+5,256,654,44,A,"reads the clip, all people",2,226,224,532,534
+5,256,654,45,A,"reads the clip, all people",2,232,240,518,520
+5,256,654,38,B,"fine-tuned, CEBS people",0,246,258,634,632
+5,256,654,39,B,"fine-tuned, CEBS people",0,248,254,619,622
+5,256,654,41,A,"fine-tuned, CEBS people",0,,,,446
+5,256,654,42,A,"fine-tuned, CEBS people",0,202,216,484,466
+5,256,654,43,A,"fine-tuned, CEBS people",0,212,220,496,499
+5,256,654,44,A,"fine-tuned, CEBS people",0,226,232,532,535
+5,256,654,45,A,"fine-tuned, CEBS people",0,232,246,518,526
+5,256,654,38,B,"fine-tuned, CEBS people",1,246,254,634,632
+5,256,654,39,B,"fine-tuned, CEBS people",1,248,252,619,622
+5,256,654,41,A,"fine-tuned, CEBS people",1,,260,,476
+5,256,654,42,A,"fine-tuned, CEBS people",1,202,248,484,458
+5,256,654,43,A,"fine-tuned, CEBS people",1,212,240,496,496
+5,256,654,44,A,"fine-tuned, CEBS people",1,226,244,532,542
+5,256,654,45,A,"fine-tuned, CEBS people",1,232,252,518,772
+5,256,654,38,B,"fine-tuned, CEBS people",2,246,256,634,632
+5,256,654,39,B,"fine-tuned, CEBS people",2,248,252,619,621
+5,256,654,41,A,"fine-tuned, CEBS people",2,,242,,484
+5,256,654,42,A,"fine-tuned, CEBS people",2,202,244,484,467
+5,256,654,43,A,"fine-tuned, CEBS people",2,212,234,496,496
+5,256,654,44,A,"fine-tuned, CEBS people",2,226,234,532,534
+5,256,654,45,A,"fine-tuned, CEBS people",2,232,242,518,518
+5,256,654,38,B,lookup,0,246,256,634,632
+5,256,654,39,B,lookup,0,248,256,619,619
+5,256,654,41,A,lookup,0,,264,,844
+5,256,654,42,A,lookup,0,202,260,484,476
+5,256,654,43,A,lookup,0,212,258,496,500
+5,256,654,44,A,lookup,0,226,260,532,532
+5,256,654,45,A,lookup,0,232,258,518,520
+10,236,614,100,B,"reads the clip, all people",0,230,222,620,622
+10,236,614,101,B,"reads the clip, all people",0,238,230,690,692
+10,236,614,103,A,"reads the clip, all people",0,158,176,416,555
+10,236,614,104,A,"reads the clip, all people",0,168,188,450,454
+10,236,614,105,A,"reads the clip, all people",0,176,194,474,476
+10,236,614,106,A,"reads the clip, all people",0,212,210,504,504
+10,236,614,107,A,"reads the clip, all people",0,206,210,496,494
+10,236,614,100,B,"reads the clip, all people",1,230,224,620,621
+10,236,614,101,B,"reads the clip, all people",1,238,230,690,690
+10,236,614,103,A,"reads the clip, all people",1,158,182,416,424
+10,236,614,104,A,"reads the clip, all people",1,168,188,450,452
+10,236,614,105,A,"reads the clip, all people",1,176,194,474,475
+10,236,614,106,A,"reads the clip, all people",1,212,208,504,504
+10,236,614,107,A,"reads the clip, all people",1,206,210,496,492
+10,236,614,100,B,"reads the clip, all people",2,230,230,620,622
+10,236,614,101,B,"reads the clip, all people",2,238,238,690,692
+10,236,614,103,A,"reads the clip, all people",2,158,184,416,626
+10,236,614,104,A,"reads the clip, all people",2,168,194,450,458
+10,236,614,105,A,"reads the clip, all people",2,176,200,474,488
+10,236,614,106,A,"reads the clip, all people",2,212,208,504,504
+10,236,614,107,A,"reads the clip, all people",2,206,210,496,492
+10,236,614,100,B,"fine-tuned, CEBS people",0,230,226,620,622
+10,236,614,101,B,"fine-tuned, CEBS people",0,238,228,690,712
+10,236,614,103,A,"fine-tuned, CEBS people",0,158,194,416,810
+10,236,614,104,A,"fine-tuned, CEBS people",0,168,180,450,564
+10,236,614,105,A,"fine-tuned, CEBS people",0,176,178,474,500
+10,236,614,106,A,"fine-tuned, CEBS people",0,212,212,504,507
+10,236,614,107,A,"fine-tuned, CEBS people",0,206,216,496,502
+10,236,614,100,B,"fine-tuned, CEBS people",1,230,224,620,626
+10,236,614,101,B,"fine-tuned, CEBS people",1,238,228,690,690
+10,236,614,103,A,"fine-tuned, CEBS people",1,158,164,416,426
+10,236,614,104,A,"fine-tuned, CEBS people",1,168,168,450,452
+10,236,614,105,A,"fine-tuned, CEBS people",1,176,162,474,480
+10,236,614,106,A,"fine-tuned, CEBS people",1,212,214,504,507
+10,236,614,107,A,"fine-tuned, CEBS people",1,206,216,496,492
+10,236,614,100,B,"fine-tuned, CEBS people",2,230,238,620,625
+10,236,614,101,B,"fine-tuned, CEBS people",2,238,234,690,692
+10,236,614,103,A,"fine-tuned, CEBS people",2,158,170,416,724
+10,236,614,104,A,"fine-tuned, CEBS people",2,168,198,450,568
+10,236,614,105,A,"fine-tuned, CEBS people",2,176,182,474,496
+10,236,614,106,A,"fine-tuned, CEBS people",2,212,242,504,510
+10,236,614,107,A,"fine-tuned, CEBS people",2,206,220,496,492
+10,236,614,100,B,lookup,0,230,240,620,621
+10,236,614,101,B,lookup,0,238,224,690,690
+10,236,614,103,A,lookup,0,158,210,416,432
+10,236,614,104,A,lookup,0,168,208,450,452
+10,236,614,105,A,lookup,0,176,210,474,470
+10,236,614,106,A,lookup,0,212,218,504,505
+10,236,614,107,A,lookup,0,206,220,496,492
+29,204,684,296,B,"reads the clip, all people",0,220,214,650,650
+29,204,684,297,B,"reads the clip, all people",0,220,212,630,631
+29,204,684,304,A,"reads the clip, all people",0,200,184,488,500
+29,204,684,305,A,"reads the clip, all people",0,202,188,534,536
+29,204,684,298,A,"reads the clip, all people",0,160,152,407,606
+29,204,684,299,A,"reads the clip, all people",0,168,172,490,493
+29,204,684,300,A,"reads the clip, all people",0,188,180,525,526
+29,204,684,301,A,"reads the clip, all people",0,192,180,522,524
+29,204,684,302,A,"reads the clip, all people",0,200,180,504,510
+29,204,684,296,B,"reads the clip, all people",1,220,208,650,650
+29,204,684,297,B,"reads the clip, all people",1,220,206,630,632
+29,204,684,304,A,"reads the clip, all people",1,200,172,488,500
+29,204,684,305,A,"reads the clip, all people",1,202,184,534,535
+29,204,684,298,A,"reads the clip, all people",1,160,156,407,540
+29,204,684,299,A,"reads the clip, all people",1,168,166,490,494
+29,204,684,300,A,"reads the clip, all people",1,188,168,525,530
+29,204,684,301,A,"reads the clip, all people",1,192,170,522,522
+29,204,684,302,A,"reads the clip, all people",1,200,168,504,507
+29,204,684,296,B,"reads the clip, all people",2,220,216,650,650
+29,204,684,297,B,"reads the clip, all people",2,220,210,630,634
+29,204,684,304,A,"reads the clip, all people",2,200,170,488,503
+29,204,684,305,A,"reads the clip, all people",2,202,176,534,537
+29,204,684,298,A,"reads the clip, all people",2,160,156,407,685
+29,204,684,299,A,"reads the clip, all people",2,168,162,490,484
+29,204,684,300,A,"reads the clip, all people",2,188,174,525,523
+29,204,684,301,A,"reads the clip, all people",2,192,174,522,520
+29,204,684,302,A,"reads the clip, all people",2,200,174,504,516
+29,204,684,296,B,"fine-tuned, CEBS people",0,220,210,650,648
+29,204,684,297,B,"fine-tuned, CEBS people",0,220,206,630,626
+29,204,684,304,A,"fine-tuned, CEBS people",0,200,186,488,504
+29,204,684,305,A,"fine-tuned, CEBS people",0,202,202,534,532
+29,204,684,298,A,"fine-tuned, CEBS people",0,160,238,407,426
+29,204,684,299,A,"fine-tuned, CEBS people",0,168,194,490,482
+29,204,684,300,A,"fine-tuned, CEBS people",0,188,174,525,528
+29,204,684,301,A,"fine-tuned, CEBS people",0,192,188,522,521
+29,204,684,302,A,"fine-tuned, CEBS people",0,200,186,504,506
+29,204,684,296,B,"fine-tuned, CEBS people",1,220,210,650,652
+29,204,684,297,B,"fine-tuned, CEBS people",1,220,204,630,632
+29,204,684,304,A,"fine-tuned, CEBS people",1,200,184,488,502
+29,204,684,305,A,"fine-tuned, CEBS people",1,202,206,534,534
+29,204,684,298,A,"fine-tuned, CEBS people",1,160,234,407,501
+29,204,684,299,A,"fine-tuned, CEBS people",1,168,160,490,498
+29,204,684,300,A,"fine-tuned, CEBS people",1,188,146,525,536
+29,204,684,301,A,"fine-tuned, CEBS people",1,192,162,522,518
+29,204,684,302,A,"fine-tuned, CEBS people",1,200,154,504,507
+29,204,684,296,B,"fine-tuned, CEBS people",2,220,206,650,652
+29,204,684,297,B,"fine-tuned, CEBS people",2,220,202,630,633
+29,204,684,304,A,"fine-tuned, CEBS people",2,200,184,488,493
+29,204,684,305,A,"fine-tuned, CEBS people",2,202,198,534,524
+29,204,684,298,A,"fine-tuned, CEBS people",2,160,260,407,474
+29,204,684,299,A,"fine-tuned, CEBS people",2,168,178,490,476
+29,204,684,300,A,"fine-tuned, CEBS people",2,188,168,525,532
+29,204,684,301,A,"fine-tuned, CEBS people",2,192,176,522,526
+29,204,684,302,A,"fine-tuned, CEBS people",2,200,166,504,506
+29,204,684,296,B,lookup,0,220,196,650,652
+29,204,684,297,B,lookup,0,220,194,630,628
+29,204,684,304,A,lookup,0,200,176,488,504
+29,204,684,305,A,lookup,0,202,184,534,534
+29,204,684,298,A,lookup,0,160,172,407,451
+29,204,684,299,A,lookup,0,168,168,490,478
+29,204,684,300,A,lookup,0,188,178,525,528
+29,204,684,301,A,lookup,0,192,180,522,526
+29,204,684,302,A,lookup,0,200,180,504,514
