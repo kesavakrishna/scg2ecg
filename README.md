@@ -42,7 +42,7 @@ curl -L --create-dirs --output-dir data/external/valve/raw --remote-name-all "ht
 ## Reproduce
 
 Run from the repo root, in this order (later steps load earlier steps' models). Times are approximate on a
-laptop RTX 4060 (8 GB) and 16 CPU cores, about 44 hours in total, 12 of them for the GANs.
+laptop RTX 4060 (8 GB) and 16 CPU cores, about 46 hours in total, 12 of them for the GANs.
 
 | step | command | writes | time |
 |---|---|---|---|
@@ -66,6 +66,9 @@ laptop RTX 4060 (8 GB) and 16 CPU cores, about 44 hours in total, 12 of them for
 | does a calibration last until the next day? | `.venv\Scripts\python -m scripts.next_day` | results/next_day | ~1.2 h, plus the download |
 | does breathing matter? | `.venv\Scripts\python -m scripts.breathing` | results/breathing | ~15 min |
 | which part of the vibration drives each beat? | `.venv\Scripts\python -m scripts.what_drives` | results/what_drives | ~40 min |
+| does the drawing show something new, or copy the clip? | `.venv\Scripts\python -m scripts.new_or_copied` | results/new_or_copied | not timed |
+| the model that reads the clip, trained on 243 people | `.venv\Scripts\python -m scripts.even_more_people` | results/even_more_people | ~1.1 h |
+| can the model tell when it is wrong? | `.venv\Scripts\python -m scripts.knows_when_wrong` | results/knows_when_wrong | ~20 min |
 | a flow-matching model in place of the GAN | `.venv\Scripts\python -m scripts.flow` | results/flow | ~1.5 h |
 | a network written by Claude | `.venv\Scripts\python -m scripts.weight_space --part train test shape summary figure` | results/weight_space | ~25 min |
 | calibrating a part of the model | `.venv\Scripts\python -m scripts.calibration_parts` | results/calibration_parts | ~1.6 h |
@@ -135,6 +138,13 @@ Follow-ups, after the holdout:
   other half of the breath only, r falls from 0.920 to 0.898. Knowing the breath would add only about 0.004 (`docs/26_breathing.md`).
 - **Which part of the vibration drives each drawn beat?** Above all the first 80 ms after the R-peak. The first 200 ms alone give the model that reads the
   clip 0.94 instead of 0.96. The drawn P wave is mostly taken from the clip, not measured (`docs/27_what_drives.md`).
+- **Does the drawing show something new, or copy the clip?** Both. After exercise the T wave comes 32 ms earlier, and the model that reads the clip draws exactly
+  that, a little better than the heart rate alone allows (typical error 11 ms against 14), but only with a sensor it knows. A kind of heartbeat that the clip does not
+  contain is noticed (AUC 0.78 to 0.85), but its shape is drawn wrongly (r 0.20, 7 patients) (`docs/28_new_or_copied.md`).
+- **Do even more people help?** No. Trained on 243 people instead of 87, the model that reads the clip scores the same (after exercise 0.70 instead of 0.72). Without a clip
+  243 people are still far too few (0.10 to 0.67) (`docs/29_even_more_people.md`).
+- **Can the model tell when its drawing is wrong?** Mostly yes, also on a dataset left out: it tells bad stretches from good ones with an AUC of 0.91, and a band learned from
+  other people holds 90% of the real ECG. But at the heartbeat's spike the same band holds only 54 to 67% (`docs/30_knows_when_wrong.md`).
 - **Does the original result hold on the real rest recordings?** Yes. The original model scores 0.85 on them, against 0.83 on the
   after-music copies that CEBS gives out as rest (15 people). The average heartbeat still beats it for all of them, with 0.94 (`docs/01_original.md`).
 - **Does a newer generator than the GAN help?** No. A flow-matching model, which draws 8 possible ECGs for the same vibration, scores 0.56
@@ -163,7 +173,7 @@ Follow-ups, after the holdout:
   distance from its training people are all weak (`docs/17_delay_and_confidence.md`).
 
 Notes per phase in `docs/`: what the original did (01), GANs (04), calibration (05), holdout plan (06),
-clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-27).
+clinical scoring (07), a write-up draft (08), holdout results (09), and follow-ups (10-30).
 
 ## Evaluation rules
 

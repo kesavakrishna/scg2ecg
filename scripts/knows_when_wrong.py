@@ -18,6 +18,8 @@ Plan, fixed before the full run (tried only on the 10 heart-valve patients of th
   3. Does it warn? Bad = a piece with r below 0.5. 'Yes' = the predicted size of the error tells bad pieces from the others with an AUC of at least 0.8, all settings together,
      every person counted equally. Compared with the agreement of the 3 trainings and with the change of the heart rate alone.
   Description: hide the pieces with the largest predicted errors, so many that at most 5% of the shown ones are bad for the learning people. What is left for new people?
+Added after the first results: does the band also hold at the heartbeat's spike (40 ms either side of the real R-peaks), for how many people does it hold less than 80%, and
+is the agreement of the 3 trainings enough as the only sign?
 
 Writes results/knows_when_wrong/{pieces.csv.gz, summary.md}.
 Run from the repo root:  .venv\\Scripts\\python -m scripts.knows_when_wrong [--part draw summary]
@@ -70,14 +72,18 @@ def pieces(clip, t: dict, preds: list[np.ndarray]) -> list[dict]:
     p, x, y = np.mean(preds, 0), t["x"], t["y"]
     own, clip_rr = detect_r_peaks(p, FS), np.median(np.diff(detect_r_peaks(clip[1], FS)))
     vib, ecg, out = likeness(x, clip[0]), likeness(p, clip[1]), []
+    spike = np.zeros(len(y), bool)
+    for r in detect_r_peaks(y, FS):
+        spike[max(0, r - 20):r + 21] = True
     for a in range(0, len(y) - PIECE + 1, PIECE):
         w, k, wide = slice(a, a + PIECE), slice(a // 10, (a + PIECE) // 10), slice(max(0, min(a - 3 * FS, len(x) - 8 * FS)), max(8 * FS, min(a + 5 * FS, len(x))))
         rr = np.diff(own[(own >= wide.start) & (own < wide.stop)])
-        q = np.quantile(np.abs(p[w] - y[w]), Q)
+        q, near = np.quantile(np.abs(p[w] - y[w]), Q), np.abs(p[w] - y[w])[spike[w]]
+        s = np.quantile(near, Q) if len(near) > 10 else np.full(len(Q), np.nan)
         out.append({"start": a // FS, "r": pearson(y[w], p[w]), "agree": seed_agreement([v[w] for v in preds]), "vib_like": vib[k].mean(), "vib_like_worst": np.quantile(vib[k], 0.1),
                     "ecg_like": ecg[k].mean(), "ecg_like_worst": np.quantile(ecg[k], 0.1), "strength": np.log(x[w].std() / clip[0].std() + 1e-6), "height": p[w].std(),
                     "rate": np.log(clip_rr / np.median(rr)) if len(rr) else np.nan, "uneven": np.median(np.abs(np.diff(rr))) / np.median(rr) if len(rr) > 2 else np.nan,
-                    "repeats": periodicity(x[wide], FS), **{f"q{i}": v for i, v in enumerate(q)}})
+                    "repeats": periodicity(x[wide], FS), **{f"q{i}": v for i, v in enumerate(q)}, **{f"s{i}": v for i, v in enumerate(s)}})
     return out
 
 
@@ -139,10 +145,10 @@ def run_draw(people=everybody) -> pd.DataFrame:
 weights = lambda d: 1 / d.groupby(["setting", "person"]).person.transform("size")  # everybody counts once per setting
 
 
-def inside(d: pd.DataFrame, width) -> np.ndarray:
-    """Per piece: the share of the real ECG within +-width of the drawing, from the stored quantiles."""
-    q, width = d[[f"q{i}" for i in range(len(Q))]].to_numpy(), np.broadcast_to(width, len(d))
-    return np.array([np.interp(w, row, Q) for w, row in zip(width, q)])
+def inside(d: pd.DataFrame, width, where="q") -> np.ndarray:
+    """Per piece: the share of the real ECG within +-width of the drawing, from the stored quantiles (where = "s": only at the spikes)."""
+    q, width = d[[f"{where}{i}" for i in range(len(Q))]].to_numpy(), np.broadcast_to(width, len(d))
+    return np.array([np.interp(w, row, Q) if row[0] == row[0] else np.nan for w, row in zip(width, q)])
 
 
 def factor(d, size) -> float:
@@ -154,21 +160,21 @@ def factor(d, size) -> float:
     return hi
 
 
-def learn(d):
+def learn(d, signs):
     level = np.log(d[f"q{int(SHARE * (len(Q) - 1))}"] + 1e-3)
-    return HistGradientBoostingRegressor(random_state=0).fit(d[SIGNS], level, sample_weight=weights(d))
+    return HistGradientBoostingRegressor(random_state=0).fit(d[signs], level, sample_weight=weights(d))
 
 
-def predict(d: pd.DataFrame, groups) -> pd.DataFrame:
+def predict(d: pd.DataFrame, groups, signs=SIGNS) -> pd.DataFrame:
     """Per piece: the learned band, the band of fixed width from other people, and whether the piece is shown; from people outside the piece's group."""
     out = pd.DataFrame(index=d.index, columns=["band", "fixed", "shown"], dtype=float)
     for g in np.unique(groups):
         a, b = d[groups != g], d[groups == g]
         own = pd.Series(0.0, a.index)
         for i, j in GroupKFold(5).split(a, groups=a.person):
-            own.iloc[j] = np.exp(learn(a.iloc[i]).predict(a.iloc[j][SIGNS]))
+            own.iloc[j] = np.exp(learn(a.iloc[i], signs).predict(a.iloc[j][signs]))
         k = factor(a, own.to_numpy())
-        out.loc[b.index, "band"] = k * np.exp(learn(a).predict(b[SIGNS]))
+        out.loc[b.index, "band"] = k * np.exp(learn(a, signs).predict(b[signs]))
         out.loc[b.index, "fixed"] = factor(a, np.ones(len(a)))
         order = np.argsort(own.to_numpy())
         w, bad = weights(a).to_numpy()[order], (a.r < 0.5).to_numpy()[order]
@@ -198,7 +204,7 @@ def summarize():
     group = np.zeros(len(d), int)
     for g, (_, j) in enumerate(GroupKFold(5).split(d, groups=d.person)):
         group[j] = g
-    known, new = predict(d, group), predict(d, d.setting.str.split(",").str[0].to_numpy())
+    known, new, alone = predict(d, group), predict(d, d.setting.str.split(",").str[0].to_numpy()), predict(d, group, ["agree"])
     person = lambda v: pd.Series(np.asarray(v, float), d.index).groupby([d.setting, d.person]).mean().groupby("setting").mean().reindex(SETTINGS)
     held = {"learned from other people": known.band, "learned, dataset left out": new.band, "fixed width, from the clip itself": d.clip_band, "fixed width, from other people": known.fixed}
     cover = pd.DataFrame({k: person(inside(d, v)) for k, v in held.items()})
@@ -211,12 +217,16 @@ def summarize():
     seen = pd.DataFrame({"people": d.groupby("setting").person.nunique(), "bad pieces": person(bad), "shown": person(shown),
                          "bad among the shown": pd.Series({s: np.average(bad[shown & (d.setting == s)], weights=w[shown & (d.setting == s)]) for s in SETTINGS}),
                          "good pieces hidden": pd.Series({s: np.average(~shown[~bad & (d.setting == s)], weights=w[~bad & (d.setting == s)]) for s in SETTINGS})}).reindex(SETTINGS)
+    each = pd.Series(inside(d, known.band), d.index).groupby([d.setting, d.person]).mean()
+    later = pd.DataFrame({"at the spike": person(inside(d, known.band, "s")), "at the spike, dataset left out": person(inside(d, new.band, "s")),
+                          "people with less than 0.80 of their whole ECG inside": (each < 0.8).groupby("setting").sum(), "whole ECG, agreement as the only sign": person(inside(d, alone.band))}).reindex(SETTINGS)
     lines = ["# Can the model tell when it is wrong? (generated by scripts/knows_when_wrong.py)", "", f"{len(d)} pieces of 2 s. Limits and questions: see the script; they were fixed before the full run.", "",
              "## Answers", "", f"1. Is the band honest? **{ok['learned from other people']}**", f"2. Also on a new dataset? **{ok['learned, dataset left out']}**",
              f"3. Does it warn? **{'yes' if auc.loc['predicted size of the error', 'all settings'] >= 0.8 else 'no'}**", "",
              "## Share of the real ECG inside the band (should be 0.90; 0.85 to 0.95 is good enough)", "", cover.round(2).to_markdown(), "", "Good enough in the first five settings: " + "; ".join(f"{k}: {v}" for k, v in ok.items()) + ".", "",
              "## Half the width of the band (1 = one standard deviation of the ECG in the clip)", "", width.round(2).to_markdown(), "",
-             "## AUC for bad pieces (r below 0.5)", "", auc.round(2).to_markdown(), "", "## Hiding the pieces with the largest predicted errors", "", seen.round(2).to_markdown(), ""]
+             "## AUC for bad pieces (r below 0.5)", "", auc.round(2).to_markdown(), "", "## Hiding the pieces with the largest predicted errors", "", seen.round(2).to_markdown(), "",
+             "## Added after the first results: share of the real ECG inside the learned band", "", later.round(2).to_markdown(), ""]
     (OUT / "summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))
 

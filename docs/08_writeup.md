@@ -122,6 +122,11 @@ If each new person contributes a short paired recording, the 10-60 s at the star
 - **It also holds across recordings:** calibrating on the separate after-music recording works as well.
 - **It nearly survives a new day and a re-attached sensor, in the one person tested** (`docs/25_next_day.md`): over eight days, 0.92 to 0.93
   with a clip from another day against 0.94 with one of the same day. Whether that holds for most people is open.
+- **The drawing is more than a copy of the clip, but not for a new kind of heartbeat** (`docs/28_new_or_copied.md`). It moves the T wave after exercise by the right
+  amount (32 ms), with a sensor it knows. A beat shape that the clip does not contain is noticed, but drawn wrongly (r 0.20).
+- **More people do not help further** (`docs/29_even_more_people.md`): 243 instead of 87 changes nothing with a clip, and does not replace the clip.
+- **It can mostly tell when it is wrong** (`docs/30_knows_when_wrong.md`): bad stretches are recognised with an AUC of 0.91, and an error band learned from other people
+  holds 90% of the real ECG. At the heartbeat's spike it holds only 54 to 67%, so it is no error limit for a measurement there.
 - **What it means in practice:** record an ECG once, then monitor with the SCG sensor alone. It does not
   mean no ECG at all.
 
@@ -272,5 +277,5 @@ project had found, got 5 people's recordings and wrote all 3,169 numbers of a sm
 
 ## Reproduce
 
-Everything runs from the repo root (`README.md`). It takes about 44 hours on a laptop RTX 4060, 12 of
+Everything runs from the repo root (`README.md`). It takes about 46 hours on a laptop RTX 4060, 12 of
 them for the GANs.
