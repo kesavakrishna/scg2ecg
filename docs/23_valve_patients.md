@@ -20,14 +20,14 @@ Each method gets 10 s of the patient's ECG and is tested from the end of the fir
 | patients with r above 0.8 | 58 | 58 | 42 | 0 |
 | heartbeats found | 96% | 96% | 93% | 86% |
 | r of single irregular beats, 40 patients | **0.806** | 0.782 | 0.715 | 0.14 |
-| irregular beats found | 93% | 91% | 85% | 80% |
+| irregular beats found | 93% | 91% | 86% | 80% |
 
 The rule, fixed in advance: "better" is a mean r more than 0.02 higher, and higher for at least two thirds of the patients. "As
 good" is at most 0.02 lower.
 
 - **It holds for sick hearts and a dataset it has never seen.** Over all patients the model is as good as the standard. It is 0.021
   ahead, but for 59 of 90 patients, one short of two thirds.
-- **On irregular beats it is better than the standard, but only just:** 0.024 ahead, for 28 of 40 patients. The 95% interval reaches from
+- **On irregular beats it is better than the standard, but only just:** 0.024 ahead, for 29 of 40 patients. The 95% interval reaches from
   -0.003 to +0.050.
 - **Without a clip nothing works,** as with every new sensor so far.
 
@@ -61,20 +61,20 @@ Share of patients whose value is close to the one from the real ECG:
 | | QRS, within 10 ms | PR, within 20 ms | QT, within 20 ms |
 |---|---|---|---|
 | reads the clip | 86% | 77% | 81% |
-| fine-tuned | 89% | 82% | 85% |
-| lookup | 91% | 78% | 69% |
-| no clip | 47% | 52% | 36% |
-| **read off the 10 s clip itself** | **93%** | **96%** | **81%** |
-| first against second half of the real ECG | 97% | 98% | 91% |
-| everybody gets the median of the other patients | 49% | 49% | 36% |
+| fine-tuned | 89% | 83% | 86% |
+| lookup | 91% | 76% | 69% |
+| no clip | 47% | 52% | 35% |
+| **read off the 10 s clip itself** | **93%** | **96%** | **82%** |
+| first against second half of the real ECG | 98% | 100% | 92% |
+| everybody gets the median of the other patients | 50% | 49% | 33% |
 
 **For most patients yes, but it is not worth it at rest.** The 10 s of real ECG that every method needs anyway give QRS and PR more
-reliably. Only for QT is a drawn ECG slightly ahead, and that is the fine-tuned one (85% against 81%).
+reliably. Only for QT is a drawn ECG slightly ahead, and that is the fine-tuned one (86% against 82%).
 
 These patients lie still for a few minutes and their intervals hardly change. So this test cannot say whether the drawn ECG would follow
 a change, for example a QT that gets longer with a drug. That would be the real use.
 
-## Three things that had to be right first
+## Four things that had to be right first
 
 - **Only the part the authors call usable counts.** Outside it there are huge spikes, and with them three of the ten first patients scored 0.
 - **The wireless link loses short pieces,** typically 7 per recording in China. The files leave them out without a gap, so every sample
@@ -82,6 +82,10 @@ a change, for example a QT that gets longer with a drug. That would be the real 
 - **The usual tool for the intervals failed.** The wavelet method of `docs/07_clinical.md` jumped between waves on these unusual heartbeats.
   A method based on the height of the waves, applied to averages of three neighbouring beats, gives values for the two halves of a
   recording that differ by at most 4, 4 and 11 ms (QRS, PR, QT) for 90% of the patients.
+
+- **The database's marks of the heartbeats run slow in 23 US recordings,** by about 0.005%, so they are 12 to 26 ms late at the end. This was
+  found and corrected on 2026-12-27, after the first version of this note. The 18 test patients among them were scored again. No verdict changed: r is
+  the same, the best model is ahead on irregular beats for 29 patients instead of 28, and the shares in the table of intervals moved by up to 3 points.
 
 ## Limits
 

@@ -6,17 +6,17 @@
 
 |                            |   mean r |   median r |   patients with r > 0.8 |   beats found |   beats that are real |   R-peak off by, ms |   r of the average beat |   r of single beats, regular |   r of single beats, irregular |   irregular beats found |
 |:---------------------------|---------:|-----------:|------------------------:|--------------:|----------------------:|--------------------:|------------------------:|-----------------------------:|-------------------------------:|------------------------:|
-| reads the clip, all people |     0.82 |       0.88 |                      58 |          0.96 |                  0.96 |                3.33 |                    0.97 |                         0.92 |                           0.81 |                    0.93 |
-| fine-tuned, CEBS people    |     0.8  |       0.86 |                      58 |          0.96 |                  0.94 |                2.67 |                    0.97 |                         0.9  |                           0.78 |                    0.91 |
-| lookup                     |     0.76 |       0.79 |                      42 |          0.93 |                  0.94 |                2    |                    0.96 |                         0.89 |                           0.71 |                    0.85 |
-| no clip (U-Net)            |     0.21 |       0.18 |                       0 |          0.86 |                  0.81 |               18.67 |                    0.31 |                         0.2  |                           0.14 |                    0.8  |
+| reads the clip, all people |     0.82 |       0.88 |                      58 |          0.96 |                  0.96 |                2    |                    0.97 |                         0.92 |                           0.81 |                    0.93 |
+| fine-tuned, CEBS people    |     0.8  |       0.86 |                      58 |          0.96 |                  0.94 |                2    |                    0.97 |                         0.9  |                           0.78 |                    0.91 |
+| lookup                     |     0.76 |       0.79 |                      42 |          0.93 |                  0.94 |                2    |                    0.96 |                         0.89 |                           0.72 |                    0.86 |
+| no clip (U-Net)            |     0.21 |       0.18 |                       0 |          0.86 |                  0.81 |               19.17 |                    0.32 |                         0.2  |                           0.14 |                    0.8  |
 
 |                                                              |   patients |   reads the clip, all people |   other |   difference | 95%              | higher for   | verdict   |
 |:-------------------------------------------------------------|-----------:|-----------------------------:|--------:|-------------:|:-----------------|:-------------|:----------|
 | r, all patients, against fine-tuned, CEBS people             |         90 |                        0.823 |   0.802 |        0.021 | +0.010 to +0.034 | 59 of 90     | as good   |
 | r, all patients, against lookup                              |         90 |                        0.823 |   0.758 |        0.065 | +0.049 to +0.081 | 73 of 90     | better    |
-| r of single irregular beats, against fine-tuned, CEBS people |         40 |                        0.806 |   0.782 |        0.024 | -0.003 to +0.050 | 28 of 40     | better    |
-| r of single irregular beats, against lookup                  |         40 |                        0.806 |   0.715 |        0.091 | +0.041 to +0.142 | 32 of 40     | better    |
+| r of single irregular beats, against fine-tuned, CEBS people |         40 |                        0.806 |   0.782 |        0.024 | -0.003 to +0.050 | 29 of 40     | better    |
+| r of single irregular beats, against lookup                  |         40 |                        0.806 |   0.715 |        0.091 | +0.041 to +0.141 | 32 of 40     | better    |
 
 Rule fixed in advance: 'better' = more than 0.02 above and higher for at least two thirds of the patients; 'as good' = at most 0.02 below. The comparison with fine-tuned, CEBS people decides.
 
@@ -44,24 +44,24 @@ Good enough: at least 90% recognised and at most 10% falsely flagged.
 | QRS, no clip (U-Net)                     |         90 |          10 | 47%                | no            |                11.7 |                2   |
 | QRS, real ECG, same detector             |         90 |          10 | 99%                |               |                 0   |                0   |
 | QRS, read off the 10 s clip              |         90 |          10 | 93%                |               |                 1   |                0   |
-| QRS, real ECG, first against second half |         90 |          10 | 97%                |               |                 0   |                0   |
-| QRS, everybody the median of the others  |         90 |          10 | 49%                |               |                11   |                0   |
+| QRS, real ECG, first against second half |         90 |          10 | 98%                |               |                 0   |                0   |
+| QRS, everybody the median of the others  |         90 |          10 | 50%                |               |                10.5 |                0   |
 | PR, reads the clip, all people           |         55 |          20 | 77%                | no            |                10.3 |               -1.7 |
-| PR, fine-tuned, CEBS people              |         55 |          20 | 82%                | no            |                 5.3 |                1.7 |
-| PR, lookup                               |         55 |          20 | 78%                | no            |                 8   |               -3   |
-| PR, no clip (U-Net)                      |         55 |          20 | 52%                | no            |                18.7 |               -9   |
+| PR, fine-tuned, CEBS people              |         55 |          20 | 83%                | no            |                 5.7 |                1   |
+| PR, lookup                               |         55 |          20 | 76%                | no            |                 8   |               -3   |
+| PR, no clip (U-Net)                      |         55 |          20 | 52%                | no            |                19   |               -9   |
 | PR, real ECG, same detector              |         55 |          20 | 98%                |               |                 0   |                0   |
 | PR, read off the 10 s clip               |         55 |          20 | 96%                |               |                 2   |                0   |
-| PR, real ECG, first against second half  |         55 |          20 | 98%                |               |                 2   |                0   |
+| PR, real ECG, first against second half  |         55 |          20 | 100%               |               |                 2   |                0   |
 | PR, everybody the median of the others   |         55 |          20 | 49%                |               |                21.5 |               -2   |
-| QT, reads the clip, all people           |         90 |          20 | 81%                | no            |                 8.5 |                1   |
-| QT, fine-tuned, CEBS people              |         90 |          20 | 85%                | yes           |                 7.8 |               -3.8 |
+| QT, reads the clip, all people           |         90 |          20 | 81%                | no            |                 8   |                0.7 |
+| QT, fine-tuned, CEBS people              |         90 |          20 | 86%                | yes           |                 7.2 |               -3.8 |
 | QT, lookup                               |         90 |          20 | 69%                | no            |                12   |               -6   |
-| QT, no clip (U-Net)                      |         90 |          20 | 36%                | no            |                31.5 |              -20   |
+| QT, no clip (U-Net)                      |         90 |          20 | 35%                | no            |                31.5 |              -21.5 |
 | QT, real ECG, same detector              |         90 |          20 | 99%                |               |                 1   |                0   |
-| QT, read off the 10 s clip               |         90 |          20 | 81%                |               |                 7   |               -2   |
-| QT, real ECG, first against second half  |         90 |          20 | 91%                |               |                 3   |               -0.5 |
-| QT, everybody the median of the others   |         90 |          20 | 36%                |               |                30.5 |                0   |
+| QT, read off the 10 s clip               |         90 |          20 | 82%                |               |                 6.5 |               -2   |
+| QT, real ECG, first against second half  |         90 |          20 | 92%                |               |                 3   |               -2   |
+| QT, everybody the median of the others   |         90 |          20 | 33%                |               |                29   |                0   |
 
 PR only for the 55 patients with a regular rhythm. What cannot be measured counts as outside the limit. Good enough: at least as often within it as read off the 10 s clip.
 
